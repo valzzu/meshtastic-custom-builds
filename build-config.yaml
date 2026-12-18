@@ -26,299 +26,204 @@ variants:
   # --------------------------------------------------------------------------
   # A. Custom Overlay Variants (Defined in ./variants/<variant_dir>)
   # --------------------------------------------------------------------------
-  # Only custom variants build vanilla firmware since they do not exist
-  # in the official upstream repository.
-  custom:
-    # XXtra Spicy E22-900M33S I2C (https://github.com/KF7R/spicy-m33-i2c-firmware)
-    - name: "spicy_m33_i2c"
-      variant_dir: "nrf52840/spicy_m33_i2c"
-      pio_env: "spicy_m33_i2c"
-      build_vanilla: true
-      min_version: "2.5.0"
-      description: "Custom nRF52840 + Ebyte E22-900M33S (2W / 33dBm) I2C variant."
-      repo_url: "https://github.com/KF7R/spicy-m33-i2c-firmware"
-
-    # XXtra Spicy E22P I2C (https://github.com/KF7R/spicy-meshtastic-firmware)
-    - name: "spicy_e22p_i2c"
-      variant_dir: "nrf52840/spicy_e22p_i2c"
-      pio_env: "spicy_e22p_i2c"
-      build_vanilla: true
-      min_version: "2.5.0"
-      description: "Custom nRF52840 + Ebyte E22P I2C variant."
-      repo_url: "https://github.com/KF7R/spicy-meshtastic-firmware"
-
-    # Station G3 with Waveshare ESP32-S3-ETH interposer
-    - name: "station-g3-waveshare-eth"
-      variant_dir: "esp32s3/station-g3-waveshare-eth"
-      pio_env: "station-g3-waveshare-eth"
-      build_vanilla: true
-      min_version: "2.8.0"
-      description: "Station G3 with Waveshare ESP32-S3-ETH W5500 interposer and custom Ethernet + BLE Unified OTA bootloader (0x650000)."
-      repo_url: "https://github.com/tylerpieper/station-g3-esp32-s3-eth"
-      local_patches:
-        - "station-g3-eth-ota.patch"
-
-    # SolarXiao Advanced Plus E22P (https://github.com/KF7R/solarxiao-meshtastic-firmware)
-    - name: "solarxiao_e22p"
-      variant_dir: "nrf52840/solarxiao_e22p"
-      pio_env: "solarxiao_e22p"
-      build_vanilla: true
-      min_version: "2.5.0"
-      description: "SolarXiao Advanced Plus E22P nRF52840 solar node with GPS_ENABLE=0 patch."
-      repo_url: "https://github.com/KF7R/solarxiao-meshtastic-firmware"
-      local_patches:
-        - "gps-enable-zero.patch"
-
-    # Meshtastic nRF BLE Proximity OTA (https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota)
-    - name: "proximity-ota-heltec-v4"
-      variant_dir: "esp32s3/proximity_ota_heltec_v4"
-      pio_env: "proximity-ota-heltec-v4"
-      build_vanilla: false
-      min_version: "2.8.3"
-      description: "Heltec V4 / V4.3 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
-      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
-
-    - name: "proximity-ota-heltec-v4-r8"
-      variant_dir: "esp32s3/proximity_ota_heltec_v4_r8"
-      pio_env: "proximity-ota-heltec-v4-r8"
-      build_vanilla: false
-      min_version: "2.8.3"
-      description: "Heltec V4 R8 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
-      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
-
-    - name: "proximity-ota-rak3312"
-      variant_dir: "esp32s3/proximity_ota_rak3312"
-      pio_env: "proximity-ota-rak3312"
-      build_vanilla: false
-      min_version: "2.8.3"
-      description: "RAK3312 WisBlock ESP32-S3 (16MB, fwstore @ 0x230000 = 13.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
-      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
-
-    - name: "proximity-ota-seeed-xiao-s3"
-      variant_dir: "esp32s3/proximity_ota_seeed_xiao_s3"
-      pio_env: "proximity-ota-seeed-xiao-s3"
-      build_vanilla: false
-      min_version: "2.8.3"
-      description: "Seeed XIAO ESP32-S3 + Wio-SX1262 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
-      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
-
-    - name: "proximity-ota-heltec-wsl-v3"
-      variant_dir: "esp32s3/proximity_ota_heltec_wsl_v3"
-      pio_env: "proximity-ota-heltec-wsl-v3"
-      build_vanilla: false
-      min_version: "2.8.3"
-      description: "Heltec Wireless Stick Lite V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
-      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
-
-    - name: "proximity-ota-heltec-v3"
-      variant_dir: "esp32s3/proximity_ota_heltec_v3"
-      pio_env: "proximity-ota-heltec-v3"
-      build_vanilla: false
-      min_version: "2.8.3"
-      description: "Heltec V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
-      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
-
-    - name: "proximity-ota-heltec-capsule-sensor-v3"
-      variant_dir: "esp32s3/proximity_ota_heltec_capsule_sensor_v3"
-      pio_env: "proximity-ota-heltec-capsule-sensor-v3"
-      build_vanilla: false
-      min_version: "2.8.3"
-      description: "Heltec Capsule Sensor V3 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
-      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
-
-    - name: "proximity-ota-heltec-wireless-tracker-v2"
-      variant_dir: "esp32s3/proximity_ota_heltec_wireless_tracker_v2"
-      pio_env: "proximity-ota-heltec-wireless-tracker-v2"
-      build_vanilla: false
-      min_version: "2.8.3"
-      description: "Heltec Wireless Tracker V2 (8MB, fwstore @ 0x230000 = 5.81MB) headless NimBLE Central nRF BLE Proximity OTA programmer (USB config only)."
-      repo_url: "https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota"
+  custom: []
 
   # --------------------------------------------------------------------------
   # B. Upstream PlatformIO Environments
   # --------------------------------------------------------------------------
-  # Standard boards from the upstream meshtastic repo.
-  # build_vanilla is false because official binaries can be downloaded directly
-  # from the official meshtastic/firmware release page.
+  # `keimesh` is added to firmware/variants/nrf52840/diy/keimesh by upstream
+  # PR #12663, so it only exists in profile builds that apply that PR
+  # (exclude it from any profile that does not apply #12663).
   upstream:
-    - name: "heltec-v3"
-      pio_env: "heltec-v3"
+    - name: "keimesh"
+      pio_env: "keimesh"
       build_vanilla: false
+      min_version: "2.8.3"
+      display_name: "KeiMesh"
 
-    - name: "heltec-v4"
-      pio_env: "heltec-v4"
-      build_vanilla: false
-      has_mui: true
-
-    - name: "heltec-v4-tft"
-      pio_env: "heltec-v4-tft"
-      build_vanilla: false
-
-    - name: "heltec-v4r8"
-      pio_env: "heltec-v4-r8-oled"
-      build_vanilla: false
-      has_mui: true
-
-    - name: "heltec-v4r8-tft"
-      pio_env: "heltec-v4-r8-tft"
-      build_vanilla: false
-
-    - name: "heltec-wireless-tracker-v2"
-      pio_env: "heltec-wireless-tracker-v2"
-      build_vanilla: false
-
-    - name: "heltec-t096"
-      pio_env: "heltec-mesh-node-t096"
-      build_vanilla: false
-      display_name: "Heltec Mesh Node T096"
-
-    - name: "rak3401-1watt"
-      pio_env: "rak3401-1watt"
-      build_vanilla: false
-
-    - name: "station-g3"
-      pio_env: "station-g3"
-      build_vanilla: false
-
-    - name: "station-g2"
-      pio_env: "station-g2"
-      build_vanilla: false
-
-    - name: "tracker-t1000e"
-      pio_env: "tracker-t1000-e"
-      build_vanilla: false
-
-    - name: "tracker-x1"
-      pio_env: "seeed_mesh_tracker_X1"
-      build_vanilla: false
-      min_version: "2.8.0"
-
-    - name: "rak-wismeshtag"
-      pio_env: "rak_wismeshtag"
-      build_vanilla: false
-
-    - name: "wio-tracker-l1"
-      pio_env: "seeed_wio_tracker_L1"
-      build_vanilla: false
-
-    - name: "wio-tracker-l1-pro-1w"
-      pio_env: "seeed_wio_tracker_L1_Pro_1W"
-      build_vanilla: false
-      min_version: "2.8.0"
-
-    - name: "rak4631"
-      pio_env: "rak4631"
-      build_vanilla: false
-
-    - name: "seeed-p1-pro"
-      pio_env: "seeed_solar_node"
-      build_vanilla: false
-
-    - name: "heltec-t114"
-      pio_env: "heltec-mesh-node-t114"
-      build_vanilla: false
-
-    - name: "portduino"
-      pio_env: "native"
-      build_vanilla: false
-
-    - name: "heltec-mesh-pocket-5000"
-      pio_env: "heltec-mesh-pocket-5000"
-      build_vanilla: false
-
-    - name: "heltec-mesh-pocket-5000-inkhud"
-      pio_env: "heltec-mesh-pocket-5000-inkhud"
-      build_vanilla: false
-
-    - name: "heltec-mesh-pocket-10000"
-      pio_env: "heltec-mesh-pocket-10000"
-      build_vanilla: false
-
-    - name: "heltec-mesh-pocket-10000-inkhud"
-      pio_env: "heltec-mesh-pocket-10000-inkhud"
-      build_vanilla: false
-
-    - name: "t-echo"
-      pio_env: "t-echo"
-      build_vanilla: false
-
-    - name: "t-deck"
-      pio_env: "t-deck"
-      build_vanilla: false
-      has_mui: true
-
-    - name: "t-deck-tft"
-      pio_env: "t-deck-tft"
-      build_vanilla: false
-
-    # Tier 1 Game Targets (Keyboards / Joysticks / Encoders / Trackballs)
-    - name: "m5stack-cardputer-adv"
-      pio_env: "m5stack-cardputer-adv"
-      build_vanilla: false
-
-    - name: "picomputer-s3"
-      pio_env: "picomputer-s3"
-      build_vanilla: false
-      has_mui: true
-
-    - name: "picomputer-s3-tft"
-      pio_env: "picomputer-s3-tft"
-      build_vanilla: false
-
-    - name: "chatter2"
-      pio_env: "chatter2"
-      build_vanilla: false
-
-    - name: "tlora-pager"
-      pio_env: "tlora-pager"
-      build_vanilla: false
-
-    - name: "tbeam-s3-core"
-      pio_env: "tbeam-s3-core"
-      build_vanilla: false
-
-    - name: "tlora-t3s3"
-      pio_env: "tlora-t3s3-v1"
-      build_vanilla: false
-
-    - name: "axiometa-genesis-mini"
-      pio_env: "axiometa-genesis-mini"
-      build_vanilla: false
-      min_version: "2.8.0"
-
-    - name: "muzi-base"
-      pio_env: "muzi-base"
-      build_vanilla: false
-
-    - name: "meshtiny"
-      pio_env: "meshtiny"
-      build_vanilla: false
-
-    # Tier 2 Game Targets (1-2 Buttons + OLED/TFT)
-    - name: "tbeam"
-      pio_env: "tbeam"
-      build_vanilla: false
-
-    - name: "t-beam-1w"
-      pio_env: "t-beam-1w"
-      build_vanilla: false
-
-    - name: "heltec-t1"
-      pio_env: "heltec-mesh-node-t1"
-      build_vanilla: false
-
-    - name: "heltec-mesh-tower-v2"
-      pio_env: "heltec-mesh-tower-v2"
-      build_vanilla: false
-      min_version: "2.8.0"
+    # # ------------------------------------------------------------------------
+    # # Every official release target (board_level pr/release) in upstream
+    # # v2.8.3. Regenerate when upstream adds/renames boards.
+    # # ------------------------------------------------------------------------
+    # # esp32s3 (75)
+    # - { name: "CDEBYTE_EoRa-S3", pio_env: "CDEBYTE_EoRa-S3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "axiometa-genesis-mini", pio_env: "axiometa-genesis-mini", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "elecrow-adv-24-28-tft", pio_env: "elecrow-adv-24-28-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "elecrow-adv-35-tft", pio_env: "elecrow-adv-35-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "elecrow-adv1-43-50-70-tft", pio_env: "elecrow-adv1-43-50-70-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "hackaday-communicator", pio_env: "hackaday-communicator", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-rc32", pio_env: "heltec-rc32", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-v3", pio_env: "heltec-v3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-v4", pio_env: "heltec-v4", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-v4-r8-oled", pio_env: "heltec-v4-r8-oled", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-v4-r8-tft", pio_env: "heltec-v4-r8-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-v4-tft", pio_env: "heltec-v4-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-vision-master-e213", pio_env: "heltec-vision-master-e213", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-vision-master-e213-inkhud", pio_env: "heltec-vision-master-e213-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-vision-master-e290", pio_env: "heltec-vision-master-e290", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-vision-master-e290-inkhud", pio_env: "heltec-vision-master-e290-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-vision-master-t190", pio_env: "heltec-vision-master-t190", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-wireless-paper", pio_env: "heltec-wireless-paper", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-wireless-paper-inkhud", pio_env: "heltec-wireless-paper-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-wireless-tracker", pio_env: "heltec-wireless-tracker", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-wireless-tracker-v2", pio_env: "heltec-wireless-tracker-v2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-wsl-v3", pio_env: "heltec-wsl-v3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec_capsule_sensor_v3", pio_env: "heltec_capsule_sensor_v3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec_sensor_hub", pio_env: "heltec_sensor_hub", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "m5stack-cardputer-adv", pio_env: "m5stack-cardputer-adv", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "m5stack-cores3", pio_env: "m5stack-cores3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "m5stack_solar_node", pio_env: "m5stack_solar_node", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "makerfabs_nomad_terminal", pio_env: "makerfabs_nomad_terminal", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "makerfabs_nomad_terminal-tft", pio_env: "makerfabs_nomad_terminal-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "meshnology_w10", pio_env: "meshnology_w10", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "meshnology_w12", pio_env: "meshnology_w12", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "meshnology_w15", pio_env: "meshnology_w15", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "mini-epaper-s3", pio_env: "mini-epaper-s3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "mini-epaper-s3-inkhud", pio_env: "mini-epaper-s3-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "picomputer-s3", pio_env: "picomputer-s3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "picomputer-s3-tft", pio_env: "picomputer-s3-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak3312", pio_env: "rak3312", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismesh_tap_v2", pio_env: "rak_wismesh_tap_v2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismesh_tap_v2-tft", pio_env: "rak_wismesh_tap_v2-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed-sensecap-indicator", pio_env: "seeed-sensecap-indicator", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed-sensecap-indicator-tft", pio_env: "seeed-sensecap-indicator-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed-xiao-s3", pio_env: "seeed-xiao-s3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_meshpager_x2", pio_env: "seeed_meshpager_x2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_wio_tracker_L2-tft", pio_env: "seeed_wio_tracker_L2-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "station-g2", pio_env: "station-g2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "station-g3", pio_env: "station-g3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-beam-1w", pio_env: "t-beam-1w", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-beam-bpf", pio_env: "t-beam-bpf", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-connect-pro", pio_env: "t-connect-pro", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-deck", pio_env: "t-deck", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-deck-pro", pio_env: "t-deck-pro", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-deck-pro-inkhud", pio_env: "t-deck-pro-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-deck-tft", pio_env: "t-deck-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-eth-elite", pio_env: "t-eth-elite", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-watch-s3", pio_env: "t-watch-s3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-watch-ultra", pio_env: "t-watch-ultra", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t5s3-epaper-v1", pio_env: "t5s3-epaper-v1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t5s3-epaper-v2", pio_env: "t5s3-epaper-v2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t5s3_epaper_inkhud", pio_env: "t5s3_epaper_inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tbeam-s3-core", pio_env: "tbeam-s3-core", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_g3", pio_env: "thinknode_g3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m2", pio_env: "thinknode_m2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m5", pio_env: "thinknode_m5", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m5-inkhud", pio_env: "thinknode_m5-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m7", pio_env: "thinknode_m7", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m9", pio_env: "thinknode_m9", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m9-tft", pio_env: "thinknode_m9-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tlora-pager", pio_env: "tlora-pager", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tlora-t3s3-epaper", pio_env: "tlora-t3s3-epaper", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tlora-t3s3-epaper-inkhud", pio_env: "tlora-t3s3-epaper-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tlora-t3s3-v1", pio_env: "tlora-t3s3-v1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tracksenger", pio_env: "tracksenger", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tracksenger-lcd", pio_env: "tracksenger-lcd", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tracksenger-oled", pio_env: "tracksenger-oled", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "unphone", pio_env: "unphone", build_vanilla: false, min_version: "2.8.3" }
+    # # nrf52840 (57)
+    # - { name: "canaryone", pio_env: "canaryone", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "feather_diy", pio_env: "feather_diy", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-node-t096", pio_env: "heltec-mesh-node-t096", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-node-t1", pio_env: "heltec-mesh-node-t1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-node-t114", pio_env: "heltec-mesh-node-t114", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-pocket-10000", pio_env: "heltec-mesh-pocket-10000", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-pocket-10000-inkhud", pio_env: "heltec-mesh-pocket-10000-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-pocket-5000", pio_env: "heltec-mesh-pocket-5000", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-pocket-5000-inkhud", pio_env: "heltec-mesh-pocket-5000-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-solar", pio_env: "heltec-mesh-solar", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-solar-eink", pio_env: "heltec-mesh-solar-eink", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-solar-inkhud", pio_env: "heltec-mesh-solar-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-solar-oled", pio_env: "heltec-mesh-solar-oled", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-solar-tft", pio_env: "heltec-mesh-solar-tft", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-mesh-tower-v2", pio_env: "heltec-mesh-tower-v2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-rc52", pio_env: "heltec-rc52", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "muzi-base", pio_env: "muzi-base", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "nano-g2-ultra", pio_env: "nano-g2-ultra", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "nodara", pio_env: "nodara", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "nrf52_promicro_diy_tcxo", pio_env: "nrf52_promicro_diy_tcxo", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "r1-neo", pio_env: "r1-neo", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak2560", pio_env: "rak2560", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak3401-1watt", pio_env: "rak3401-1watt", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak4631", pio_env: "rak4631", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak4631_eink", pio_env: "rak4631_eink", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak4631_eth_gw", pio_env: "rak4631_eth_gw", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak4631_nomadstar_meteor_pro", pio_env: "rak4631_nomadstar_meteor_pro", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismesh_dongle", pio_env: "rak_wismesh_dongle", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismesh_pocket", pio_env: "rak_wismesh_pocket", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismesh_pod", pio_env: "rak_wismesh_pod", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismesh_repeater_mini", pio_env: "rak_wismesh_repeater_mini", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismesh_repeater_mini_hp", pio_env: "rak_wismesh_repeater_mini_hp", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismesh_sensorhub", pio_env: "rak_wismesh_sensorhub", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismeshtag", pio_env: "rak_wismeshtag", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak_wismeshtap", pio_env: "rak_wismeshtap", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_mesh_tracker_X1", pio_env: "seeed_mesh_tracker_X1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_solar_node", pio_env: "seeed_solar_node", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_wio_tracker_L1", pio_env: "seeed_wio_tracker_L1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_wio_tracker_L1_Pro_1W", pio_env: "seeed_wio_tracker_L1_Pro_1W", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_wio_tracker_L1_eink", pio_env: "seeed_wio_tracker_L1_eink", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_wio_tracker_L1_eink-inkhud", pio_env: "seeed_wio_tracker_L1_eink-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_xiao_nrf52840_kit", pio_env: "seeed_xiao_nrf52840_kit", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-echo", pio_env: "t-echo", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-echo-inkhud", pio_env: "t-echo-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-echo-lite", pio_env: "t-echo-lite", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-echo-plus", pio_env: "t-echo-plus", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-echo-plus-inkhud", pio_env: "t-echo-plus-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "t-impulse-plus", pio_env: "t-impulse-plus", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m1", pio_env: "thinknode_m1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m1-inkhud", pio_env: "thinknode_m1-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m3", pio_env: "thinknode_m3", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m4", pio_env: "thinknode_m4", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m6", pio_env: "thinknode_m6", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "thinknode_m8", pio_env: "thinknode_m8", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tracker-t1000-e", pio_env: "tracker-t1000-e", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "wio-sdk-wm1110", pio_env: "wio-sdk-wm1110", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "wio-tracker-wm1110", pio_env: "wio-tracker-wm1110", build_vanilla: false, min_version: "2.8.3" }
+    # # esp32 (15)
+    # - { name: "chatter2", pio_env: "chatter2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "hydra", pio_env: "hydra", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "m5stack-core", pio_env: "m5stack-core", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "m5stack-coreink", pio_env: "m5stack-coreink", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "meshtastic-diy-v1", pio_env: "meshtastic-diy-v1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "nano-g1", pio_env: "nano-g1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "nano-g1-explorer", pio_env: "nano-g1-explorer", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "radiomaster_900_bandit", pio_env: "radiomaster_900_bandit", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "radiomaster_900_bandit_micro", pio_env: "radiomaster_900_bandit_micro", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "radiomaster_900_bandit_nano", pio_env: "radiomaster_900_bandit_nano", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak11200", pio_env: "rak11200", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "station-g1", pio_env: "station-g1", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tbeam", pio_env: "tbeam", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tlora-v2-1-1_6", pio_env: "tlora-v2-1-1_6", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tlora-v3-3-0-tcxo", pio_env: "tlora-v3-3-0-tcxo", build_vanilla: false, min_version: "2.8.3" }
+    # # rp2040 (5)
+    # - { name: "pico", pio_env: "pico", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "picow", pio_env: "picow", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rak11310", pio_env: "rak11310", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "rp2040-lora", pio_env: "rp2040-lora", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_xiao_rp2040", pio_env: "seeed_xiao_rp2040", build_vanilla: false, min_version: "2.8.3" }
+    # # esp32c6 (3)
+    # - { name: "heltec-rcc6", pio_env: "heltec-rcc6", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "m5stack-unitc6l", pio_env: "m5stack-unitc6l", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "tlora-c6", pio_env: "tlora-c6", build_vanilla: false, min_version: "2.8.3" }
+    # # rp2350 (3)
+    # - { name: "pico2", pio_env: "pico2", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "pico2w", pio_env: "pico2w", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "seeed_xiao_rp2350", pio_env: "seeed_xiao_rp2350", build_vanilla: false, min_version: "2.8.3" }
+    # # esp32c3 (2)
+    # - { name: "heltec-hru-3601", pio_env: "heltec-hru-3601", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "heltec-ht62-esp32c3-sx1262", pio_env: "heltec-ht62-esp32c3-sx1262", build_vanilla: false, min_version: "2.8.3" }
+    # # stm32 (2)
+    # - { name: "rak3172", pio_env: "rak3172", build_vanilla: false, min_version: "2.8.3" }
+    # - { name: "wio-e5", pio_env: "wio-e5", build_vanilla: false, min_version: "2.8.3" }
+    # # nrf54l15 (1)
+    # - { name: "xiao_nrf54l15_lr2021", pio_env: "xiao_nrf54l15_lr2021", build_vanilla: false, min_version: "2.8.3" }
 
 
 # ============================================================================
 # 3. CUSTOM BUILD PROFILES (PRs, Patches & Feature Modules)
 # ============================================================================
 # Each profile defines a set of upstream PRs, local patches, and build flags.
-# `profile_name` is used directly as the directory name under builds/
-# (e.g. "pr-10531 - Multi MQTT", "games - Full Suite").
+# `profile_name` is used directly as the directory name under builds/.
 #
 # `min_version` / `max_version` enforces minimum/maximum upstream firmware
 # tag compatibility (e.g. "2.8.0") to prevent compiling unsupported features
@@ -331,182 +236,57 @@ variants:
 #   - Explicit list     : e.g. ["station-g3"] or ["heltec-v4", "rak4631"]
 #
 # `exclude_variants` allows excluding specific variants (e.g. headless/e-ink).
-#
-# For any profile build, the CI automatically generates a README.md containing
-# metadata, descriptions, and available artifacts.
+
 custom_profiles:
-  - profile_name: "pr-10531 - Multi MQTT"
-    short_name: "MQTT-Multi"
-    enabled: true
-    min_version: "2.8.0"
-    summary: "Allow MQTT uplinks to uplink multiple copies of packets"
-    description: "Upstream PR #10531: Allow MQTT uplinks to uplink multiple copies of packets for analytics"
-    upstream_prs:
-      - 10531
-    local_patches: []
-    target_variants:
-      # Custom nRF52840 variants
-      - "spicy_e22p_i2c"
-      - "spicy_m33_i2c"
-      - "solarxiao_e22p"
-
-      # ESP32 / ESP32-S3 boards
-      - "heltec-v3"
-      - "heltec-v4"
-      - "heltec-v4-tft"
-      - "heltec-v4r8"
-      - "heltec-v4r8-tft"
-      - "heltec-wireless-tracker-v2"
-      - "station-g2"
-      - "station-g3"
-      - "station-g3-waveshare-eth"
-      - "t-deck"
-      - "t-deck-tft"
-      - "m5stack-cardputer-adv"
-      - "picomputer-s3"
-      - "picomputer-s3-tft"
-      - "chatter2"
-      - "tlora-pager"
-      - "tbeam-s3-core"
-      - "tlora-t3s3"
-      - "axiometa-genesis-mini"
-      - "tbeam"
-      - "t-beam-1w"
-    exclude_variants: []
-
-  - profile_name: "games - Full Suite"
-    short_name: "Games-Full"
-    enabled: true
-    min_version: "2.8.0"
-    summary: "BaseUI Full Games Suite (Snake, Tetris, Chirpy Runner, Breakout)"
-    description: |
-      BaseUI Games module enabled with the complete 4-game arcade suite:
-      * **Snake**
-      * **Tetris**
-      * **Chirpy Runner**
-      * **Breakout**
-
-      Targeting devices that feature 4-way D-Pads, 5-way joysticks, physical keyboards, rotary encoders, or trackballs.
-    upstream_prs: []
-    local_patches:
-      - "games-conditional.patch"
-    build_flags: "-D BASEUI_HAS_GAMES=1"
-    target_variants:
-      # nRF52840 (5-Way Joystick / Trackball / Encoder)
-      - "wio-tracker-l1"
-      - "wio-tracker-l1-pro-1w"
-      - "muzi-base"
-      - "meshtiny"
-      # ESP32-S3 (Keyboards / D-Pads / Encoders)
-      - "t-deck"
-      - "m5stack-cardputer-adv"
-      - "picomputer-s3"
-      - "chatter2"
-      - "tlora-pager"
-      - "tbeam-s3-core"
-      - "axiometa-genesis-mini"
-      # Native Linux / Gamepad
-      - "portduino"
-
-  - profile_name: "games - Chirpy Only"
-    short_name: "Games-Chirpy"
-    enabled: true
-    min_version: "2.8.0"
-    summary: "BaseUI Chirpy Runner (Single-Button / Jump-Only Arcade Game)"
-    description: |
-      BaseUI Games module enabled strictly for Chirpy Runner (single-button jump game).
-      Directional games (Snake, Tetris, Breakout) are disabled because these hardware targets feature only 1 or 2 push buttons.
-    upstream_prs: []
-    local_patches:
-      - "games-conditional.patch"
-    build_flags: "-D BASEUI_HAS_GAMES=1 -D GAMES_ENABLE_SNAKE=0 -D GAMES_ENABLE_TETRIS=0 -D GAMES_ENABLE_BREAKOUT=0 -D GAMES_ENABLE_CHIRPY=1"
-    target_variants:
-      # ESP32-S3 (1-2 Buttons + OLED/TFT)
-      - "heltec-v3"
-      - "heltec-v4"
-      - "heltec-v4r8"
-      - "heltec-v4r8-tft"
-      - "heltec-wireless-tracker-v2"
-      - "station-g2"
-      - "station-g3"
-      - "t-beam-1w"
-      - "tlora-t3s3"
-      # nRF52840 (1 Button + OLED/TFT)
-      - "heltec-t096"
-      - "heltec-t114"
-      - "heltec-t1"
-      - "rak4631"
-      # ESP32 (1 Button + OLED)
-      - "tbeam"
-
-  - profile_name: "dm-relay"
-    short_name: "DM-Relay"
-    enabled: true
-    summary: "DM Relay: Rebroadcasts DMs from favorited nodes as 2-hop mesh broadcasts"
-    description: |
-      Custom DMRelayModule:
-      Listens for incoming direct messages (DMs) from favorited nodes (`nodeDB->isFavorite(from)`).
-      When received, rebroadcasts the message payload to the primary channel (channel 0) as a 2-hop broadcast.
-    upstream_prs: []
-    local_patches:
-      - "dm-relay.patch"
-    build_flags: "-D ENABLE_DM_RELAY=1 -D DM_RELAY_HOP_LIMIT=2 -D DM_RELAY_CHANNEL=0"
-    target_variants:
-      - "all"
-    exclude_variants:
-      - "station-g3-waveshare-eth"
-      - "heltec-mesh-pocket-5000-inkhud"
-      - "heltec-mesh-pocket-10000-inkhud"
-      - "proximity-ota-heltec-v4"
-      - "proximity-ota-heltec-v4-r8"
-      - "proximity-ota-rak3312"
-      - "proximity-ota-seeed-xiao-s3"
-      - "proximity-ota-heltec-wsl-v3"
-      - "proximity-ota-heltec-v3"
-      - "proximity-ota-heltec-capsule-sensor-v3"
-      - "proximity-ota-heltec-wireless-tracker-v2"
-
-  - profile_name: "inkhud - Tucson Map"
-    short_name: "InkHUD-Tucson"
-    enabled: true
-    min_version: "2.8.0"
-    summary: "InkHUD with offline Tucson map tiles for Heltec MeshPocket (10k & 5k)"
-    description: |
-      Heltec MeshPocket 10,000 mAh & 5,000 mAh with offline InkHUD Map Tiles for Tucson, AZ.
-      Features 32 tiles at zooms 11 and 12 with LZ4 compression (~137 KB).
-      Includes flash optimization (-DMESHTASTIC_EXCLUDE_ENVIRONMENTAL_SENSOR_EXTERNAL=1).
-    upstream_prs: []
-    local_patches:
-      - "tucson-map-tile.patch"
-    build_flags: "-DMESHTASTIC_EXCLUDE_ENVIRONMENTAL_SENSOR_EXTERNAL=1"
-    target_variants:
-      - "heltec-mesh-pocket-10000-inkhud"
-      - "heltec-mesh-pocket-5000-inkhud"
-
-  - profile_name: "proximity-ota - nRF BLE Proximity OTA"
-    short_name: "Proximity-OTA"
+  - profile_name: "pr-12663 - KeiMesh"
+    short_name: "KeiMesh"
     enabled: true
     min_version: "2.8.3"
-    summary: "nRF BLE Proximity OTA (USB config only; Peripheral BLE disabled)"
+    summary: "KeiMesh I2C keypad + KeiMesh nRF52840 board variant"
     description: |
-      Headless ESP32-S3 NimBLE Central node for proximity BLE DFU updates of nearby nRF52 Meshtastic nodes.
-      Peripheral BLE is disabled (USB serial configuration only) and a dedicated `fwstore` partition (`@ 0x230000`) holds staged nRF52 `*-ota.zip` payloads.
-
-      * **First install / switching from stock:** Use **Full Erase / Factory Install (`0x0`)** to lay down the custom `fwstore` partition table.
-      * **Upgrading an existing Proximity OTA node:** Use **Update Only (`0x10000`)** to preserve `spiffs` keys/NodeDB and `fwstore` payloads.
-      * **Staging utility & documentation:** [tylerpieper/meshtastic-nrf-ble-proximity-ota](https://github.com/tylerpieper/meshtastic-nrf-ble-proximity-ota) (`scripts/stage-proximity-ota.py` and `.github/README.md`) — pass `--partition-size 0x5D0000` on 8 MB boards or use default `0xDD0000` on 16 MB boards.
-    upstream_prs: []
+      Upstream PR #12663: Add KeiMesh I2C keypad and KeiMesh variant.
+      * **KeiMesh I2C keypad:** 4x3 phone-style keypad (CH32V003 @ I2C `0x5E`) with on-device multi-tap, mapped to InputBroker events.
+      * **KeiMesh board:** Pro Micro nRF52840 + Elecrow LR1262, SH1106 OLED, WS-003CB scroll wheel, buzzer, no GPS (`PRIVATE_HW`).
+    upstream_prs:
+      - 12663
     local_patches: []
-    optional_modules:
-      - "ProximityOta"
-    skip_littlefs: true
-    build_flags: ""
     target_variants:
-      - "proximity-ota-heltec-v4"
-      - "proximity-ota-heltec-v4-r8"
-      - "proximity-ota-rak3312"
-      - "proximity-ota-seeed-xiao-s3"
-      - "proximity-ota-heltec-wsl-v3"
-      - "proximity-ota-heltec-v3"
-      - "proximity-ota-heltec-capsule-sensor-v3"
-      - "proximity-ota-heltec-wireless-tracker-v2"
+      - "keimesh"
+
+  - profile_name: "pr-12663 - KeiMesh + Rebroadcast SNR"
+    short_name: "KeiMesh-SNR"
+    enabled: true
+    min_version: "2.8.3"
+    summary: "KeiMesh (PR #12663) + forward overheard rebroadcasts of our own packets to the phone"
+    description: |
+      Upstream PR #12663 (KeiMesh I2C keypad + KeiMesh variant) plus the optional
+      `rebroadcast-snr-notification.patch`:
+      When a neighbour rebroadcasts a packet this node originated, a copy is forwarded to the
+      connected client so the app can read the signal quality of the indirect path
+      (`rx_snr`, `rx_rssi`, `relay_node`, `hop_start - hop_limit`). LoRa transports only.
+      `packet.from == myNodeId` is the app-side discriminator; no protobuf changes.
+    upstream_prs:
+      - 12663
+    local_patches:
+      - "rebroadcast-snr-notification.patch"
+    target_variants:
+      - "keimesh"
+
+  - profile_name: "rebroadcast-snr - All Nodes"
+    short_name: "Rebroadcast-SNR"
+    enabled: true
+    min_version: "2.8.3"
+    summary: "Forward overheard rebroadcasts of our own packets to the phone (every release board)"
+    description: |
+      Local `rebroadcast-snr-notification.patch` applied to every official Meshtastic release target:
+      When a neighbour rebroadcasts a packet this node originated, a copy is forwarded to the
+      connected client so the app can read the signal quality of the indirect path
+      (`rx_snr`, `rx_rssi`, `relay_node`, `hop_start - hop_limit`). LoRa transports only.
+      `packet.from == myNodeId` is the app-side discriminator; no protobuf changes.
+    upstream_prs: []
+    local_patches:
+      - "rebroadcast-snr-notification.patch"
+    target_variants:
+      - "all_upstream"
+    exclude_variants:
+      - "keimesh"

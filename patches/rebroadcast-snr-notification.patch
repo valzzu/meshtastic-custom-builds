@@ -1,0 +1,47 @@
+From: Petri <petri.simolin@gmail.com>
+Subject: [PATCH] mesh: forward overheard rebroadcasts of our own packets to the phone
+
+Base: meshtastic/firmware @ v2.8.3.65961e2
+      (adapted from the original 2.7.15 patch: the "someone rebroadcasting for us"
+      branch now lives in ReliableRouter::perhapsGenerateImplicitAckForOwnOverheard)
+
+When a neighbour rebroadcasts a packet we originated, we already detect it via
+p->from == getNodeNum(). Forward a copy of that packet to the connected client
+so the application can read the signal quality of the indirect path: rx_snr,
+rx_rssi, relay_node and hop_start - hop_limit. Guarded to LoRa transports, since
+SNR/RSSI are meaningless for MQTT-forwarded copies.
+
+No new protobuf message is needed - packet.from == myNodeId is an unambiguous
+app-side discriminator, as nodes never forward a packet back to its originator.
+
+Apply with:  git apply rebroadcast-snr-notification.patch
+         or: patch -p1 < rebroadcast-snr-notification.patch
+
+diff --git a/src/mesh/ReliableRouter.cpp b/src/mesh/ReliableRouter.cpp
+index 52a81051c..0eb2a05c5 100644
+--- a/src/mesh/ReliableRouter.cpp
++++ b/src/mesh/ReliableRouter.cpp
+@@ -1,6 +1,7 @@
+ #include "ReliableRouter.h"
+ #include "AckProof.h"
+ #include "Default.h"
++#include "MeshService.h"
+ #include "MeshTypes.h"
+ #include "NodeDB.h"
+ #include "UptimeClock.h"
+@@ -71,6 +72,15 @@ void ReliableRouter::perhapsGenerateImplicitAckForOwnOverheard(const meshtastic_
+ 
+     printPacket("Rx someone rebroadcasting for us", p);
+ 
++    // Notify the application so it can observe the signal quality of the rebroadcast path.
++    // rx_snr, rx_rssi, relay_node, hop_start/limit are all populated by the radio layer.
++    // packet.from == myNodeId is the app-side discriminator for this event type.
++    if (isLoRaTransport(p->transport_mechanism)) {
++        meshtastic_MeshPacket *copy = packetPool.allocCopy(*p);
++        if (copy)
++            service->sendToPhone(copy);
++    }
++
+     // We are seeing someone rebroadcast one of our transmissions. If this is the first time we saw
+     // this, cancel any retransmissions we have queued up and generate an internal ack for the
+     // original sending process. Header-only (from/id), so it works even for a packet we cannot
