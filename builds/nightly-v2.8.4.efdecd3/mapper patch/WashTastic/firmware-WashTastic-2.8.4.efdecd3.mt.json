@@ -1,0 +1,37 @@
+{
+  "version": "2.8.4.efdecd3",
+  "build_epoch": 1797631200,
+  "platformioTarget": "WashTastic",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-WashTastic-2.8.4.efdecd3.elf",
+      "md5": "53ef85b9308b653627b8d9f814935e8e",
+      "bytes": 1295932
+    },
+    {
+      "name": "firmware-WashTastic-2.8.4.efdecd3.hex",
+      "md5": "35c6e867dcaafc9bc32d3311b8fecdcf",
+      "bytes": 2249712
+    },
+    {
+      "name": "firmware-WashTastic-2.8.4.efdecd3.uf2",
+      "md5": "1c456c501f27dd9049d39735ce865623",
+      "bytes": 1600000
+    },
+    {
+      "name": "firmware-WashTastic-2.8.4.efdecd3-ota.zip",
+      "md5": "29a6978f4b8e69ca64c7a95b28238b2f",
+      "bytes": 800753
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97536,
+  "flash_bytes": 799800,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "WashTastic",
+  "activelySupported": false
+}

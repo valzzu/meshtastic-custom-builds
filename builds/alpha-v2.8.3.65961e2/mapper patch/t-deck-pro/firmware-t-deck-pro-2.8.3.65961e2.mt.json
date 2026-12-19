@@ -1,0 +1,97 @@
+{
+  "version": "2.8.3.65961e2",
+  "build_epoch": 1797638400,
+  "platformioTarget": "t-deck-pro",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-t-deck-pro-2.8.3.65961e2.elf",
+      "md5": "84fc4ce3ef89819c2933f3fce1cdfcd0",
+      "bytes": 49271060
+    },
+    {
+      "name": "firmware-t-deck-pro-2.8.3.65961e2.bin",
+      "md5": "dc81c2628f93d89902c58d461519cac3",
+      "bytes": 2363376,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-t-deck-pro-2.8.3.65961e2.factory.bin",
+      "md5": "0248a56536eaf921e8268af90bec049f",
+      "bytes": 2428912
+    },
+    {
+      "name": "littlefs-t-deck-pro-2.8.3.65961e2.bin",
+      "md5": "e5eaff698ed612508a7a595bd647670e",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 99264,
+  "flash_bytes": 2388199,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 102,
+  "hwModelSlug": "T_DECK_PRO",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Deck Pro",
+  "supportLevel": 1,
+  "images": [
+    "tdeck_pro.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB"
+}

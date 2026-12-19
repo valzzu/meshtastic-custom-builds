@@ -1,0 +1,27 @@
+{
+  "tag": "v2.7.26.54e0d8d",
+  "channel": "beta",
+  "build_type": "mapper patch",
+  "variant_name": "seeed-xiao-s3",
+  "pio_env": "seeed-xiao-s3",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification-2.7.patch",
+  "build_flags": "",
+  "firmware_ref": "",
+  "upstream_commit": "54e0d8d0ab2ff56b3a9ce967e53f79e49af560fb",
+  "build_timestamp": "2026-12-19T19:54:40Z",
+  "output_subpath": "builds/beta-v2.7.26.54e0d8d/mapper patch/seeed-xiao-s3",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-seeed-xiao-s3-2.7.26.54e0d8d.bin",
+    "firmware-seeed-xiao-s3-2.7.26.54e0d8d.factory.bin",
+    "firmware-seeed-xiao-s3-2.7.26.54e0d8d.mt.json",
+    "littlefs-seeed-xiao-s3-2.7.26.54e0d8d.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}
