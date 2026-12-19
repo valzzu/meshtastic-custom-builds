@@ -1,14 +1,9 @@
 # Custom Build: rebroadcast-snr - All Nodes
 
 > **Target Release:** `alpha-v2.8.3.65961e2`  
-> **Generated:** `2026-12-19 14:13:59 UTC`  
-> **Profile Summary:** Forward overheard rebroadcasts of our own packets to the phone (every release board)  
+> **Generated:** `2026-12-19 18:39:39 UTC`  
 
 ---
-
-## Build Profile Summary
-
-Forward overheard rebroadcasts of our own packets to the phone (every release board)
 
 ---
 
