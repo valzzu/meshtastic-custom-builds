@@ -16,8 +16,8 @@ release_channels:
 
 retention:
   # Retain the latest N releases per channel in ./builds/
-  keep_latest_alpha: 1
-  keep_latest_beta: 1
+  keep_latest_alpha: 3
+  keep_latest_beta: 3
 
 # ============================================================================
 # 2. BOARD VARIANTS
@@ -41,182 +41,182 @@ variants:
       min_version: "2.8.3"
       display_name: "KeiMesh"
 
-    # # ------------------------------------------------------------------------
-    # # Every official release target (board_level pr/release) in upstream
-    # # v2.8.3. Regenerate when upstream adds/renames boards.
-    # # ------------------------------------------------------------------------
-    # # esp32s3 (75)
-    # - { name: "CDEBYTE_EoRa-S3", pio_env: "CDEBYTE_EoRa-S3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "axiometa-genesis-mini", pio_env: "axiometa-genesis-mini", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "elecrow-adv-24-28-tft", pio_env: "elecrow-adv-24-28-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "elecrow-adv-35-tft", pio_env: "elecrow-adv-35-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "elecrow-adv1-43-50-70-tft", pio_env: "elecrow-adv1-43-50-70-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "hackaday-communicator", pio_env: "hackaday-communicator", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-rc32", pio_env: "heltec-rc32", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-v3", pio_env: "heltec-v3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-v4", pio_env: "heltec-v4", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-v4-r8-oled", pio_env: "heltec-v4-r8-oled", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-v4-r8-tft", pio_env: "heltec-v4-r8-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-v4-tft", pio_env: "heltec-v4-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-vision-master-e213", pio_env: "heltec-vision-master-e213", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-vision-master-e213-inkhud", pio_env: "heltec-vision-master-e213-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-vision-master-e290", pio_env: "heltec-vision-master-e290", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-vision-master-e290-inkhud", pio_env: "heltec-vision-master-e290-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-vision-master-t190", pio_env: "heltec-vision-master-t190", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-wireless-paper", pio_env: "heltec-wireless-paper", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-wireless-paper-inkhud", pio_env: "heltec-wireless-paper-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-wireless-tracker", pio_env: "heltec-wireless-tracker", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-wireless-tracker-v2", pio_env: "heltec-wireless-tracker-v2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-wsl-v3", pio_env: "heltec-wsl-v3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec_capsule_sensor_v3", pio_env: "heltec_capsule_sensor_v3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec_sensor_hub", pio_env: "heltec_sensor_hub", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "m5stack-cardputer-adv", pio_env: "m5stack-cardputer-adv", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "m5stack-cores3", pio_env: "m5stack-cores3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "m5stack_solar_node", pio_env: "m5stack_solar_node", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "makerfabs_nomad_terminal", pio_env: "makerfabs_nomad_terminal", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "makerfabs_nomad_terminal-tft", pio_env: "makerfabs_nomad_terminal-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "meshnology_w10", pio_env: "meshnology_w10", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "meshnology_w12", pio_env: "meshnology_w12", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "meshnology_w15", pio_env: "meshnology_w15", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "mini-epaper-s3", pio_env: "mini-epaper-s3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "mini-epaper-s3-inkhud", pio_env: "mini-epaper-s3-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "picomputer-s3", pio_env: "picomputer-s3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "picomputer-s3-tft", pio_env: "picomputer-s3-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak3312", pio_env: "rak3312", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismesh_tap_v2", pio_env: "rak_wismesh_tap_v2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismesh_tap_v2-tft", pio_env: "rak_wismesh_tap_v2-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed-sensecap-indicator", pio_env: "seeed-sensecap-indicator", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed-sensecap-indicator-tft", pio_env: "seeed-sensecap-indicator-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed-xiao-s3", pio_env: "seeed-xiao-s3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_meshpager_x2", pio_env: "seeed_meshpager_x2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_wio_tracker_L2-tft", pio_env: "seeed_wio_tracker_L2-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "station-g2", pio_env: "station-g2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "station-g3", pio_env: "station-g3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-beam-1w", pio_env: "t-beam-1w", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-beam-bpf", pio_env: "t-beam-bpf", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-connect-pro", pio_env: "t-connect-pro", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-deck", pio_env: "t-deck", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-deck-pro", pio_env: "t-deck-pro", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-deck-pro-inkhud", pio_env: "t-deck-pro-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-deck-tft", pio_env: "t-deck-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-eth-elite", pio_env: "t-eth-elite", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-watch-s3", pio_env: "t-watch-s3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-watch-ultra", pio_env: "t-watch-ultra", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t5s3-epaper-v1", pio_env: "t5s3-epaper-v1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t5s3-epaper-v2", pio_env: "t5s3-epaper-v2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t5s3_epaper_inkhud", pio_env: "t5s3_epaper_inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tbeam-s3-core", pio_env: "tbeam-s3-core", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_g3", pio_env: "thinknode_g3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m2", pio_env: "thinknode_m2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m5", pio_env: "thinknode_m5", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m5-inkhud", pio_env: "thinknode_m5-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m7", pio_env: "thinknode_m7", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m9", pio_env: "thinknode_m9", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m9-tft", pio_env: "thinknode_m9-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tlora-pager", pio_env: "tlora-pager", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tlora-t3s3-epaper", pio_env: "tlora-t3s3-epaper", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tlora-t3s3-epaper-inkhud", pio_env: "tlora-t3s3-epaper-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tlora-t3s3-v1", pio_env: "tlora-t3s3-v1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tracksenger", pio_env: "tracksenger", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tracksenger-lcd", pio_env: "tracksenger-lcd", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tracksenger-oled", pio_env: "tracksenger-oled", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "unphone", pio_env: "unphone", build_vanilla: false, min_version: "2.8.3" }
-    # # nrf52840 (57)
-    # - { name: "canaryone", pio_env: "canaryone", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "feather_diy", pio_env: "feather_diy", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-node-t096", pio_env: "heltec-mesh-node-t096", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-node-t1", pio_env: "heltec-mesh-node-t1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-node-t114", pio_env: "heltec-mesh-node-t114", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-pocket-10000", pio_env: "heltec-mesh-pocket-10000", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-pocket-10000-inkhud", pio_env: "heltec-mesh-pocket-10000-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-pocket-5000", pio_env: "heltec-mesh-pocket-5000", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-pocket-5000-inkhud", pio_env: "heltec-mesh-pocket-5000-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-solar", pio_env: "heltec-mesh-solar", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-solar-eink", pio_env: "heltec-mesh-solar-eink", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-solar-inkhud", pio_env: "heltec-mesh-solar-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-solar-oled", pio_env: "heltec-mesh-solar-oled", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-solar-tft", pio_env: "heltec-mesh-solar-tft", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-mesh-tower-v2", pio_env: "heltec-mesh-tower-v2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-rc52", pio_env: "heltec-rc52", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "muzi-base", pio_env: "muzi-base", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "nano-g2-ultra", pio_env: "nano-g2-ultra", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "nodara", pio_env: "nodara", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "nrf52_promicro_diy_tcxo", pio_env: "nrf52_promicro_diy_tcxo", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "r1-neo", pio_env: "r1-neo", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak2560", pio_env: "rak2560", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak3401-1watt", pio_env: "rak3401-1watt", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak4631", pio_env: "rak4631", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak4631_eink", pio_env: "rak4631_eink", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak4631_eth_gw", pio_env: "rak4631_eth_gw", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak4631_nomadstar_meteor_pro", pio_env: "rak4631_nomadstar_meteor_pro", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismesh_dongle", pio_env: "rak_wismesh_dongle", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismesh_pocket", pio_env: "rak_wismesh_pocket", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismesh_pod", pio_env: "rak_wismesh_pod", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismesh_repeater_mini", pio_env: "rak_wismesh_repeater_mini", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismesh_repeater_mini_hp", pio_env: "rak_wismesh_repeater_mini_hp", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismesh_sensorhub", pio_env: "rak_wismesh_sensorhub", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismeshtag", pio_env: "rak_wismeshtag", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak_wismeshtap", pio_env: "rak_wismeshtap", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_mesh_tracker_X1", pio_env: "seeed_mesh_tracker_X1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_solar_node", pio_env: "seeed_solar_node", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_wio_tracker_L1", pio_env: "seeed_wio_tracker_L1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_wio_tracker_L1_Pro_1W", pio_env: "seeed_wio_tracker_L1_Pro_1W", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_wio_tracker_L1_eink", pio_env: "seeed_wio_tracker_L1_eink", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_wio_tracker_L1_eink-inkhud", pio_env: "seeed_wio_tracker_L1_eink-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_xiao_nrf52840_kit", pio_env: "seeed_xiao_nrf52840_kit", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-echo", pio_env: "t-echo", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-echo-inkhud", pio_env: "t-echo-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-echo-lite", pio_env: "t-echo-lite", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-echo-plus", pio_env: "t-echo-plus", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-echo-plus-inkhud", pio_env: "t-echo-plus-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "t-impulse-plus", pio_env: "t-impulse-plus", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m1", pio_env: "thinknode_m1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m1-inkhud", pio_env: "thinknode_m1-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m3", pio_env: "thinknode_m3", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m4", pio_env: "thinknode_m4", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m6", pio_env: "thinknode_m6", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "thinknode_m8", pio_env: "thinknode_m8", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tracker-t1000-e", pio_env: "tracker-t1000-e", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "wio-sdk-wm1110", pio_env: "wio-sdk-wm1110", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "wio-tracker-wm1110", pio_env: "wio-tracker-wm1110", build_vanilla: false, min_version: "2.8.3" }
-    # # esp32 (15)
-    # - { name: "chatter2", pio_env: "chatter2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "hydra", pio_env: "hydra", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "m5stack-core", pio_env: "m5stack-core", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "m5stack-coreink", pio_env: "m5stack-coreink", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "meshtastic-diy-v1", pio_env: "meshtastic-diy-v1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "nano-g1", pio_env: "nano-g1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "nano-g1-explorer", pio_env: "nano-g1-explorer", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "radiomaster_900_bandit", pio_env: "radiomaster_900_bandit", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "radiomaster_900_bandit_micro", pio_env: "radiomaster_900_bandit_micro", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "radiomaster_900_bandit_nano", pio_env: "radiomaster_900_bandit_nano", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak11200", pio_env: "rak11200", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "station-g1", pio_env: "station-g1", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tbeam", pio_env: "tbeam", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tlora-v2-1-1_6", pio_env: "tlora-v2-1-1_6", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tlora-v3-3-0-tcxo", pio_env: "tlora-v3-3-0-tcxo", build_vanilla: false, min_version: "2.8.3" }
-    # # rp2040 (5)
-    # - { name: "pico", pio_env: "pico", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "picow", pio_env: "picow", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rak11310", pio_env: "rak11310", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "rp2040-lora", pio_env: "rp2040-lora", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_xiao_rp2040", pio_env: "seeed_xiao_rp2040", build_vanilla: false, min_version: "2.8.3" }
-    # # esp32c6 (3)
-    # - { name: "heltec-rcc6", pio_env: "heltec-rcc6", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "m5stack-unitc6l", pio_env: "m5stack-unitc6l", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "tlora-c6", pio_env: "tlora-c6", build_vanilla: false, min_version: "2.8.3" }
-    # # rp2350 (3)
-    # - { name: "pico2", pio_env: "pico2", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "pico2w", pio_env: "pico2w", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "seeed_xiao_rp2350", pio_env: "seeed_xiao_rp2350", build_vanilla: false, min_version: "2.8.3" }
-    # # esp32c3 (2)
-    # - { name: "heltec-hru-3601", pio_env: "heltec-hru-3601", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "heltec-ht62-esp32c3-sx1262", pio_env: "heltec-ht62-esp32c3-sx1262", build_vanilla: false, min_version: "2.8.3" }
-    # # stm32 (2)
-    # - { name: "rak3172", pio_env: "rak3172", build_vanilla: false, min_version: "2.8.3" }
-    # - { name: "wio-e5", pio_env: "wio-e5", build_vanilla: false, min_version: "2.8.3" }
-    # # nrf54l15 (1)
-    # - { name: "xiao_nrf54l15_lr2021", pio_env: "xiao_nrf54l15_lr2021", build_vanilla: false, min_version: "2.8.3" }
+    # ------------------------------------------------------------------------
+    # Every official release target (board_level pr/release) in upstream
+    # v2.8.3. Regenerate when upstream adds/renames boards.
+    # ------------------------------------------------------------------------
+    # esp32s3 (75)
+    - { name: "CDEBYTE_EoRa-S3", pio_env: "CDEBYTE_EoRa-S3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "axiometa-genesis-mini", pio_env: "axiometa-genesis-mini", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "elecrow-adv-24-28-tft", pio_env: "elecrow-adv-24-28-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "elecrow-adv-35-tft", pio_env: "elecrow-adv-35-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "elecrow-adv1-43-50-70-tft", pio_env: "elecrow-adv1-43-50-70-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "hackaday-communicator", pio_env: "hackaday-communicator", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-rc32", pio_env: "heltec-rc32", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-v3", pio_env: "heltec-v3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-v4", pio_env: "heltec-v4", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-v4-r8-oled", pio_env: "heltec-v4-r8-oled", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-v4-r8-tft", pio_env: "heltec-v4-r8-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-v4-tft", pio_env: "heltec-v4-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-vision-master-e213", pio_env: "heltec-vision-master-e213", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-vision-master-e213-inkhud", pio_env: "heltec-vision-master-e213-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-vision-master-e290", pio_env: "heltec-vision-master-e290", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-vision-master-e290-inkhud", pio_env: "heltec-vision-master-e290-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-vision-master-t190", pio_env: "heltec-vision-master-t190", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-wireless-paper", pio_env: "heltec-wireless-paper", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-wireless-paper-inkhud", pio_env: "heltec-wireless-paper-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-wireless-tracker", pio_env: "heltec-wireless-tracker", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-wireless-tracker-v2", pio_env: "heltec-wireless-tracker-v2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-wsl-v3", pio_env: "heltec-wsl-v3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec_capsule_sensor_v3", pio_env: "heltec_capsule_sensor_v3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec_sensor_hub", pio_env: "heltec_sensor_hub", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "m5stack-cardputer-adv", pio_env: "m5stack-cardputer-adv", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "m5stack-cores3", pio_env: "m5stack-cores3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "m5stack_solar_node", pio_env: "m5stack_solar_node", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "makerfabs_nomad_terminal", pio_env: "makerfabs_nomad_terminal", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "makerfabs_nomad_terminal-tft", pio_env: "makerfabs_nomad_terminal-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "meshnology_w10", pio_env: "meshnology_w10", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "meshnology_w12", pio_env: "meshnology_w12", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "meshnology_w15", pio_env: "meshnology_w15", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "mini-epaper-s3", pio_env: "mini-epaper-s3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "mini-epaper-s3-inkhud", pio_env: "mini-epaper-s3-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "picomputer-s3", pio_env: "picomputer-s3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "picomputer-s3-tft", pio_env: "picomputer-s3-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak3312", pio_env: "rak3312", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismesh_tap_v2", pio_env: "rak_wismesh_tap_v2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismesh_tap_v2-tft", pio_env: "rak_wismesh_tap_v2-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed-sensecap-indicator", pio_env: "seeed-sensecap-indicator", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed-sensecap-indicator-tft", pio_env: "seeed-sensecap-indicator-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed-xiao-s3", pio_env: "seeed-xiao-s3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_meshpager_x2", pio_env: "seeed_meshpager_x2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_wio_tracker_L2-tft", pio_env: "seeed_wio_tracker_L2-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "station-g2", pio_env: "station-g2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "station-g3", pio_env: "station-g3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-beam-1w", pio_env: "t-beam-1w", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-beam-bpf", pio_env: "t-beam-bpf", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-connect-pro", pio_env: "t-connect-pro", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-deck", pio_env: "t-deck", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-deck-pro", pio_env: "t-deck-pro", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-deck-pro-inkhud", pio_env: "t-deck-pro-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-deck-tft", pio_env: "t-deck-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-eth-elite", pio_env: "t-eth-elite", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-watch-s3", pio_env: "t-watch-s3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-watch-ultra", pio_env: "t-watch-ultra", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t5s3-epaper-v1", pio_env: "t5s3-epaper-v1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t5s3-epaper-v2", pio_env: "t5s3-epaper-v2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t5s3_epaper_inkhud", pio_env: "t5s3_epaper_inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tbeam-s3-core", pio_env: "tbeam-s3-core", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_g3", pio_env: "thinknode_g3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m2", pio_env: "thinknode_m2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m5", pio_env: "thinknode_m5", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m5-inkhud", pio_env: "thinknode_m5-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m7", pio_env: "thinknode_m7", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m9", pio_env: "thinknode_m9", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m9-tft", pio_env: "thinknode_m9-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tlora-pager", pio_env: "tlora-pager", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tlora-t3s3-epaper", pio_env: "tlora-t3s3-epaper", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tlora-t3s3-epaper-inkhud", pio_env: "tlora-t3s3-epaper-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tlora-t3s3-v1", pio_env: "tlora-t3s3-v1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tracksenger", pio_env: "tracksenger", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tracksenger-lcd", pio_env: "tracksenger-lcd", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tracksenger-oled", pio_env: "tracksenger-oled", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "unphone", pio_env: "unphone", build_vanilla: false, min_version: "2.8.3" }
+    # nrf52840 (57)
+    - { name: "canaryone", pio_env: "canaryone", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "feather_diy", pio_env: "feather_diy", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-node-t096", pio_env: "heltec-mesh-node-t096", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-node-t1", pio_env: "heltec-mesh-node-t1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-node-t114", pio_env: "heltec-mesh-node-t114", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-pocket-10000", pio_env: "heltec-mesh-pocket-10000", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-pocket-10000-inkhud", pio_env: "heltec-mesh-pocket-10000-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-pocket-5000", pio_env: "heltec-mesh-pocket-5000", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-pocket-5000-inkhud", pio_env: "heltec-mesh-pocket-5000-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-solar", pio_env: "heltec-mesh-solar", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-solar-eink", pio_env: "heltec-mesh-solar-eink", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-solar-inkhud", pio_env: "heltec-mesh-solar-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-solar-oled", pio_env: "heltec-mesh-solar-oled", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-solar-tft", pio_env: "heltec-mesh-solar-tft", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-mesh-tower-v2", pio_env: "heltec-mesh-tower-v2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-rc52", pio_env: "heltec-rc52", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "muzi-base", pio_env: "muzi-base", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "nano-g2-ultra", pio_env: "nano-g2-ultra", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "nodara", pio_env: "nodara", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "nrf52_promicro_diy_tcxo", pio_env: "nrf52_promicro_diy_tcxo", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "r1-neo", pio_env: "r1-neo", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak2560", pio_env: "rak2560", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak3401-1watt", pio_env: "rak3401-1watt", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak4631", pio_env: "rak4631", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak4631_eink", pio_env: "rak4631_eink", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak4631_eth_gw", pio_env: "rak4631_eth_gw", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak4631_nomadstar_meteor_pro", pio_env: "rak4631_nomadstar_meteor_pro", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismesh_dongle", pio_env: "rak_wismesh_dongle", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismesh_pocket", pio_env: "rak_wismesh_pocket", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismesh_pod", pio_env: "rak_wismesh_pod", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismesh_repeater_mini", pio_env: "rak_wismesh_repeater_mini", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismesh_repeater_mini_hp", pio_env: "rak_wismesh_repeater_mini_hp", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismesh_sensorhub", pio_env: "rak_wismesh_sensorhub", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismeshtag", pio_env: "rak_wismeshtag", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak_wismeshtap", pio_env: "rak_wismeshtap", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_mesh_tracker_X1", pio_env: "seeed_mesh_tracker_X1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_solar_node", pio_env: "seeed_solar_node", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_wio_tracker_L1", pio_env: "seeed_wio_tracker_L1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_wio_tracker_L1_Pro_1W", pio_env: "seeed_wio_tracker_L1_Pro_1W", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_wio_tracker_L1_eink", pio_env: "seeed_wio_tracker_L1_eink", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_wio_tracker_L1_eink-inkhud", pio_env: "seeed_wio_tracker_L1_eink-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_xiao_nrf52840_kit", pio_env: "seeed_xiao_nrf52840_kit", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-echo", pio_env: "t-echo", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-echo-inkhud", pio_env: "t-echo-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-echo-lite", pio_env: "t-echo-lite", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-echo-plus", pio_env: "t-echo-plus", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-echo-plus-inkhud", pio_env: "t-echo-plus-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-impulse-plus", pio_env: "t-impulse-plus", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m1", pio_env: "thinknode_m1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m1-inkhud", pio_env: "thinknode_m1-inkhud", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m3", pio_env: "thinknode_m3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m4", pio_env: "thinknode_m4", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m6", pio_env: "thinknode_m6", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "thinknode_m8", pio_env: "thinknode_m8", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tracker-t1000-e", pio_env: "tracker-t1000-e", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "wio-sdk-wm1110", pio_env: "wio-sdk-wm1110", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "wio-tracker-wm1110", pio_env: "wio-tracker-wm1110", build_vanilla: false, min_version: "2.8.3" }
+    # esp32 (15)
+    - { name: "chatter2", pio_env: "chatter2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "hydra", pio_env: "hydra", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "m5stack-core", pio_env: "m5stack-core", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "m5stack-coreink", pio_env: "m5stack-coreink", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "meshtastic-diy-v1", pio_env: "meshtastic-diy-v1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "nano-g1", pio_env: "nano-g1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "nano-g1-explorer", pio_env: "nano-g1-explorer", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "radiomaster_900_bandit", pio_env: "radiomaster_900_bandit", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "radiomaster_900_bandit_micro", pio_env: "radiomaster_900_bandit_micro", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "radiomaster_900_bandit_nano", pio_env: "radiomaster_900_bandit_nano", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak11200", pio_env: "rak11200", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "station-g1", pio_env: "station-g1", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tbeam", pio_env: "tbeam", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tlora-v2-1-1_6", pio_env: "tlora-v2-1-1_6", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tlora-v3-3-0-tcxo", pio_env: "tlora-v3-3-0-tcxo", build_vanilla: false, min_version: "2.8.3" }
+    # rp2040 (5)
+    - { name: "pico", pio_env: "pico", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "picow", pio_env: "picow", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rak11310", pio_env: "rak11310", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "rp2040-lora", pio_env: "rp2040-lora", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_xiao_rp2040", pio_env: "seeed_xiao_rp2040", build_vanilla: false, min_version: "2.8.3" }
+    # esp32c6 (3)
+    - { name: "heltec-rcc6", pio_env: "heltec-rcc6", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "m5stack-unitc6l", pio_env: "m5stack-unitc6l", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "tlora-c6", pio_env: "tlora-c6", build_vanilla: false, min_version: "2.8.3" }
+    # rp2350 (3)
+    - { name: "pico2", pio_env: "pico2", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "pico2w", pio_env: "pico2w", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_xiao_rp2350", pio_env: "seeed_xiao_rp2350", build_vanilla: false, min_version: "2.8.3" }
+    # esp32c3 (2)
+    - { name: "heltec-hru-3601", pio_env: "heltec-hru-3601", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-ht62-esp32c3-sx1262", pio_env: "heltec-ht62-esp32c3-sx1262", build_vanilla: false, min_version: "2.8.3" }
+    # stm32 (2)
+    - { name: "rak3172", pio_env: "rak3172", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "wio-e5", pio_env: "wio-e5", build_vanilla: false, min_version: "2.8.3" }
+    # nrf54l15 (1)
+    - { name: "xiao_nrf54l15_lr2021", pio_env: "xiao_nrf54l15_lr2021", build_vanilla: false, min_version: "2.8.3" }
 
 
 # ============================================================================
@@ -261,7 +261,7 @@ custom_profiles:
       - "keimesh"
 
   - profile_name: "pr-12663 - KeiMesh + Rebroadcast SNR"
-    short_name: "KeiMesh-SNR"
+    short_name: "KeiMesh-mapper"
     enabled: true
     min_version: "2.8.3"
     summary: "KeiMesh (PR #12663) + forward overheard rebroadcasts of our own packets to the phone"
@@ -281,7 +281,7 @@ custom_profiles:
       - "keimesh"
 
   - profile_name: "rebroadcast-snr - All Nodes"
-    short_name: "Rebroadcast-SNR"
+    short_name: "mapper firmware"
     enabled: true
     min_version: "2.8.3"
     summary: "Forward overheard rebroadcasts of our own packets to the phone (every release board)"
