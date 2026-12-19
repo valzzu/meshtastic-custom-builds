@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.0297928",
+  "build_epoch": 1797638400,
+  "platformioTarget": "keimesh",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-keimesh-2.8.4.0297928.elf",
+      "md5": "4f9f51456fe7c8befc7aeb14b19fd3b9",
+      "bytes": 1151860
+    },
+    {
+      "name": "firmware-keimesh-2.8.4.0297928.hex",
+      "md5": "0cf6c1922001257371e85472019cfefb",
+      "bytes": 1968985
+    },
+    {
+      "name": "firmware-keimesh-2.8.4.0297928.uf2",
+      "md5": "24d5297423b9be59991865b9b2bad38a",
+      "bytes": 1400320
+    },
+    {
+      "name": "firmware-keimesh-2.8.4.0297928-ota.zip",
+      "md5": "8330988f7b04baa4c98f4864d58e8509",
+      "bytes": 700927
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 96488,
+  "flash_bytes": 699992,
+  "hwModel": 255,
+  "hwModelSlug": "KEIMESH",
+  "architecture": "nrf52840",
+  "activelySupported": false,
+  "displayName": "KeiMesh",
+  "supportLevel": 3,
+  "images": [
+    "promicro.svg"
+  ],
+  "tags": [
+    "DIY"
+  ],
+  "requiresDfu": true
+}
