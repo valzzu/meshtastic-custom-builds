@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:35:24Z",
+  "generatedAt": "2026-12-19T14:13:59Z",
   "repo": "tylerpieper/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
@@ -43,6 +43,154 @@
       "hasMui": true,
       "hasInkHud": false,
       "partitionScheme": "16MB"
+    },
+    {
+      "key": "thinknode_m3",
+      "platformioTarget": "thinknode_m3",
+      "variantName": "thinknode_m3",
+      "displayName": "Elecrow ThinkNode M3",
+      "architecture": "nrf52840",
+      "hwModel": 115,
+      "hwModelSlug": "THINKNODE_M3",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "thinknode_m3.svg"
+      ],
+      "tags": [
+        "Elecrow"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "thinknode_m8",
+      "platformioTarget": "thinknode_m8",
+      "variantName": "thinknode_m8",
+      "displayName": "Elecrow ThinkNode M8",
+      "architecture": "nrf52840",
+      "hwModel": 130,
+      "hwModelSlug": "THINKNODE_M8",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "thinknode_m8.svg"
+      ],
+      "tags": [
+        "Elecrow"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "heltec-v3",
+      "platformioTarget": "heltec-v3",
+      "variantName": "heltec-v3",
+      "displayName": "Heltec V3",
+      "architecture": "esp32-s3",
+      "hwModel": 43,
+      "hwModelSlug": "HELTEC_V3",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "heltec-v3.svg",
+        "heltec-v3-case.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB"
+    },
+    {
+      "key": "heltec-v4",
+      "platformioTarget": "heltec-v4",
+      "variantName": "heltec-v4",
+      "displayName": "Heltec V4",
+      "architecture": "esp32-s3",
+      "hwModel": 110,
+      "hwModelSlug": "HELTEC_V4",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "heltec_v4.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": true,
+      "hasMui": true,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "heltec-wireless-paper",
+      "platformioTarget": "heltec-wireless-paper",
+      "variantName": "heltec-wireless-paper",
+      "displayName": "Heltec Wireless Paper",
+      "architecture": "esp32-s3",
+      "hwModel": 49,
+      "hwModelSlug": "HELTEC_WIRELESS_PAPER",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "heltec-wireless-paper.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB"
+    },
+    {
+      "key": "heltec-wsl-v3",
+      "platformioTarget": "heltec-wsl-v3",
+      "variantName": "heltec-wsl-v3",
+      "displayName": "Heltec Wireless Stick Lite V3",
+      "architecture": "esp32-s3",
+      "hwModel": 44,
+      "hwModelSlug": "HELTEC_WSL_V3",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "heltec-wsl-v3.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB"
+    },
+    {
+      "key": "heltec-wireless-tracker",
+      "platformioTarget": "heltec-wireless-tracker",
+      "variantName": "heltec-wireless-tracker",
+      "displayName": "Heltec Wireless Tracker V1.1",
+      "architecture": "esp32-s3",
+      "hwModel": 48,
+      "hwModelSlug": "HELTEC_WIRELESS_TRACKER",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "heltec-wireless-tracker.svg"
+      ],
+      "tags": [
+        "Heltec"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB"
     },
     {
       "key": "heltec-wireless-tracker-v2",
@@ -108,6 +256,635 @@
       "partitionScheme": ""
     },
     {
+      "key": "t-deck",
+      "platformioTarget": "t-deck",
+      "variantName": "t-deck",
+      "displayName": "LILYGO T-Deck",
+      "architecture": "esp32-s3",
+      "hwModel": 50,
+      "hwModelSlug": "T_DECK",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "t-deck.svg"
+      ],
+      "tags": [
+        "LilyGo"
+      ],
+      "requiresDfu": true,
+      "hasMui": true,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "t-deck-pro",
+      "platformioTarget": "t-deck-pro",
+      "variantName": "t-deck-pro",
+      "displayName": "LILYGO T-Deck Pro",
+      "architecture": "esp32-s3",
+      "hwModel": 102,
+      "hwModelSlug": "T_DECK_PRO",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "tdeck_pro.svg"
+      ],
+      "tags": [
+        "LilyGo"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "t-deck-pro-inkhud",
+      "platformioTarget": "t-deck-pro-inkhud",
+      "variantName": "t-deck-pro-inkhud",
+      "displayName": "LILYGO T-Deck Pro",
+      "architecture": "esp32-s3",
+      "hwModel": 102,
+      "hwModelSlug": "T_DECK_PRO",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "tdeck_pro.svg"
+      ],
+      "tags": [
+        "LilyGo"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": true,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "t-echo",
+      "platformioTarget": "t-echo",
+      "variantName": "t-echo",
+      "displayName": "LILYGO T-Echo",
+      "architecture": "nrf52840",
+      "hwModel": 7,
+      "hwModelSlug": "T_ECHO",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "t-echo.svg"
+      ],
+      "tags": [
+        "LilyGo"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "t-echo-lite",
+      "platformioTarget": "t-echo-lite",
+      "variantName": "t-echo-lite",
+      "displayName": "LILYGO T-Echo Lite",
+      "architecture": "nrf52840",
+      "hwModel": 109,
+      "hwModelSlug": "T_ECHO_LITE",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "techo_lite.svg"
+      ],
+      "tags": [
+        "LilyGo"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "t-echo-plus",
+      "platformioTarget": "t-echo-plus",
+      "variantName": "t-echo-plus",
+      "displayName": "LILYGO T-Echo Plus",
+      "architecture": "nrf52840",
+      "hwModel": 33,
+      "hwModelSlug": "T_ECHO_PLUS",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "t-echo_plus.svg"
+      ],
+      "tags": [
+        "LilyGo"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "m5stack_solar_node",
+      "platformioTarget": "m5stack_solar_node",
+      "variantName": "m5stack_solar_node",
+      "displayName": "M5Stack SolarNode",
+      "architecture": "esp32-s3",
+      "hwModel": 154,
+      "hwModelSlug": "M5STACK_SOLAR_NODE",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "m5stack_solar_node.svg"
+      ],
+      "tags": [
+        "M5Stack"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "rak4631",
+      "platformioTarget": "rak4631",
+      "variantName": "rak4631",
+      "displayName": "RAK WisBlock 4631",
+      "architecture": "nrf52840",
+      "hwModel": 9,
+      "hwModelSlug": "RAK4631",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "rak4631.svg",
+        "rak4631_case.svg"
+      ],
+      "tags": [
+        "RAK"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "rak_wismeshtag",
+      "platformioTarget": "rak_wismeshtag",
+      "variantName": "rak_wismeshtag",
+      "displayName": "RAK WisMesh Tag",
+      "architecture": "nrf52840",
+      "hwModel": 105,
+      "hwModelSlug": "WISMESH_TAG",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "rak_wismesh_tag.svg"
+      ],
+      "tags": [
+        "RAK"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "rak_wismeshtap",
+      "platformioTarget": "rak_wismeshtap",
+      "variantName": "rak_wismeshtap",
+      "displayName": "RAK WisMesh Tap",
+      "architecture": "nrf52840",
+      "hwModel": 84,
+      "hwModelSlug": "WISMESH_TAP",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "rak-wismeshtap.svg"
+      ],
+      "tags": [
+        "RAK"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "rak_wismesh_tap_v2",
+      "platformioTarget": "rak_wismesh_tap_v2",
+      "variantName": "rak_wismesh_tap_v2",
+      "displayName": "RAK WisMesh Tap V2",
+      "architecture": "esp32-s3",
+      "hwModel": 116,
+      "hwModelSlug": "WISMESH_TAP_V2",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "rak-wismesh-tap-v2.svg"
+      ],
+      "tags": [
+        "RAK"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "rak_wismesh_tap_v2-tft",
+      "platformioTarget": "rak_wismesh_tap_v2-tft",
+      "variantName": "rak_wismesh_tap_v2-tft",
+      "displayName": "RAK WisMesh Tap V2",
+      "architecture": "esp32-s3",
+      "hwModel": 116,
+      "hwModelSlug": "WISMESH_TAP_V2",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "rak-wismesh-tap-v2.svg"
+      ],
+      "tags": [
+        "RAK"
+      ],
+      "requiresDfu": false,
+      "hasMui": true,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "seeed_meshpager_x2",
+      "platformioTarget": "seeed_meshpager_x2",
+      "variantName": "seeed_meshpager_x2",
+      "displayName": "Seeed MeshPager X2",
+      "architecture": "esp32-s3",
+      "hwModel": 146,
+      "hwModelSlug": "MESHPAGER_X2",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "meshpager_x2.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": true,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "seeed-sensecap-indicator",
+      "platformioTarget": "seeed-sensecap-indicator",
+      "variantName": "seeed-sensecap-indicator",
+      "displayName": "Seeed SenseCAP Indicator",
+      "architecture": "esp32-s3",
+      "hwModel": 70,
+      "hwModelSlug": "SENSECAP_INDICATOR",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "seeed-sensecap-indicator.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB"
+    },
+    {
+      "key": "seeed-sensecap-indicator-tft",
+      "platformioTarget": "seeed-sensecap-indicator-tft",
+      "variantName": "seeed-sensecap-indicator-tft",
+      "displayName": "Seeed SenseCAP Indicator",
+      "architecture": "esp32-s3",
+      "hwModel": 70,
+      "hwModelSlug": "SENSECAP_INDICATOR",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "seeed-sensecap-indicator.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": false,
+      "hasMui": true,
+      "hasInkHud": false,
+      "partitionScheme": "8MB"
+    },
+    {
+      "key": "seeed_mesh_tracker_X1",
+      "platformioTarget": "seeed_mesh_tracker_X1",
+      "variantName": "seeed_mesh_tracker_X1",
+      "displayName": "Seeed SenseCAP Mesh-Tracker-X1",
+      "architecture": "nrf52840",
+      "hwModel": 128,
+      "hwModelSlug": "MESH_TRACKER_X1",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "seeed_mesh_tracker_x1.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed_solar_node",
+      "platformioTarget": "seeed_solar_node",
+      "variantName": "seeed_solar_node",
+      "displayName": "Seeed SenseCAP Solar Node",
+      "architecture": "nrf52840",
+      "hwModel": 95,
+      "hwModelSlug": "SEEED_SOLAR_NODE",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "seeed_solar.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "tracker-t1000-e",
+      "platformioTarget": "tracker-t1000-e",
+      "variantName": "tracker-t1000-e",
+      "displayName": "Seeed SenseCAP T1000-E",
+      "architecture": "nrf52840",
+      "hwModel": 71,
+      "hwModelSlug": "TRACKER_T1000_E",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "tracker-t1000-e.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed_wio_tracker_L1",
+      "platformioTarget": "seeed_wio_tracker_L1",
+      "variantName": "seeed_wio_tracker_L1",
+      "displayName": "Seeed Wio Tracker L1",
+      "architecture": "nrf52840",
+      "hwModel": 99,
+      "hwModelSlug": "SEEED_WIO_TRACKER_L1",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "wio_tracker_l1_case.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed_wio_tracker_L1_eink",
+      "platformioTarget": "seeed_wio_tracker_L1_eink",
+      "variantName": "seeed_wio_tracker_L1_eink",
+      "displayName": "Seeed Wio Tracker L1 E-Ink",
+      "architecture": "nrf52840",
+      "hwModel": 100,
+      "hwModelSlug": "SEEED_WIO_TRACKER_L1_EINK",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "wio_tracker_l1_eink.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed_wio_tracker_L1_eink-inkhud",
+      "platformioTarget": "seeed_wio_tracker_L1_eink-inkhud",
+      "variantName": "seeed_wio_tracker_L1_eink-inkhud",
+      "displayName": "Seeed Wio Tracker L1 E-Ink",
+      "architecture": "nrf52840",
+      "hwModel": 100,
+      "hwModelSlug": "SEEED_WIO_TRACKER_L1_EINK",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "wio_tracker_l1_eink.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": true,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed_wio_tracker_L1_Pro_1W",
+      "platformioTarget": "seeed_wio_tracker_L1_Pro_1W",
+      "variantName": "seeed_wio_tracker_L1_Pro_1W",
+      "displayName": "Seeed Wio Tracker L1 Pro 1W",
+      "architecture": "nrf52840",
+      "hwModel": 144,
+      "hwModelSlug": "SEEED_WIO_TRACKER_L1_PRO_1W",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "wio_tracker_l1_case.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed_wio_tracker_L2-tft",
+      "platformioTarget": "seeed_wio_tracker_L2-tft",
+      "variantName": "seeed_wio_tracker_L2-tft",
+      "displayName": "Seeed Wio Tracker L2",
+      "architecture": "esp32-s3",
+      "hwModel": 137,
+      "hwModelSlug": "SEEED_WIO_TRACKER_L2",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "wio_tracker_l2_case.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": true,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed_xiao_nrf52840_kit",
+      "platformioTarget": "seeed_xiao_nrf52840_kit",
+      "variantName": "seeed_xiao_nrf52840_kit",
+      "displayName": "Seeed Xiao NRF52840 Kit",
+      "architecture": "nrf52840",
+      "hwModel": 88,
+      "hwModelSlug": "XIAO_NRF52_KIT",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "seeed_xiao_nrf52_kit.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "thinknode_m1",
+      "platformioTarget": "thinknode_m1",
+      "variantName": "thinknode_m1",
+      "displayName": "ThinkNode M1",
+      "architecture": "nrf52840",
+      "hwModel": 89,
+      "hwModelSlug": "THINKNODE_M1",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "thinknode_m1.svg"
+      ],
+      "tags": [
+        "Elecrow"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "thinknode_m6",
+      "platformioTarget": "thinknode_m6",
+      "variantName": "thinknode_m6",
+      "displayName": "ThinkNode M6",
+      "architecture": "nrf52840",
+      "hwModel": 120,
+      "hwModelSlug": "THINKNODE_M6",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "thinknode_m6.svg"
+      ],
+      "tags": [
+        "Elecrow"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "thinknode_m9",
+      "platformioTarget": "thinknode_m9",
+      "variantName": "thinknode_m9",
+      "displayName": "ThinkNode M9",
+      "architecture": "esp32-s3",
+      "hwModel": 131,
+      "hwModelSlug": "THINKNODE_M9",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "thinknode_m9.svg"
+      ],
+      "tags": [
+        "Elecrow"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "thinknode_m9-tft",
+      "platformioTarget": "thinknode_m9-tft",
+      "variantName": "thinknode_m9-tft",
+      "displayName": "ThinkNode M9",
+      "architecture": "esp32-s3",
+      "hwModel": 131,
+      "hwModelSlug": "THINKNODE_M9",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "thinknode_m9.svg"
+      ],
+      "tags": [
+        "Elecrow"
+      ],
+      "requiresDfu": false,
+      "hasMui": true,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "muzi-base",
+      "platformioTarget": "muzi-base",
+      "variantName": "muzi-base",
+      "displayName": "muzi BASE",
+      "architecture": "nrf52840",
+      "hwModel": 93,
+      "hwModelSlug": "MUZI_BASE",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "muzi_base.svg"
+      ],
+      "tags": [
+        "muzi"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "t-echo-plus-inkhud",
+      "platformioTarget": "t-echo-plus-inkhud",
+      "variantName": "t-echo-plus-inkhud",
+      "displayName": "t-echo-plus-inkhud",
+      "architecture": "nrf52840",
+      "hwModel": 913,
+      "hwModelSlug": "T_ECHO_PLUS_INKHUD",
+      "activelySupported": true,
+      "supportLevel": 1,
+      "images": [
+        "t-echo-plus-inkhud.svg"
+      ],
+      "tags": [],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": true,
+      "partitionScheme": ""
+    },
+    {
       "key": "makerfabs_nomad_terminal",
       "platformioTarget": "makerfabs_nomad_terminal",
       "variantName": "makerfabs_nomad_terminal",
@@ -165,6 +942,244 @@
       "tags": [
         "DIY"
       ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "t-beam-bpf",
+      "platformioTarget": "t-beam-bpf",
+      "variantName": "t-beam-bpf",
+      "displayName": "LILYGO T-Beam BPF",
+      "architecture": "esp32-s3",
+      "hwModel": 124,
+      "hwModelSlug": "TBEAM_BPF",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "tbeam-bpf.svg"
+      ],
+      "tags": [
+        "LilyGo"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "t-connect-pro",
+      "platformioTarget": "t-connect-pro",
+      "variantName": "t-connect-pro",
+      "displayName": "LILYGO T-Connect Pro",
+      "architecture": "esp32-s3",
+      "hwModel": 147,
+      "hwModelSlug": "T_CONNECT_PRO",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "t-connect-pro.svg"
+      ],
+      "tags": [
+        "LilyGo"
+      ],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "16MB"
+    },
+    {
+      "key": "nrf52_promicro_diy_tcxo",
+      "platformioTarget": "nrf52_promicro_diy_tcxo",
+      "variantName": "nrf52_promicro_diy_tcxo",
+      "displayName": "NRF52 Pro-micro DIY",
+      "architecture": "nrf52840",
+      "hwModel": 63,
+      "hwModelSlug": "NRF52_PROMICRO_DIY",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "promicro.svg"
+      ],
+      "tags": [
+        "DIY"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "wio-tracker-wm1110",
+      "platformioTarget": "wio-tracker-wm1110",
+      "variantName": "wio-tracker-wm1110",
+      "displayName": "Seeed Wio WM1110 Tracker",
+      "architecture": "nrf52840",
+      "hwModel": 21,
+      "hwModelSlug": "WIO_WM1110",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "wio-tracker-wm1110.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "seeed-xiao-s3",
+      "platformioTarget": "seeed-xiao-s3",
+      "variantName": "seeed-xiao-s3",
+      "displayName": "Seeed Xiao ESP32-S3",
+      "architecture": "esp32-s3",
+      "hwModel": 81,
+      "hwModelSlug": "SEEED_XIAO_S3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "seeed-xiao-s3.svg"
+      ],
+      "tags": [
+        "Seeed"
+      ],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": "8MB"
+    },
+    {
+      "key": "heltec-wireless-paper-inkhud",
+      "platformioTarget": "heltec-wireless-paper-inkhud",
+      "variantName": "heltec-wireless-paper-inkhud",
+      "displayName": "heltec-wireless-paper-inkhud",
+      "architecture": "esp32-s3",
+      "hwModel": 910,
+      "hwModelSlug": "HELTEC_WIRELESS_PAPER_INKHUD",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "heltec-wireless-paper-inkhud.svg"
+      ],
+      "tags": [],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": true,
+      "partitionScheme": ""
+    },
+    {
+      "key": "m5stack-cardputer-adv",
+      "platformioTarget": "m5stack-cardputer-adv",
+      "variantName": "m5stack-cardputer-adv",
+      "displayName": "m5stack-cardputer-adv",
+      "architecture": "esp32-s3",
+      "hwModel": 902,
+      "hwModelSlug": "M5STACK_CARDPUTER_ADV",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "m5stack-cardputer-adv.svg"
+      ],
+      "tags": [],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "m5stack-cores3",
+      "platformioTarget": "m5stack-cores3",
+      "variantName": "m5stack-cores3",
+      "displayName": "m5stack-cores3",
+      "architecture": "esp32-s3",
+      "hwModel": 911,
+      "hwModelSlug": "M5STACK_CORES3",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "m5stack-cores3.svg"
+      ],
+      "tags": [],
+      "requiresDfu": false,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "t-echo-inkhud",
+      "platformioTarget": "t-echo-inkhud",
+      "variantName": "t-echo-inkhud",
+      "displayName": "t-echo-inkhud",
+      "architecture": "nrf52840",
+      "hwModel": 912,
+      "hwModelSlug": "T_ECHO_INKHUD",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "t-echo-inkhud.svg"
+      ],
+      "tags": [],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": true,
+      "partitionScheme": ""
+    },
+    {
+      "key": "thinknode_m1-inkhud",
+      "platformioTarget": "thinknode_m1-inkhud",
+      "variantName": "thinknode_m1-inkhud",
+      "displayName": "thinknode_m1-inkhud",
+      "architecture": "nrf52840",
+      "hwModel": 914,
+      "hwModelSlug": "THINKNODE_M1_INKHUD",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "thinknode_m1-inkhud.svg"
+      ],
+      "tags": [],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": true,
+      "partitionScheme": ""
+    },
+    {
+      "key": "thinknode_m4",
+      "platformioTarget": "thinknode_m4",
+      "variantName": "thinknode_m4",
+      "displayName": "thinknode_m4",
+      "architecture": "nrf52840",
+      "hwModel": 915,
+      "hwModelSlug": "THINKNODE_M4",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "thinknode_m4.svg"
+      ],
+      "tags": [],
+      "requiresDfu": true,
+      "hasMui": false,
+      "hasInkHud": false,
+      "partitionScheme": ""
+    },
+    {
+      "key": "wio-sdk-wm1110",
+      "platformioTarget": "wio-sdk-wm1110",
+      "variantName": "wio-sdk-wm1110",
+      "displayName": "wio-sdk-wm1110",
+      "architecture": "nrf52840",
+      "hwModel": 916,
+      "hwModelSlug": "WIO_SDK_WM1110",
+      "activelySupported": true,
+      "supportLevel": 3,
+      "images": [
+        "wio-sdk-wm1110.svg"
+      ],
+      "tags": [],
       "requiresDfu": true,
       "hasMui": false,
       "hasInkHud": false,
@@ -257,6 +1272,26 @@
             "updateBin": "firmware-elecrow-adv1-43-50-70-tft-2.8.3.65961e2.bin"
           },
           {
+            "board": "heltec-v3",
+            "variantName": "heltec-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-v3",
+            "mtJson": "firmware-heltec-v3-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-heltec-v3-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-heltec-v3-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "heltec-v4",
+            "variantName": "heltec-v4",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-v4",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-v4",
+            "mtJson": "firmware-heltec-v4-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-heltec-v4-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-heltec-v4-2.8.3.65961e2.bin"
+          },
+          {
             "board": "heltec-v4-r8-tft",
             "variantName": "heltec-v4-r8-tft",
             "platform": "esp32s3",
@@ -277,6 +1312,36 @@
             "updateBin": "firmware-heltec-v4-tft-2.8.3.65961e2.bin"
           },
           {
+            "board": "heltec-wireless-paper",
+            "variantName": "heltec-wireless-paper",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wireless-paper",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wireless-paper",
+            "mtJson": "firmware-heltec-wireless-paper-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-heltec-wireless-paper-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-heltec-wireless-paper-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "heltec-wireless-paper-inkhud",
+            "variantName": "heltec-wireless-paper-inkhud",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wireless-paper-inkhud",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wireless-paper-inkhud",
+            "mtJson": "firmware-heltec-wireless-paper-inkhud-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-heltec-wireless-paper-inkhud-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-heltec-wireless-paper-inkhud-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "heltec-wireless-tracker",
+            "variantName": "heltec-wireless-tracker",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wireless-tracker",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wireless-tracker",
+            "mtJson": "firmware-heltec-wireless-tracker-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-heltec-wireless-tracker-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-heltec-wireless-tracker-2.8.3.65961e2.bin"
+          },
+          {
             "board": "heltec-wireless-tracker-v2",
             "variantName": "heltec-wireless-tracker-v2",
             "platform": "esp32s3",
@@ -285,6 +1350,46 @@
             "mtJson": "firmware-heltec-wireless-tracker-v2-2.8.3.65961e2.mt.json",
             "factoryBin": "firmware-heltec-wireless-tracker-v2-2.8.3.65961e2.factory.bin",
             "updateBin": "firmware-heltec-wireless-tracker-v2-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "heltec-wsl-v3",
+            "variantName": "heltec-wsl-v3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wsl-v3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wsl-v3",
+            "mtJson": "firmware-heltec-wsl-v3-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-heltec-wsl-v3-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-heltec-wsl-v3-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "m5stack-cardputer-adv",
+            "variantName": "m5stack-cardputer-adv",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/m5stack-cardputer-adv",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/m5stack-cardputer-adv",
+            "mtJson": "firmware-m5stack-cardputer-adv-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-m5stack-cardputer-adv-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-m5stack-cardputer-adv-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "m5stack-cores3",
+            "variantName": "m5stack-cores3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/m5stack-cores3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/m5stack-cores3",
+            "mtJson": "firmware-m5stack-cores3-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-m5stack-cores3-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-m5stack-cores3-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "m5stack_solar_node",
+            "variantName": "m5stack_solar_node",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/m5stack_solar_node",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/m5stack_solar_node",
+            "mtJson": "firmware-m5stack_solar_node-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-m5stack_solar_node-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-m5stack_solar_node-2.8.3.65961e2.bin"
           },
           {
             "board": "makerfabs_nomad_terminal",
@@ -317,6 +1422,196 @@
             "updateBin": "firmware-mini-epaper-s3-2.8.3.65961e2.bin"
           },
           {
+            "board": "muzi-base",
+            "variantName": "muzi-base",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/muzi-base",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/muzi-base",
+            "mtJson": "firmware-muzi-base-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-muzi-base-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-muzi-base-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "nrf52_promicro_diy_tcxo",
+            "variantName": "nrf52_promicro_diy_tcxo",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/nrf52_promicro_diy_tcxo",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/nrf52_promicro_diy_tcxo",
+            "mtJson": "firmware-nrf52_promicro_diy_tcxo-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-nrf52_promicro_diy_tcxo-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-nrf52_promicro_diy_tcxo-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "rak4631",
+            "variantName": "rak4631",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak4631",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak4631",
+            "mtJson": "firmware-rak4631-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-rak4631-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-rak4631-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "rak_wismesh_tap_v2",
+            "variantName": "rak_wismesh_tap_v2",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak_wismesh_tap_v2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak_wismesh_tap_v2",
+            "mtJson": "firmware-rak_wismesh_tap_v2-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-rak_wismesh_tap_v2-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-rak_wismesh_tap_v2-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "rak_wismesh_tap_v2-tft",
+            "variantName": "rak_wismesh_tap_v2-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak_wismesh_tap_v2-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak_wismesh_tap_v2-tft",
+            "mtJson": "firmware-rak_wismesh_tap_v2-tft-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-rak_wismesh_tap_v2-tft-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-rak_wismesh_tap_v2-tft-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "rak_wismeshtag",
+            "variantName": "rak_wismeshtag",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak_wismeshtag",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak_wismeshtag",
+            "mtJson": "firmware-rak_wismeshtag-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-rak_wismeshtag-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-rak_wismeshtag-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "rak_wismeshtap",
+            "variantName": "rak_wismeshtap",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak_wismeshtap",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak_wismeshtap",
+            "mtJson": "firmware-rak_wismeshtap-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-rak_wismeshtap-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-rak_wismeshtap-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "seeed-sensecap-indicator",
+            "variantName": "seeed-sensecap-indicator",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed-sensecap-indicator",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed-sensecap-indicator",
+            "mtJson": "firmware-seeed-sensecap-indicator-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-seeed-sensecap-indicator-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-seeed-sensecap-indicator-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "seeed-sensecap-indicator-tft",
+            "variantName": "seeed-sensecap-indicator-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed-sensecap-indicator-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed-sensecap-indicator-tft",
+            "mtJson": "firmware-seeed-sensecap-indicator-tft-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-seeed-sensecap-indicator-tft-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-seeed-sensecap-indicator-tft-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "seeed-xiao-s3",
+            "variantName": "seeed-xiao-s3",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed-xiao-s3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed-xiao-s3",
+            "mtJson": "firmware-seeed-xiao-s3-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-seeed-xiao-s3-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-seeed-xiao-s3-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "seeed_mesh_tracker_X1",
+            "variantName": "seeed_mesh_tracker_X1",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_mesh_tracker_X1",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_mesh_tracker_X1",
+            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "seeed_meshpager_x2",
+            "variantName": "seeed_meshpager_x2",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_meshpager_x2",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_meshpager_x2",
+            "mtJson": "firmware-seeed_meshpager_x2-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-seeed_meshpager_x2-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-seeed_meshpager_x2-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "seeed_solar_node",
+            "variantName": "seeed_solar_node",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_solar_node",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_solar_node",
+            "mtJson": "firmware-seeed_solar_node-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_solar_node-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_solar_node-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "seeed_wio_tracker_L1",
+            "variantName": "seeed_wio_tracker_L1",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L1",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L1",
+            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "seeed_wio_tracker_L1_Pro_1W",
+            "variantName": "seeed_wio_tracker_L1_Pro_1W",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L1_Pro_1W",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L1_Pro_1W",
+            "mtJson": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "seeed_wio_tracker_L1_eink",
+            "variantName": "seeed_wio_tracker_L1_eink",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L1_eink",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L1_eink",
+            "mtJson": "firmware-seeed_wio_tracker_L1_eink-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1_eink-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1_eink-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "seeed_wio_tracker_L1_eink-inkhud",
+            "variantName": "seeed_wio_tracker_L1_eink-inkhud",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L1_eink-inkhud",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L1_eink-inkhud",
+            "mtJson": "firmware-seeed_wio_tracker_L1_eink-inkhud-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1_eink-inkhud-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1_eink-inkhud-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "seeed_wio_tracker_L2-tft",
+            "variantName": "seeed_wio_tracker_L2-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L2-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L2-tft",
+            "mtJson": "firmware-seeed_wio_tracker_L2-tft-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-seeed_wio_tracker_L2-tft-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-seeed_wio_tracker_L2-tft-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "seeed_xiao_nrf52840_kit",
+            "variantName": "seeed_xiao_nrf52840_kit",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_xiao_nrf52840_kit",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_xiao_nrf52840_kit",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.3.65961e2-ota.zip"
+          },
+          {
             "board": "t-beam-1w",
             "variantName": "t-beam-1w",
             "platform": "esp32s3",
@@ -325,6 +1620,226 @@
             "mtJson": "firmware-t-beam-1w-2.8.3.65961e2.mt.json",
             "factoryBin": "firmware-t-beam-1w-2.8.3.65961e2.factory.bin",
             "updateBin": "firmware-t-beam-1w-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "t-beam-bpf",
+            "variantName": "t-beam-bpf",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-beam-bpf",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-beam-bpf",
+            "mtJson": "firmware-t-beam-bpf-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-t-beam-bpf-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-t-beam-bpf-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "t-connect-pro",
+            "variantName": "t-connect-pro",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-connect-pro",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-connect-pro",
+            "mtJson": "firmware-t-connect-pro-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-t-connect-pro-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-t-connect-pro-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "t-deck",
+            "variantName": "t-deck",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-deck",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-deck",
+            "mtJson": "firmware-t-deck-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-t-deck-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-t-deck-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "t-deck-pro",
+            "variantName": "t-deck-pro",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-deck-pro",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-deck-pro",
+            "mtJson": "firmware-t-deck-pro-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-t-deck-pro-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-t-deck-pro-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "t-deck-pro-inkhud",
+            "variantName": "t-deck-pro-inkhud",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-deck-pro-inkhud",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-deck-pro-inkhud",
+            "mtJson": "firmware-t-deck-pro-inkhud-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-t-deck-pro-inkhud-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-t-deck-pro-inkhud-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "t-deck-tft",
+            "variantName": "t-deck-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-deck-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-deck-tft",
+            "mtJson": "firmware-t-deck-tft-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-t-deck-tft-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-t-deck-tft-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "t-echo",
+            "variantName": "t-echo",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo",
+            "mtJson": "firmware-t-echo-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-t-echo-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-t-echo-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "t-echo-inkhud",
+            "variantName": "t-echo-inkhud",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo-inkhud",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo-inkhud",
+            "mtJson": "firmware-t-echo-inkhud-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-t-echo-inkhud-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-t-echo-inkhud-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "t-echo-lite",
+            "variantName": "t-echo-lite",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo-lite",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo-lite",
+            "mtJson": "firmware-t-echo-lite-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-t-echo-lite-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-t-echo-lite-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "t-echo-plus",
+            "variantName": "t-echo-plus",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo-plus",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo-plus",
+            "mtJson": "firmware-t-echo-plus-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-t-echo-plus-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-t-echo-plus-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "t-echo-plus-inkhud",
+            "variantName": "t-echo-plus-inkhud",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo-plus-inkhud",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo-plus-inkhud",
+            "mtJson": "firmware-t-echo-plus-inkhud-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-t-echo-plus-inkhud-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-t-echo-plus-inkhud-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "thinknode_m1",
+            "variantName": "thinknode_m1",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m1",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m1",
+            "mtJson": "firmware-thinknode_m1-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-thinknode_m1-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-thinknode_m1-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "thinknode_m1-inkhud",
+            "variantName": "thinknode_m1-inkhud",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m1-inkhud",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m1-inkhud",
+            "mtJson": "firmware-thinknode_m1-inkhud-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-thinknode_m1-inkhud-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-thinknode_m1-inkhud-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "thinknode_m3",
+            "variantName": "thinknode_m3",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m3",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m3",
+            "mtJson": "firmware-thinknode_m3-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-thinknode_m3-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-thinknode_m3-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "thinknode_m4",
+            "variantName": "thinknode_m4",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m4",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m4",
+            "mtJson": "firmware-thinknode_m4-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-thinknode_m4-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-thinknode_m4-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "thinknode_m6",
+            "variantName": "thinknode_m6",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m6",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m6",
+            "mtJson": "firmware-thinknode_m6-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-thinknode_m6-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-thinknode_m6-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "thinknode_m8",
+            "variantName": "thinknode_m8",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m8",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m8",
+            "mtJson": "firmware-thinknode_m8-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-thinknode_m8-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-thinknode_m8-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "thinknode_m9",
+            "variantName": "thinknode_m9",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m9",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m9",
+            "mtJson": "firmware-thinknode_m9-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-thinknode_m9-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-thinknode_m9-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "thinknode_m9-tft",
+            "variantName": "thinknode_m9-tft",
+            "platform": "esp32s3",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m9-tft",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m9-tft",
+            "mtJson": "firmware-thinknode_m9-tft-2.8.3.65961e2.mt.json",
+            "factoryBin": "firmware-thinknode_m9-tft-2.8.3.65961e2.factory.bin",
+            "updateBin": "firmware-thinknode_m9-tft-2.8.3.65961e2.bin"
+          },
+          {
+            "board": "tracker-t1000-e",
+            "variantName": "tracker-t1000-e",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/tracker-t1000-e",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/tracker-t1000-e",
+            "mtJson": "firmware-tracker-t1000-e-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-tracker-t1000-e-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-tracker-t1000-e-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "wio-sdk-wm1110",
+            "variantName": "wio-sdk-wm1110",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/wio-sdk-wm1110",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/wio-sdk-wm1110",
+            "mtJson": "firmware-wio-sdk-wm1110-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-wio-sdk-wm1110-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-wio-sdk-wm1110-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "wio-tracker-wm1110",
+            "variantName": "wio-tracker-wm1110",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/wio-tracker-wm1110",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/wio-tracker-wm1110",
+            "mtJson": "firmware-wio-tracker-wm1110-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-wio-tracker-wm1110-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-wio-tracker-wm1110-2.8.3.65961e2-ota.zip"
           }
         ]
       }
