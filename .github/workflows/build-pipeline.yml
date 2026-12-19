@@ -156,6 +156,27 @@ jobs:
             git apply --ignore-whitespace --whitespace=fix "../overlay/patches/${patch}"
           done
 
+      - name: Ensure PlatformIO is available
+        run: |
+          if command -v pio >/dev/null 2>&1; then
+            echo "Using PlatformIO at $(command -v pio)"
+          elif [ -x /opt/pio-venv/bin/pio ]; then
+            echo "/opt/pio-venv/bin" >> "$GITHUB_PATH"
+            echo "Using PlatformIO at /opt/pio-venv/bin/pio"
+          else
+            venv="$HOME/.pio-venv"
+            if [ ! -x "$venv/bin/pio" ]; then
+              echo "PlatformIO not found; installing into $venv..."
+              if ! python3 -m venv "$venv"; then
+                echo "::error::python3 -m venv failed. Install python3-venv on the runner (e.g. sudo apt install -y python3-venv)."
+                exit 1
+              fi
+              "$venv/bin/pip" install --upgrade pip platformio
+            fi
+            echo "$venv/bin" >> "$GITHUB_PATH"
+            echo "Using PlatformIO at $venv/bin/pio"
+          fi
+
       - name: Build firmware target with PlatformIO
         working-directory: firmware
         env:
