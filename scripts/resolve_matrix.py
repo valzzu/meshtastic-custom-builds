@@ -314,6 +314,7 @@ def resolve_plan(
                     "optional_modules": cv_mods,
                     "skip_littlefs": bool(cv.get("skip_littlefs", False)),
                     "build_flags": "",
+                    "firmware_ref": "",
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
                 }
@@ -343,6 +344,7 @@ def resolve_plan(
                     "optional_modules": "",
                     "skip_littlefs": False,
                     "build_flags": "",
+                    "firmware_ref": "",
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
                 }
@@ -366,7 +368,15 @@ def resolve_plan(
                     continue
 
             profile_name = profile["profile_name"]
-            prs = " ".join(str(p).strip() for p in profile.get("upstream_prs", []) if str(p).strip())
+            # `checkout_pr: <num>` builds from the PR's own head (refs/pull/<num>/head, i.e. the PR's
+            # base branch + PR) instead of the release tag; that PR is then not applied as a diff.
+            checkout_pr = str(profile.get("checkout_pr", "") or "").strip()
+            firmware_ref = f"refs/pull/{checkout_pr}/head" if checkout_pr else ""
+            prs = " ".join(
+                str(p).strip()
+                for p in profile.get("upstream_prs", [])
+                if str(p).strip() and str(p).strip() != checkout_pr
+            )
             patches = " ".join(str(p).strip() for p in profile.get("local_patches", []) if str(p).strip())
             build_flags = str(profile.get("build_flags", "") or "").strip()
             target_spec = profile.get("target_variants", ["all"])
@@ -436,6 +446,7 @@ def resolve_plan(
                     "optional_modules": combined_mods,
                     "skip_littlefs": skip_littlefs,
                     "build_flags": build_flags,
+                    "firmware_ref": firmware_ref,
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
                 }
@@ -484,7 +495,8 @@ def main() -> None:
     print(f"Active Folders ({len(active_folders)}): {active_folders}")
     print(f"Pending Builds ({len(matrix_items)}):")
     for item in matrix_items:
-        print(f"  - [{item['channel']}] {item['tag']} | {item['variant_name']} ({item['build_type']}) -> {item['output_subpath']}")
+        ref = f" @ {item['firmware_ref']}" if item.get("firmware_ref") else ""
+        print(f"  - [{item['channel']}] {item['tag']}{ref} | {item['variant_name']} ({item['build_type']}) -> {item['output_subpath']}")
     print(f"has_builds: {has_builds}")
     print("=" * 60)
 

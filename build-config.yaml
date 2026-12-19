@@ -236,6 +236,12 @@ variants:
 #   - Explicit list     : e.g. ["station-g3"] or ["heltec-v4", "rak4631"]
 #
 # `exclude_variants` allows excluding specific variants (e.g. headless/e-ink).
+#
+# `checkout_pr: <num>` builds from the upstream PR's own head
+# (refs/pull/<num>/head = PR base branch, usually develop, + the PR) instead of
+# the release tag. Use it when a PR's diff does not apply to the release.
+# Output still lands in the active release folder; the exact commit is
+# recorded as `upstream_commit` / `firmware_ref` in build-manifest.json.
 
 custom_profiles:
   - profile_name: "pr-12663 - KeiMesh"
@@ -247,6 +253,7 @@ custom_profiles:
       Upstream PR #12663: Add KeiMesh I2C keypad and KeiMesh variant.
       * **KeiMesh I2C keypad:** 4x3 phone-style keypad (CH32V003 @ I2C `0x5E`) with on-device multi-tap, mapped to InputBroker events.
       * **KeiMesh board:** Pro Micro nRF52840 + Elecrow LR1262, SH1106 OLED, WS-003CB scroll wheel, buzzer, no GPS (`PRIVATE_HW`).
+    checkout_pr: 12663
     upstream_prs:
       - 12663
     local_patches: []
@@ -265,6 +272,7 @@ custom_profiles:
       connected client so the app can read the signal quality of the indirect path
       (`rx_snr`, `rx_rssi`, `relay_node`, `hop_start - hop_limit`). LoRa transports only.
       `packet.from == myNodeId` is the app-side discriminator; no protobuf changes.
+    checkout_pr: 12663
     upstream_prs:
       - 12663
     local_patches:

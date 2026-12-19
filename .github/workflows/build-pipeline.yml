@@ -75,7 +75,7 @@ jobs:
           python3 scripts/resolve_matrix.py
 
   compile:
-    name: Compile ${{ matrix.variant_name }} (${{ matrix.build_type }} @ ${{ matrix.tag }})
+    name: Compile ${{ matrix.variant_name }} (${{ matrix.build_type }} @ ${{ matrix.firmware_ref || matrix.tag }})
     needs: plan
     if: needs.plan.outputs.has_builds == 'true'
     runs-on: [self-hosted, meshtastic-builder]
@@ -101,7 +101,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: meshtastic/firmware
-          ref: ${{ matrix.tag }}
+          ref: ${{ matrix.firmware_ref || matrix.tag }}
           submodules: recursive
           path: firmware
 
@@ -382,6 +382,7 @@ jobs:
               'upstream_prs': '${{ matrix.upstream_prs }}',
               'local_patches': '${{ matrix.local_patches }}',
               'build_flags': '${{ matrix.build_flags }}',
+              'firmware_ref': '${{ matrix.firmware_ref }}',
               'upstream_commit': '$UPSTREAM_SHA',
               'build_timestamp': '$BUILD_TIME',
               'output_subpath': '${{ matrix.output_subpath }}',
