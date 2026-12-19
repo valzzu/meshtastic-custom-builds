@@ -81,6 +81,83 @@ def fetch_upstream_releases(per_page: int = 30) -> List[Dict[str, Any]]:
     return []
 
 
+def github_api_get(path: str) -> Optional[Any]:
+    """GET a GitHub API path (e.g. 'repos/o/r/commits?...'): `gh api` first, then HTTPS. None on failure."""
+    try:
+        result = subprocess.run(
+            ["gh", "api", path],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            encoding="utf-8",
+            errors="replace",
+            check=True,
+        )
+        if result.stdout:
+            return json.loads(result.stdout)
+    except (subprocess.SubprocessError, FileNotFoundError, json.JSONDecodeError):
+        pass
+
+    req = urllib.request.Request(
+        f"https://api.github.com/{path}",
+        headers={
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "meshtastic-custom-build-resolver",
+        },
+    )
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(req, timeout=20) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except (urllib.error.URLError, json.JSONDecodeError) as err:
+        print(f"[WARN] GitHub API request failed ({path}): {err}", file=sys.stderr)
+    return None
+
+
+def resolve_nightly_commits(branch: str, keep: int) -> Optional[List[Tuple[str, str]]]:
+    """
+    Resolves the nightly builds to keep, newest first, as (tag, commit_sha) pairs.
+
+    A nightly is the head of `branch` as of 00:00 UTC on a given day, so every pipeline
+    run during that day resolves the same commit (a cancelled run is simply picked up
+    by the next one). The last `keep` days are resolved; days without new commits
+    collapse into one nightly. The tag mimics release tags: v<major>.<minor>.<build>.<sha7>,
+    read from version.properties at that commit.
+
+    Returns None if the upstream API could not be reached.
+    """
+    from datetime import datetime, timedelta, timezone
+
+    midnight = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    results: List[Tuple[str, str]] = []
+    seen: set = set()
+    for day in range(max(keep, 0)):
+        until = (midnight - timedelta(days=day)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        commits = github_api_get(f"repos/{REPO_UPSTREAM}/commits?sha={branch}&until={until}&per_page=1")
+        if not isinstance(commits, list):
+            return None
+        if not commits:
+            break
+        sha = commits[0].get("sha", "")
+        if not sha or sha in seen:
+            continue
+        seen.add(sha)
+
+        props = github_api_get(f"repos/{REPO_UPSTREAM}/contents/version.properties?ref={sha}")
+        if not isinstance(props, dict) or "content" not in props:
+            return None
+        import base64
+
+        text = base64.b64decode(props["content"]).decode("utf-8", errors="replace")
+        ver = {k: v for k, v in re.findall(r"^\s*(major|minor|build)\s*=\s*(\d+)", text, re.M)}
+        if len(ver) != 3:
+            print(f"[WARN] Could not parse version.properties at {sha}", file=sys.stderr)
+            return None
+        results.append((f"v{ver['major']}.{ver['minor']}.{ver['build']}.{sha[:7]}", sha))
+    return results
+
+
 def classify_release(release: Dict[str, Any]) -> Optional[str]:
     """
     Classifies a Meshtastic release into 'alpha' or 'beta'.
@@ -282,8 +359,29 @@ def resolve_plan(
         if clean_force_tag and clean_force_tag not in active_targets:
             active_targets[clean_force_tag] = determine_tag_channel(clean_force_tag, releases)
 
+    # Nightly builds of the upstream development branch (see resolve_nightly_commits).
+    # nightly_refs maps nightly tag -> exact commit, which is what gets checked out.
+    nightly_refs: Dict[str, str] = {}
+    preserved_folders: List[str] = []
+    if release_channels.get("track_nightly", False):
+        nightly_branch = str(release_channels.get("nightly_branch", "develop")).strip() or "develop"
+        keep_latest_nightly = int(retention.get("keep_latest_nightly", 1))
+        nightlies = resolve_nightly_commits(nightly_branch, keep_latest_nightly)
+        if nightlies is None:
+            # Upstream unreachable: keep the nightly folders we already have, build nothing new.
+            print("[WARN] Could not resolve nightly commits; keeping existing nightly folders", file=sys.stderr)
+            if builds_dir.is_dir():
+                preserved_folders = sorted(
+                    item.name for item in builds_dir.iterdir() if item.is_dir() and item.name.startswith("nightly-")
+                )
+        else:
+            for tag, sha in nightlies:
+                if tag not in active_targets:
+                    active_targets[tag] = "nightly"
+                    nightly_refs[tag] = sha
+
     # Active folders that retention should preserve (e.g. ['alpha-v2.8.1.8e6a88d', 'beta-v2.7.26.54e0d8d'])
-    active_folders = [f"{ch}-{tag}" for tag, ch in active_targets.items()]
+    active_folders = [f"{ch}-{tag}" for tag, ch in active_targets.items()] + preserved_folders
 
     matrix_items: List[Dict[str, Any]] = []
 
@@ -314,7 +412,7 @@ def resolve_plan(
                     "optional_modules": cv_mods,
                     "skip_littlefs": bool(cv.get("skip_littlefs", False)),
                     "build_flags": "",
-                    "firmware_ref": "",
+                    "firmware_ref": nightly_refs.get(tag, ""),
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
                 }
@@ -344,7 +442,7 @@ def resolve_plan(
                     "optional_modules": "",
                     "skip_littlefs": False,
                     "build_flags": "",
-                    "firmware_ref": "",
+                    "firmware_ref": nightly_refs.get(tag, ""),
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
                 }
@@ -371,7 +469,10 @@ def resolve_plan(
             # `checkout_pr: <num>` builds from the PR's own head (refs/pull/<num>/head, i.e. the PR's
             # base branch + PR) instead of the release tag; that PR is then not applied as a diff.
             checkout_pr = str(profile.get("checkout_pr", "") or "").strip()
-            firmware_ref = f"refs/pull/{checkout_pr}/head" if checkout_pr else ""
+            if checkout_pr and tag in nightly_refs:
+                # A checkout_pr profile builds the PR's own head, not the nightly commit.
+                continue
+            firmware_ref = f"refs/pull/{checkout_pr}/head" if checkout_pr else nightly_refs.get(tag, "")
             prs = " ".join(
                 str(p).strip()
                 for p in profile.get("upstream_prs", [])

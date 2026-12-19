@@ -1,0 +1,47 @@
+From: Petri <petri.simolin@gmail.com>
+Subject: [PATCH] mesh: forward overheard rebroadcasts of our own packets to the phone (2.7.x)
+
+Base: meshtastic/firmware @ v2.7.26.54e0d8d
+      (2.7.x port of rebroadcast-snr-notification.patch: on 2.7 the
+      "someone rebroadcasting for us" branch still lives in
+      ReliableRouter::shouldFilterReceived, and isLoRaTransport() does not exist)
+
+When a neighbour rebroadcasts a packet we originated, we already detect it via
+p->from == getNodeNum(). Forward a copy of that packet to the connected client
+so the application can read the signal quality of the indirect path: rx_snr,
+rx_rssi, relay_node and hop_start - hop_limit. Guarded to LoRa transport, since
+SNR/RSSI are meaningless for MQTT-forwarded copies.
+
+No new protobuf message is needed - packet.from == myNodeId is an unambiguous
+app-side discriminator, as nodes never forward a packet back to its originator.
+
+Apply with:  git apply rebroadcast-snr-notification-2.7.patch
+         or: patch -p1 < rebroadcast-snr-notification-2.7.patch
+
+diff --git a/src/mesh/ReliableRouter.cpp b/src/mesh/ReliableRouter.cpp
+index 42c24c7..560c042 100644
+--- a/src/mesh/ReliableRouter.cpp
++++ b/src/mesh/ReliableRouter.cpp
+@@ -1,5 +1,6 @@
+ #include "ReliableRouter.h"
+ #include "Default.h"
++#include "MeshService.h"
+ #include "MeshTypes.h"
+ #include "NodeDB.h"
+ #include "configuration.h"
+@@ -42,6 +43,15 @@ bool ReliableRouter::shouldFilterReceived(const meshtastic_MeshPacket *p)
+     if (p->from == getNodeNum()) {
+         printPacket("Rx someone rebroadcasting for us", p);
+ 
++        // Notify the application so it can observe the signal quality of the rebroadcast path.
++        // rx_snr, rx_rssi, relay_node, hop_start/limit are all populated by the radio layer.
++        // packet.from == myNodeId is the app-side discriminator for this event type.
++        if (p->transport_mechanism == meshtastic_MeshPacket_TransportMechanism_TRANSPORT_LORA) {
++            meshtastic_MeshPacket *copy = packetPool.allocCopy(*p);
++            if (copy)
++                service->sendToPhone(copy);
++        }
++
+         // We are seeing someone rebroadcast one of our broadcast attempts.
+         // If this is the first time we saw this, cancel any retransmissions we have queued up and generate an internal ack for
+         // the original sending process.

@@ -396,8 +396,12 @@ def generate_index_markdown(builds: List[Dict[str, Any]], active_folders: List[s
         ])
 
         for b in builds:
-            ch_badge = f"**{b['channel'].upper()}**" if b['channel'] in ('alpha', 'beta') else b['channel']
-            tag_link = f"[`{b['tag']}`](https://github.com/meshtastic/firmware/releases/tag/{b['tag']})"
+            ch_badge = f"**{b['channel'].upper()}**" if b['channel'] in ('alpha', 'beta', 'nightly') else b['channel']
+            if b['channel'] == 'nightly' and b['upstream_commit']:
+                # Nightlies are development-branch commits, not tagged releases
+                tag_link = f"[`{b['tag']}`](https://github.com/meshtastic/firmware/commit/{b['upstream_commit']})"
+            else:
+                tag_link = f"[`{b['tag']}`](https://github.com/meshtastic/firmware/releases/tag/{b['tag']})"
             prs_str = b['upstream_prs'] or "_None_"
             if b['upstream_prs']:
                 prs_list = [
@@ -523,6 +527,8 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
 
             release_id = f"{release_folder}/{profile_name}"
             release_title = f"{version}/{short_profile}"
+            if channel == "nightly":
+                release_title = f"{version} nightly/{short_profile}"
 
             quoted_release = urllib.parse.quote(release_folder)
             quoted_profile = urllib.parse.quote(profile_name)
@@ -650,7 +656,8 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
                     devices_by_key[device_key] = device_record
 
             if targets:
-                upstream_notes = fetch_upstream_release_notes(version)
+                # Nightlies have no upstream release notes
+                upstream_notes = "" if channel == "nightly" else fetch_upstream_release_notes(version)
                 rel_entry = {
                     "id": release_id,
                     "title": release_title,
@@ -668,6 +675,7 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
                 if channel in ("beta", "stable"):
                     releases_stable.append(rel_entry)
                 else:
+                    # alpha and nightly (nightly titles say "nightly"; the flasher only knows alpha/stable)
                     releases_alpha.append(rel_entry)
 
     # Sort devices by supportLevel then displayName

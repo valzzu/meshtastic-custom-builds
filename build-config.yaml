@@ -11,6 +11,12 @@
 release_channels:
   track_alpha: true
   track_beta: true
+  # Nightly: head of `nightly_branch` as of 00:00 UTC each day, published as
+  # builds/nightly-v<version>.<sha7>/ (version from upstream version.properties,
+  # so min_version / max_version apply as usual). Profiles with checkout_pr are
+  # skipped; a profile can opt out with `channels: ["alpha", "beta"]`.
+  track_nightly: true
+  nightly_branch: "develop"
   # Explicit tags to always build/keep regardless of alpha/beta status (optional)
   pinned_tags: []
 
@@ -18,6 +24,8 @@ retention:
   # Retain the latest N releases per channel in ./builds/
   keep_latest_alpha: 3
   keep_latest_beta: 3
+  # Number of most recent days of nightlies to keep (days without new commits collapse)
+  keep_latest_nightly: 1
 
 # ============================================================================
 # 2. BOARD VARIANTS
@@ -41,60 +49,33 @@ variants:
       min_version: "2.8.3"
       display_name: "KeiMesh"
 
+    # Pro Micro nRF52840 + EBYTE E22-900M30S (variants/nrf52840/diy/WashTastic).
+    # Built as vanilla and as part of the mapper profile.
+    - name: "WashTastic"
+      pio_env: "WashTastic"
+      build_vanilla: true
+      min_version: "2.7.26"
+      display_name: "WashTastic"
+
+    # Boards still at min_version 2.8.3 do not exist in the 2.7.26 tree.
+
     # esp32s3 
-    - { name: "heltec-v3", pio_env: "heltec-v3", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "heltec-v4", pio_env: "heltec-v4", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "heltec-wireless-paper", pio_env: "heltec-wireless-paper", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "heltec-wireless-paper-inkhud", pio_env: "heltec-wireless-paper-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "heltec-wireless-tracker", pio_env: "heltec-wireless-tracker", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "heltec-wireless-tracker-v2", pio_env: "heltec-wireless-tracker-v2", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "heltec-wsl-v3", pio_env: "heltec-wsl-v3", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "m5stack-cardputer-adv", pio_env: "m5stack-cardputer-adv", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "m5stack-cores3", pio_env: "m5stack-cores3", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "m5stack_solar_node", pio_env: "m5stack_solar_node", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "rak_wismesh_tap_v2", pio_env: "rak_wismesh_tap_v2", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "rak_wismesh_tap_v2-tft", pio_env: "rak_wismesh_tap_v2-tft", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed-sensecap-indicator", pio_env: "seeed-sensecap-indicator", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed-sensecap-indicator-tft", pio_env: "seeed-sensecap-indicator-tft", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed-xiao-s3", pio_env: "seeed-xiao-s3", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "heltec-v3", pio_env: "heltec-v3", build_vanilla: false, min_version: "2.7.26" }
+    - { name: "heltec-v4", pio_env: "heltec-v4", build_vanilla: false, min_version: "2.7.26" }
+    - { name: "seeed-xiao-s3", pio_env: "seeed-xiao-s3", build_vanilla: false, min_version: "2.7.26" }
     - { name: "seeed_meshpager_x2", pio_env: "seeed_meshpager_x2", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed_wio_tracker_L2-tft", pio_env: "seeed_wio_tracker_L2-tft", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-beam-1w", pio_env: "t-beam-1w", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-beam-bpf", pio_env: "t-beam-bpf", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-connect-pro", pio_env: "t-connect-pro", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-deck", pio_env: "t-deck", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-deck-pro", pio_env: "t-deck-pro", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-deck-pro-inkhud", pio_env: "t-deck-pro-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-deck-tft", pio_env: "t-deck-tft", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "thinknode_m9", pio_env: "thinknode_m9", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "t-deck-pro", pio_env: "t-deck-pro", build_vanilla: false, min_version: "2.7.26" }
+    - { name: "t-deck-tft", pio_env: "t-deck-tft", build_vanilla: false, min_version: "2.7.26" }
     - { name: "thinknode_m9-tft", pio_env: "thinknode_m9-tft", build_vanilla: false, min_version: "2.8.3" }
     # nrf52840
-    - { name: "muzi-base", pio_env: "muzi-base", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "nrf52_promicro_diy_tcxo", pio_env: "nrf52_promicro_diy_tcxo", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "rak4631", pio_env: "rak4631", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "rak_wismeshtag", pio_env: "rak_wismeshtag", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "rak_wismeshtap", pio_env: "rak_wismeshtap", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "nrf52_promicro_diy_tcxo", pio_env: "nrf52_promicro_diy_tcxo", build_vanilla: false, min_version: "2.7.26" }
+    - { name: "rak4631", pio_env: "rak4631", build_vanilla: false, min_version: "2.7.26" }
+    - { name: "rak_wismeshtag", pio_env: "rak_wismeshtag", build_vanilla: false, min_version: "2.7.26" }
     - { name: "seeed_mesh_tracker_X1", pio_env: "seeed_mesh_tracker_X1", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed_solar_node", pio_env: "seeed_solar_node", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed_wio_tracker_L1", pio_env: "seeed_wio_tracker_L1", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed_wio_tracker_L1_Pro_1W", pio_env: "seeed_wio_tracker_L1_Pro_1W", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed_wio_tracker_L1_eink", pio_env: "seeed_wio_tracker_L1_eink", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed_wio_tracker_L1_eink-inkhud", pio_env: "seeed_wio_tracker_L1_eink-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "seeed_xiao_nrf52840_kit", pio_env: "seeed_xiao_nrf52840_kit", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-echo", pio_env: "t-echo", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-echo-inkhud", pio_env: "t-echo-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-echo-lite", pio_env: "t-echo-lite", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-echo-plus", pio_env: "t-echo-plus", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "t-echo-plus-inkhud", pio_env: "t-echo-plus-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "thinknode_m1", pio_env: "thinknode_m1", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "thinknode_m1-inkhud", pio_env: "thinknode_m1-inkhud", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "thinknode_m3", pio_env: "thinknode_m3", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "thinknode_m4", pio_env: "thinknode_m4", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "thinknode_m6", pio_env: "thinknode_m6", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "thinknode_m8", pio_env: "thinknode_m8", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "tracker-t1000-e", pio_env: "tracker-t1000-e", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "wio-sdk-wm1110", pio_env: "wio-sdk-wm1110", build_vanilla: false, min_version: "2.8.3" }
-    - { name: "wio-tracker-wm1110", pio_env: "wio-tracker-wm1110", build_vanilla: false, min_version: "2.8.3" }
+    - { name: "seeed_wio_tracker_L1", pio_env: "seeed_wio_tracker_L1", build_vanilla: false, min_version: "2.7.26" }
+    - { name: "seeed_xiao_nrf52840_kit", pio_env: "seeed_xiao_nrf52840_kit", build_vanilla: false, min_version: "2.7.26" }
+    - { name: "tracker-t1000-e", pio_env: "tracker-t1000-e", build_vanilla: false, min_version: "2.7.26" }
+    - { name: "wio-tracker-wm1110", pio_env: "wio-tracker-wm1110", build_vanilla: false, min_version: "2.7.26" }
 # ============================================================================
 # 3. CUSTOM BUILD PROFILES (PRs, Patches & Feature Modules)
 # ============================================================================
@@ -120,7 +101,7 @@ variants:
 # recorded as `upstream_commit` / `firmware_ref` in build-manifest.json.
 
 custom_profiles:
-  - profile_name: "pr-12663 - KeiMesh"
+  - profile_name: "KeiMesh"
     short_name: "KeiMesh"
     enabled: true
     min_version: "2.8.3"
@@ -136,7 +117,7 @@ custom_profiles:
     target_variants:
       - "keimesh"
 
-  - profile_name: "pr-12663 - KeiMesh + Rebroadcast SNR"
+  - profile_name: "KeiMesh + mapper patch"
     short_name: "KeiMesh-mapper"
     enabled: true
     min_version: "2.8.3"
@@ -156,7 +137,31 @@ custom_profiles:
     target_variants:
       - "keimesh"
 
-  - profile_name: "rebroadcast-snr - All Nodes"
+  # The mapper profile is split by firmware line because the patch differs:
+  # 2.7.x hooks ReliableRouter::shouldFilterReceived, 2.8.3+ hooks
+  # ReliableRouter::perhapsGenerateImplicitAckForOwnOverheard. Both entries
+  # share profile_name (and so the output folder); keep the text in sync.
+  - profile_name: "mapper patch"
+    short_name: "mapper firmware"
+    enabled: true
+    min_version: "2.7.26"
+    max_version: "2.7.999"
+    summary: "Forward overheard rebroadcasts of our own packets to the phone (every release board)"
+    description: |
+      Local `rebroadcast-snr-notification.patch` applied to every official Meshtastic release target:
+      When a neighbour rebroadcasts a packet this node originated, a copy is forwarded to the
+      connected client so the app can read the signal quality of the indirect path
+      (`rx_snr`, `rx_rssi`, `relay_node`, `hop_start - hop_limit`). LoRa transports only.
+      `packet.from == myNodeId` is the app-side discriminator; no protobuf changes.
+    upstream_prs: []
+    local_patches:
+      - "rebroadcast-snr-notification-2.7.patch"
+    target_variants:
+      - "all_upstream"
+    exclude_variants:
+      - "keimesh"
+
+  - profile_name: "mapper patch"
     short_name: "mapper firmware"
     enabled: true
     min_version: "2.8.3"
