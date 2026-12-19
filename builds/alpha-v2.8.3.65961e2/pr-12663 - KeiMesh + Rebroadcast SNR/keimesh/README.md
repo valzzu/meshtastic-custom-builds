@@ -1,7 +1,7 @@
 # PR Build: pr-12663 - KeiMesh + Rebroadcast SNR
 
 > **Target Release:** `alpha-v2.8.3.65961e2`  
-> **Generated:** `2026-12-19 11:29:55 UTC`  
+> **Generated:** `2026-12-19 11:34:34 UTC`  
 > **Profile Summary:** KeiMesh (PR #12663) + forward overheard rebroadcasts of our own packets to the phone  
 
 ---
