@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.555ebe4",
+  "build_epoch": 1797724800,
+  "platformioTarget": "seeed_wio_tracker_L1",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-seeed_wio_tracker_L1-2.8.4.555ebe4.elf",
+      "md5": "90c0b156330e15d9aefdfd69737ec6a9",
+      "bytes": 1220328
+    },
+    {
+      "name": "firmware-seeed_wio_tracker_L1-2.8.4.555ebe4.hex",
+      "md5": "a084ca2b2d7d4d83759f26a035345f91",
+      "bytes": 2109417
+    },
+    {
+      "name": "firmware-seeed_wio_tracker_L1-2.8.4.555ebe4.uf2",
+      "md5": "798c55ea1e60a8a1e189b3ed68927e81",
+      "bytes": 1500160
+    },
+    {
+      "name": "firmware-seeed_wio_tracker_L1-2.8.4.555ebe4-ota.zip",
+      "md5": "f13340a8c7e81faac7a9808f486dec49",
+      "bytes": 750941
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 105816,
+  "flash_bytes": 749928,
+  "hwModel": 99,
+  "hwModelSlug": "SEEED_WIO_TRACKER_L1",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Seeed Wio Tracker L1",
+  "supportLevel": 1,
+  "images": [
+    "wio_tracker_l1_case.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}
