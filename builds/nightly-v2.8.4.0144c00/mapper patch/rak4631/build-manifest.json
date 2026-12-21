@@ -1,0 +1,26 @@
+{
+  "tag": "v2.8.4.0144c00",
+  "channel": "nightly",
+  "build_type": "mapper patch",
+  "variant_name": "rak4631",
+  "pio_env": "rak4631",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification.patch",
+  "build_flags": "",
+  "firmware_ref": "0144c00a4dd832645cbf8a3845a4e799e4d5b803",
+  "upstream_commit": "0144c00a4dd832645cbf8a3845a4e799e4d5b803",
+  "build_timestamp": "2026-12-21T04:17:30Z",
+  "output_subpath": "builds/nightly-v2.8.4.0144c00/mapper patch/rak4631",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-rak4631-2.8.4.0144c00-ota.zip",
+    "firmware-rak4631-2.8.4.0144c00.hex",
+    "firmware-rak4631-2.8.4.0144c00.mt.json",
+    "firmware-rak4631-2.8.4.0144c00.uf2"
+  ]
+}
