@@ -1,91 +1,8 @@
 {
-  "generatedAt": "2026-12-21T07:44:09Z",
+  "generatedAt": "2026-12-21T22:10:02Z",
   "repo": "tylerpieper/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
-    {
-      "key": "axiometa-genesis-mini",
-      "platformioTarget": "axiometa-genesis-mini",
-      "variantName": "axiometa-genesis-mini",
-      "displayName": "Axiometa Genesis Mini",
-      "architecture": "esp32-s3",
-      "hwModel": 148,
-      "hwModelSlug": "AXIOMETA_GENESIS_MINI",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "axiometa-genesis-mini.svg"
-      ],
-      "tags": [],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "4MB"
-    },
-    {
-      "key": "elecrow-adv1-43-50-70-tft",
-      "platformioTarget": "elecrow-adv1-43-50-70-tft",
-      "variantName": "elecrow-adv1-43-50-70-tft",
-      "displayName": "Crowpanel Adv 4.3/5.0/7.0 TFT",
-      "architecture": "esp32-s3",
-      "hwModel": 97,
-      "hwModelSlug": "CROWPANEL",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "crowpanel_5_0.svg",
-        "crowpanel_7_0.svg"
-      ],
-      "tags": [
-        "Elecrow"
-      ],
-      "requiresDfu": true,
-      "hasMui": true,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
-      "key": "thinknode_m3",
-      "platformioTarget": "thinknode_m3",
-      "variantName": "thinknode_m3",
-      "displayName": "Elecrow ThinkNode M3",
-      "architecture": "nrf52840",
-      "hwModel": 115,
-      "hwModelSlug": "THINKNODE_M3",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "thinknode_m3.svg"
-      ],
-      "tags": [
-        "Elecrow"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "thinknode_m8",
-      "platformioTarget": "thinknode_m8",
-      "variantName": "thinknode_m8",
-      "displayName": "Elecrow ThinkNode M8",
-      "architecture": "nrf52840",
-      "hwModel": 130,
-      "hwModelSlug": "THINKNODE_M8",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "thinknode_m8.svg"
-      ],
-      "tags": [
-        "Elecrow"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
     {
       "key": "heltec-v3",
       "platformioTarget": "heltec-v3",
@@ -125,154 +42,7 @@
         "Heltec"
       ],
       "requiresDfu": true,
-      "hasMui": true,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
-      "key": "heltec-wireless-paper",
-      "platformioTarget": "heltec-wireless-paper",
-      "variantName": "heltec-wireless-paper",
-      "displayName": "Heltec Wireless Paper",
-      "architecture": "esp32-s3",
-      "hwModel": 49,
-      "hwModelSlug": "HELTEC_WIRELESS_PAPER",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "heltec-wireless-paper.svg"
-      ],
-      "tags": [
-        "Heltec"
-      ],
-      "requiresDfu": false,
       "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "8MB"
-    },
-    {
-      "key": "heltec-wsl-v3",
-      "platformioTarget": "heltec-wsl-v3",
-      "variantName": "heltec-wsl-v3",
-      "displayName": "Heltec Wireless Stick Lite V3",
-      "architecture": "esp32-s3",
-      "hwModel": 44,
-      "hwModelSlug": "HELTEC_WSL_V3",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "heltec-wsl-v3.svg"
-      ],
-      "tags": [
-        "Heltec"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "8MB"
-    },
-    {
-      "key": "heltec-wireless-tracker",
-      "platformioTarget": "heltec-wireless-tracker",
-      "variantName": "heltec-wireless-tracker",
-      "displayName": "Heltec Wireless Tracker V1.1",
-      "architecture": "esp32-s3",
-      "hwModel": 48,
-      "hwModelSlug": "HELTEC_WIRELESS_TRACKER",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "heltec-wireless-tracker.svg"
-      ],
-      "tags": [
-        "Heltec"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "8MB"
-    },
-    {
-      "key": "heltec-wireless-tracker-v2",
-      "platformioTarget": "heltec-wireless-tracker-v2",
-      "variantName": "heltec-wireless-tracker-v2",
-      "displayName": "Heltec Wireless Tracker V2",
-      "architecture": "esp32-s3",
-      "hwModel": 113,
-      "hwModelSlug": "HELTEC_WIRELESS_TRACKER_V2",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "heltec_wireless_tracker_v2.svg"
-      ],
-      "tags": [
-        "Heltec"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "mini-epaper-s3",
-      "platformioTarget": "mini-epaper-s3",
-      "variantName": "mini-epaper-s3",
-      "displayName": "LILYGO Mini ePaper S3 E-Ink",
-      "architecture": "esp32-s3",
-      "hwModel": 125,
-      "hwModelSlug": "MINI_EPAPER_S3",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "mini-epaper-s3.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "t-beam-1w",
-      "platformioTarget": "t-beam-1w",
-      "variantName": "t-beam-1w",
-      "displayName": "LILYGO T-Beam 1W",
-      "architecture": "esp32-s3",
-      "hwModel": 122,
-      "hwModelSlug": "TBEAM_1_WATT",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "tbeam-1w.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "t-deck",
-      "platformioTarget": "t-deck",
-      "variantName": "t-deck",
-      "displayName": "LILYGO T-Deck",
-      "architecture": "esp32-s3",
-      "hwModel": 50,
-      "hwModelSlug": "T_DECK",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "t-deck.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": true,
-      "hasMui": true,
       "hasInkHud": false,
       "partitionScheme": "16MB"
     },
@@ -291,111 +61,6 @@
       ],
       "tags": [
         "LilyGo"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
-      "key": "t-deck-pro-inkhud",
-      "platformioTarget": "t-deck-pro-inkhud",
-      "variantName": "t-deck-pro-inkhud",
-      "displayName": "LILYGO T-Deck Pro",
-      "architecture": "esp32-s3",
-      "hwModel": 102,
-      "hwModelSlug": "T_DECK_PRO",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "tdeck_pro.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": true,
-      "partitionScheme": "16MB"
-    },
-    {
-      "key": "t-echo",
-      "platformioTarget": "t-echo",
-      "variantName": "t-echo",
-      "displayName": "LILYGO T-Echo",
-      "architecture": "nrf52840",
-      "hwModel": 7,
-      "hwModelSlug": "T_ECHO",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "t-echo.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "t-echo-lite",
-      "platformioTarget": "t-echo-lite",
-      "variantName": "t-echo-lite",
-      "displayName": "LILYGO T-Echo Lite",
-      "architecture": "nrf52840",
-      "hwModel": 109,
-      "hwModelSlug": "T_ECHO_LITE",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "techo_lite.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "t-echo-plus",
-      "platformioTarget": "t-echo-plus",
-      "variantName": "t-echo-plus",
-      "displayName": "LILYGO T-Echo Plus",
-      "architecture": "nrf52840",
-      "hwModel": 33,
-      "hwModelSlug": "T_ECHO_PLUS",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "t-echo_plus.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "m5stack_solar_node",
-      "platformioTarget": "m5stack_solar_node",
-      "variantName": "m5stack_solar_node",
-      "displayName": "M5Stack SolarNode",
-      "architecture": "esp32-s3",
-      "hwModel": 154,
-      "hwModelSlug": "M5STACK_SOLAR_NODE",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "m5stack_solar_node.svg"
-      ],
-      "tags": [
-        "M5Stack"
       ],
       "requiresDfu": true,
       "hasMui": false,
@@ -446,69 +111,6 @@
       "partitionScheme": ""
     },
     {
-      "key": "rak_wismeshtap",
-      "platformioTarget": "rak_wismeshtap",
-      "variantName": "rak_wismeshtap",
-      "displayName": "RAK WisMesh Tap",
-      "architecture": "nrf52840",
-      "hwModel": 84,
-      "hwModelSlug": "WISMESH_TAP",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "rak-wismeshtap.svg"
-      ],
-      "tags": [
-        "RAK"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "rak_wismesh_tap_v2",
-      "platformioTarget": "rak_wismesh_tap_v2",
-      "variantName": "rak_wismesh_tap_v2",
-      "displayName": "RAK WisMesh Tap V2",
-      "architecture": "esp32-s3",
-      "hwModel": 116,
-      "hwModelSlug": "WISMESH_TAP_V2",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "rak-wismesh-tap-v2.svg"
-      ],
-      "tags": [
-        "RAK"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
-      "key": "rak_wismesh_tap_v2-tft",
-      "platformioTarget": "rak_wismesh_tap_v2-tft",
-      "variantName": "rak_wismesh_tap_v2-tft",
-      "displayName": "RAK WisMesh Tap V2",
-      "architecture": "esp32-s3",
-      "hwModel": 116,
-      "hwModelSlug": "WISMESH_TAP_V2",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "rak-wismesh-tap-v2.svg"
-      ],
-      "tags": [
-        "RAK"
-      ],
-      "requiresDfu": false,
-      "hasMui": true,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
       "key": "seeed_meshpager_x2",
       "platformioTarget": "seeed_meshpager_x2",
       "variantName": "seeed_meshpager_x2",
@@ -530,48 +132,6 @@
       "partitionScheme": "16MB"
     },
     {
-      "key": "seeed-sensecap-indicator",
-      "platformioTarget": "seeed-sensecap-indicator",
-      "variantName": "seeed-sensecap-indicator",
-      "displayName": "Seeed SenseCAP Indicator",
-      "architecture": "esp32-s3",
-      "hwModel": 70,
-      "hwModelSlug": "SENSECAP_INDICATOR",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "seeed-sensecap-indicator.svg"
-      ],
-      "tags": [
-        "Seeed"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "8MB"
-    },
-    {
-      "key": "seeed-sensecap-indicator-tft",
-      "platformioTarget": "seeed-sensecap-indicator-tft",
-      "variantName": "seeed-sensecap-indicator-tft",
-      "displayName": "Seeed SenseCAP Indicator",
-      "architecture": "esp32-s3",
-      "hwModel": 70,
-      "hwModelSlug": "SENSECAP_INDICATOR",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "seeed-sensecap-indicator.svg"
-      ],
-      "tags": [
-        "Seeed"
-      ],
-      "requiresDfu": false,
-      "hasMui": true,
-      "hasInkHud": false,
-      "partitionScheme": "8MB"
-    },
-    {
       "key": "seeed_mesh_tracker_X1",
       "platformioTarget": "seeed_mesh_tracker_X1",
       "variantName": "seeed_mesh_tracker_X1",
@@ -583,27 +143,6 @@
       "supportLevel": 1,
       "images": [
         "seeed_mesh_tracker_x1.svg"
-      ],
-      "tags": [
-        "Seeed"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "seeed_solar_node",
-      "platformioTarget": "seeed_solar_node",
-      "variantName": "seeed_solar_node",
-      "displayName": "Seeed SenseCAP Solar Node",
-      "architecture": "nrf52840",
-      "hwModel": 95,
-      "hwModelSlug": "SEEED_SOLAR_NODE",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "seeed_solar.svg"
       ],
       "tags": [
         "Seeed"
@@ -656,90 +195,6 @@
       "partitionScheme": ""
     },
     {
-      "key": "seeed_wio_tracker_L1_eink",
-      "platformioTarget": "seeed_wio_tracker_L1_eink",
-      "variantName": "seeed_wio_tracker_L1_eink",
-      "displayName": "Seeed Wio Tracker L1 E-Ink",
-      "architecture": "nrf52840",
-      "hwModel": 100,
-      "hwModelSlug": "SEEED_WIO_TRACKER_L1_EINK",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "wio_tracker_l1_eink.svg"
-      ],
-      "tags": [
-        "Seeed"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "seeed_wio_tracker_L1_eink-inkhud",
-      "platformioTarget": "seeed_wio_tracker_L1_eink-inkhud",
-      "variantName": "seeed_wio_tracker_L1_eink-inkhud",
-      "displayName": "Seeed Wio Tracker L1 E-Ink",
-      "architecture": "nrf52840",
-      "hwModel": 100,
-      "hwModelSlug": "SEEED_WIO_TRACKER_L1_EINK",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "wio_tracker_l1_eink.svg"
-      ],
-      "tags": [
-        "Seeed"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": true,
-      "partitionScheme": ""
-    },
-    {
-      "key": "seeed_wio_tracker_L1_Pro_1W",
-      "platformioTarget": "seeed_wio_tracker_L1_Pro_1W",
-      "variantName": "seeed_wio_tracker_L1_Pro_1W",
-      "displayName": "Seeed Wio Tracker L1 Pro 1W",
-      "architecture": "nrf52840",
-      "hwModel": 144,
-      "hwModelSlug": "SEEED_WIO_TRACKER_L1_PRO_1W",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "wio_tracker_l1_case.svg"
-      ],
-      "tags": [
-        "Seeed"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "seeed_wio_tracker_L2-tft",
-      "platformioTarget": "seeed_wio_tracker_L2-tft",
-      "variantName": "seeed_wio_tracker_L2-tft",
-      "displayName": "Seeed Wio Tracker L2",
-      "architecture": "esp32-s3",
-      "hwModel": 137,
-      "hwModelSlug": "SEEED_WIO_TRACKER_L2",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "wio_tracker_l2_case.svg"
-      ],
-      "tags": [
-        "Seeed"
-      ],
-      "requiresDfu": true,
-      "hasMui": true,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
       "key": "seeed_xiao_nrf52840_kit",
       "platformioTarget": "seeed_xiao_nrf52840_kit",
       "variantName": "seeed_xiao_nrf52840_kit",
@@ -761,41 +216,20 @@
       "partitionScheme": ""
     },
     {
-      "key": "thinknode_m1",
-      "platformioTarget": "thinknode_m1",
-      "variantName": "thinknode_m1",
-      "displayName": "ThinkNode M1",
+      "key": "seeed_xiao_nrf52840_kit_i2c",
+      "platformioTarget": "seeed_xiao_nrf52840_kit_i2c",
+      "variantName": "seeed_xiao_nrf52840_kit_i2c",
+      "displayName": "Seeed Xiao nRF52840 Kit (I2C D6/D7)",
       "architecture": "nrf52840",
-      "hwModel": 89,
-      "hwModelSlug": "THINKNODE_M1",
+      "hwModel": 88,
+      "hwModelSlug": "XIAO_NRF52_KIT",
       "activelySupported": true,
       "supportLevel": 1,
       "images": [
-        "thinknode_m1.svg"
+        "seeed_xiao_nrf52_kit.svg"
       ],
       "tags": [
-        "Elecrow"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "thinknode_m6",
-      "platformioTarget": "thinknode_m6",
-      "variantName": "thinknode_m6",
-      "displayName": "ThinkNode M6",
-      "architecture": "nrf52840",
-      "hwModel": 120,
-      "hwModelSlug": "THINKNODE_M6",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "thinknode_m6.svg"
-      ],
-      "tags": [
-        "Elecrow"
+        "Seeed"
       ],
       "requiresDfu": true,
       "hasMui": false,
@@ -824,109 +258,6 @@
       "partitionScheme": "16MB"
     },
     {
-      "key": "thinknode_m9",
-      "platformioTarget": "thinknode_m9",
-      "variantName": "thinknode_m9",
-      "displayName": "ThinkNode M9",
-      "architecture": "esp32-s3",
-      "hwModel": 131,
-      "hwModelSlug": "THINKNODE_M9",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "thinknode_m9.svg"
-      ],
-      "tags": [
-        "Elecrow"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
-      "key": "muzi-base",
-      "platformioTarget": "muzi-base",
-      "variantName": "muzi-base",
-      "displayName": "muzi BASE",
-      "architecture": "nrf52840",
-      "hwModel": 93,
-      "hwModelSlug": "MUZI_BASE",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "muzi_base.svg"
-      ],
-      "tags": [
-        "muzi"
-      ],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "t-echo-plus-inkhud",
-      "platformioTarget": "t-echo-plus-inkhud",
-      "variantName": "t-echo-plus-inkhud",
-      "displayName": "t-echo-plus-inkhud",
-      "architecture": "nrf52840",
-      "hwModel": 914,
-      "hwModelSlug": "T_ECHO_PLUS_INKHUD",
-      "activelySupported": true,
-      "supportLevel": 1,
-      "images": [
-        "t-echo-plus-inkhud.svg"
-      ],
-      "tags": [],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": true,
-      "partitionScheme": ""
-    },
-    {
-      "key": "makerfabs_nomad_terminal",
-      "platformioTarget": "makerfabs_nomad_terminal",
-      "variantName": "makerfabs_nomad_terminal",
-      "displayName": "Makerfabs Nomad Terminal",
-      "architecture": "esp32-s3",
-      "hwModel": 149,
-      "hwModelSlug": "MAKERFABS_NOMAD_TERMINAL",
-      "activelySupported": true,
-      "supportLevel": 2,
-      "images": [
-        "makerfabs_nomad_terminal.svg"
-      ],
-      "tags": [
-        "Makerfabs"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
-      "key": "makerfabs_nomad_terminal-tft",
-      "platformioTarget": "makerfabs_nomad_terminal-tft",
-      "variantName": "makerfabs_nomad_terminal-tft",
-      "displayName": "Makerfabs Nomad Terminal",
-      "architecture": "esp32-s3",
-      "hwModel": 149,
-      "hwModelSlug": "MAKERFABS_NOMAD_TERMINAL",
-      "activelySupported": true,
-      "supportLevel": 2,
-      "images": [
-        "makerfabs_nomad_terminal-tft.svg"
-      ],
-      "tags": [
-        "Makerfabs"
-      ],
-      "requiresDfu": false,
-      "hasMui": true,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
       "key": "keimesh",
       "platformioTarget": "keimesh",
       "variantName": "keimesh",
@@ -946,48 +277,6 @@
       "hasMui": false,
       "hasInkHud": false,
       "partitionScheme": ""
-    },
-    {
-      "key": "t-beam-bpf",
-      "platformioTarget": "t-beam-bpf",
-      "variantName": "t-beam-bpf",
-      "displayName": "LILYGO T-Beam BPF",
-      "architecture": "esp32-s3",
-      "hwModel": 124,
-      "hwModelSlug": "TBEAM_BPF",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "tbeam-bpf.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
-    },
-    {
-      "key": "t-connect-pro",
-      "platformioTarget": "t-connect-pro",
-      "variantName": "t-connect-pro",
-      "displayName": "LILYGO T-Connect Pro",
-      "architecture": "esp32-s3",
-      "hwModel": 147,
-      "hwModelSlug": "T_CONNECT_PRO",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "t-connect-pro.svg"
-      ],
-      "tags": [
-        "LilyGo"
-      ],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": "16MB"
     },
     {
       "key": "nrf52_promicro_diy_tcxo",
@@ -1064,139 +353,6 @@
       "supportLevel": 3,
       "images": [
         "WashTastic.svg"
-      ],
-      "tags": [],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "heltec-wireless-paper-inkhud",
-      "platformioTarget": "heltec-wireless-paper-inkhud",
-      "variantName": "heltec-wireless-paper-inkhud",
-      "displayName": "heltec-wireless-paper-inkhud",
-      "architecture": "esp32-s3",
-      "hwModel": 911,
-      "hwModelSlug": "HELTEC_WIRELESS_PAPER_INKHUD",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "heltec-wireless-paper-inkhud.svg"
-      ],
-      "tags": [],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": true,
-      "partitionScheme": ""
-    },
-    {
-      "key": "m5stack-cardputer-adv",
-      "platformioTarget": "m5stack-cardputer-adv",
-      "variantName": "m5stack-cardputer-adv",
-      "displayName": "m5stack-cardputer-adv",
-      "architecture": "esp32-s3",
-      "hwModel": 902,
-      "hwModelSlug": "M5STACK_CARDPUTER_ADV",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "m5stack-cardputer-adv.svg"
-      ],
-      "tags": [],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "m5stack-cores3",
-      "platformioTarget": "m5stack-cores3",
-      "variantName": "m5stack-cores3",
-      "displayName": "m5stack-cores3",
-      "architecture": "esp32-s3",
-      "hwModel": 912,
-      "hwModelSlug": "M5STACK_CORES3",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "m5stack-cores3.svg"
-      ],
-      "tags": [],
-      "requiresDfu": false,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "t-echo-inkhud",
-      "platformioTarget": "t-echo-inkhud",
-      "variantName": "t-echo-inkhud",
-      "displayName": "t-echo-inkhud",
-      "architecture": "nrf52840",
-      "hwModel": 913,
-      "hwModelSlug": "T_ECHO_INKHUD",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "t-echo-inkhud.svg"
-      ],
-      "tags": [],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": true,
-      "partitionScheme": ""
-    },
-    {
-      "key": "thinknode_m1-inkhud",
-      "platformioTarget": "thinknode_m1-inkhud",
-      "variantName": "thinknode_m1-inkhud",
-      "displayName": "thinknode_m1-inkhud",
-      "architecture": "nrf52840",
-      "hwModel": 915,
-      "hwModelSlug": "THINKNODE_M1_INKHUD",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "thinknode_m1-inkhud.svg"
-      ],
-      "tags": [],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": true,
-      "partitionScheme": ""
-    },
-    {
-      "key": "thinknode_m4",
-      "platformioTarget": "thinknode_m4",
-      "variantName": "thinknode_m4",
-      "displayName": "thinknode_m4",
-      "architecture": "nrf52840",
-      "hwModel": 916,
-      "hwModelSlug": "THINKNODE_M4",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "thinknode_m4.svg"
-      ],
-      "tags": [],
-      "requiresDfu": true,
-      "hasMui": false,
-      "hasInkHud": false,
-      "partitionScheme": ""
-    },
-    {
-      "key": "wio-sdk-wm1110",
-      "platformioTarget": "wio-sdk-wm1110",
-      "variantName": "wio-sdk-wm1110",
-      "displayName": "wio-sdk-wm1110",
-      "architecture": "nrf52840",
-      "hwModel": 917,
-      "hwModelSlug": "WIO_SDK_WM1110",
-      "activelySupported": true,
-      "supportLevel": 3,
-      "images": [
-        "wio-sdk-wm1110.svg"
       ],
       "tags": [],
       "requiresDfu": true,
@@ -1331,6 +487,16 @@
             "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.4.0144c00-ota.zip"
           },
           {
+            "board": "seeed_xiao_nrf52840_kit_i2c",
+            "variantName": "seeed_xiao_nrf52840_kit_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00-ota.zip"
+          },
+          {
             "board": "t-deck-pro",
             "variantName": "t-deck-pro",
             "platform": "esp32s3",
@@ -1404,6 +570,16 @@
             "mtJson": "firmware-WashTastic-2.8.4.0144c00.mt.json",
             "uf2File": "firmware-WashTastic-2.8.4.0144c00.uf2",
             "otaZip": "firmware-WashTastic-2.8.4.0144c00-ota.zip"
+          },
+          {
+            "board": "seeed_xiao_nrf52840_kit_i2c",
+            "variantName": "seeed_xiao_nrf52840_kit_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/nightly-v2.8.4.0144c00/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00-ota.zip"
           }
         ]
       },
@@ -1581,6 +757,16 @@
             "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.3.65961e2-ota.zip"
           },
           {
+            "board": "seeed_xiao_nrf52840_kit_i2c",
+            "variantName": "seeed_xiao_nrf52840_kit_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/mapper patch/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/mapper%20patch/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.3.65961e2-ota.zip"
+          },
+          {
             "board": "t-deck-pro",
             "variantName": "t-deck-pro",
             "platform": "esp32s3",
@@ -1633,661 +819,6 @@
         ]
       },
       {
-        "id": "alpha-v2.8.3.65961e2/pr-12663 - KeiMesh",
-        "title": "2.8.3.65961e2/KeiMesh",
-        "version": "2.8.3.65961e2",
-        "channel": "alpha",
-        "profile": "pr-12663 - KeiMesh",
-        "shortProfile": "KeiMesh",
-        "summary": "",
-        "description": "",
-        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.3.65961e2/pr-12663%20-%20KeiMesh/README.md",
-        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/pr-12663%20-%20KeiMesh",
-        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Add new device lilka variant by @258410 in https://github.com/meshtastic/firmware/pull/9131\n- Feat(radar): add radar minimap overlay to the Distance/Bearings frame by @egorsiniaev in https://github.com/meshtastic/firmware/pull/10224\n- Add support for InkHud on LilyGo t-Echo Plus by @flipperdolphin in https://github.com/meshtastic/firmware/pull/10564\n- Fixed pin state setup when SX126X_ANT_SW is defined by @AlexandrZloy in https://github.com/meshtastic/firmware/pull/10947\n- Extra repeats by @NomDeTom in https://github.com/meshtastic/firmware/pull/10962\n- Add MeshPager X2 support by @mverch67 in https://github.com/meshtastic/firmware/pull/11255\n- Feat(screen): stream the display framebuffer to local clients (DisplayFrame mirroring) by @jamesarich in https://github.com/meshtastic/firmware/pull/11681\n- Publish the Windows MSI to the nightly page and winget by @caveman99 in https://github.com/meshtastic/firmware/pull/11722\n- ESP32: don't strand LoRa packets across light sleep, and wake on SX128X_DIO1 by @NomDeTom in https://github.com/meshtastic/firmware/pull/11967\n- Fix Greek OLED_GR font and locale text width in BaseUI by @giannoug in https://github.com/meshtastic/firmware/pull/12000\n- Pin the RadioLib behaviour the firmware meets after a bump to master by @NomDeTom in https://github.com/meshtastic/firmware/pull/12040\n- Feat(station-g3): add software control for LNA via FEM interface by @tylerpieper in https://github.com/meshtastic/firmware/pull/12084\n- Leave TCXO powered during standby by @GUVWAF in https://github.com/meshtastic/firmware/pull/12119\n- Switch to C++20 everywhere by @vidplace7 in https://github.com/meshtastic/firmware/pull/12146\n- NRF52840: compute XEdDSA's R on the CC310; bump Crypto and nRFCrypto by @Kongduino in https://github.com/meshtastic/firmware/pull/12158\n- Meshnology W12: enable the L76K GNSS header by @klassie101 in https://github.com/meshtastic/firmware/pull/12161\n- RP2040/RP2350: stop forcing float scanf into the image by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12177\n- CLIENT_BASE: fill in broadcasts for favorited neighbors instead of canceling by @curlysasha in https://github.com/meshtastic/firmware/pull/12180\n- InkHUD: add System Info and Ext. Notification config pages by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12213\n- [hardware-support]  - Add MakerDiary Connect Kit nRF54L15 variant (LR1121 + WeAct 4.2\" E-Ink) by @sussydevil in https://github.com/meshtastic/firmware/pull/12235\n- AdminModule: trust from == 0 only when the dispatcher reports a local origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12242\n- Fix(telemetry): drop failed BME280 reads instead of reporting them by @NomDeTom in https://github.com/meshtastic/firmware/pull/12244\n- Portduino: read environment telemetry from shell commands (Sensors:) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12276\n- Set ClientNotification.type on every firmware notification by @jp-bennett in https://github.com/meshtastic/firmware/pull/12280\n- Report the BLE address in DeviceMetadata.ble_address by @jp-bennett in https://github.com/meshtastic/firmware/pull/12281\n- Implement LoRaConfig.transparent_mode (dumb LoRa modem) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12283\n- Add T-Deck Pro InkHUD support and improve touch navigation by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12285\n- NodeDB: hold environment satellites protobuf-encoded (~10 KB on nRF52) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12295\n- Meshtasticd: use a transparent-mode node as the radio by @jp-bennett in https://github.com/meshtastic/firmware/pull/12299\n- Portduino Sensors: add air quality types by @jp-bennett in https://github.com/meshtastic/firmware/pull/12305\n- AG3352 GPS update for ThinkNode M1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12306\n- Radio: optional buffered SPI transfers on nRF52 and ESP32 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12310\n- Rak3401-lr2021: document RAK13702 pin mapping by @Kongduino in https://github.com/meshtastic/firmware/pull/12321\n- Add millisecond precision to log timestamps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12323\n- GPS time: sub-second NMEA timing and PPS discipline by @jp-bennett in https://github.com/meshtastic/firmware/pull/12324\n- InkHUD: Step Counter by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12326\n- Report the nRF52 bootloader version in DeviceMetadata by @jamesarich in https://github.com/meshtastic/firmware/pull/12329\n- Radio: keep per-packet CAD logging off the radio path by @jp-bennett in https://github.com/meshtastic/firmware/pull/12333\n- Radio: turn RadioLib SPI paranoid mode off, check SetTx status by @jp-bennett in https://github.com/meshtastic/firmware/pull/12334\n- FEM LNA: add AUTO mode, chosen from the noise floor by @jp-bennett in https://github.com/meshtastic/firmware/pull/12380\n- Generate the sensitive-field registry from field_metadata by @vidplace7 in https://github.com/meshtastic/firmware/pull/12382\n- InkHUD: CardKB support and L1 E-Ink fixes by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12392\n- Add Heltec Mesh Pocket V2 variant (bring-up) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12398\n- CLIENT_BASE: relay a favorite's directly heard packets early by @curlysasha in https://github.com/meshtastic/firmware/pull/12401\n- Tak geochats by @jp-bennett in https://github.com/meshtastic/firmware/pull/12411\n- ESP32: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12412\n- Portduino: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12413\n- Portduino: optional web server port without TLS by @jamesarich in https://github.com/meshtastic/firmware/pull/12414\n- Serial module: run on meshtasticd over a host tty by @jamesarich in https://github.com/meshtastic/firmware/pull/12432\n- Add Meshnology W15 firmware support by @thebentern in https://github.com/meshtastic/firmware/pull/12460\n- Use std::erase / std::erase_if for container erasure by @vidplace7 in https://github.com/meshtastic/firmware/pull/12466\n- Add MAX31865 (RAK12022 PT100) environment sensor by @Kongduino in https://github.com/meshtastic/firmware/pull/12467\n- LR2021: run on DC-DC through RadioLib's public regulator API by @jp-bennett in https://github.com/meshtastic/firmware/pull/12476\n- Portduino: add Lora.IgnoreRelayNodes to drop frames by relay byte by @NomDeTom in https://github.com/meshtastic/firmware/pull/12483\n- Add M5Stack SolarNode variant by @caveman99 in https://github.com/meshtastic/firmware/pull/12487\n- Relay a received packet with the ciphertext it arrived with by @jp-bennett in https://github.com/meshtastic/firmware/pull/12492\n- T-Deck Pro: one build for V1.0 and V1.1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12494\n- ThinkNode M6: AG3352 GNSS firmware support by @mverch67 in https://github.com/meshtastic/firmware/pull/12501\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Stop logging cryptographic material and credentials by @Patrickschell609 in https://github.com/meshtastic/firmware/pull/10065\n- Remove errant variablereassignment in chatter2 keyboard by @vidplace7 in https://github.com/meshtastic/firmware/pull/11324\n- Fix(CannedMessage): keep listening after a relay ACK by @h3lix1 in https://github.com/meshtastic/firmware/pull/11479\n- Fix(traffic-management): NodeInfo direct responses behind a build flag, routers answer one hop out by @NomDeTom in https://github.com/meshtastic/firmware/pull/11769\n- Fix(power): apply adc_multiplier_override to the cached battery voltage by @lexfrei in https://github.com/meshtastic/firmware/pull/11910\n- Fix(tlora-pager): release the GNSS module from reset by @starlessoblivion in https://github.com/meshtastic/firmware/pull/11929\n- NRF52: run the post-link guards on every build and before upload by @NomDeTom in https://github.com/meshtastic/firmware/pull/11955\n- Fix(t-echo): stop the capacitive touch pad waking the node from System OFF by @terojaakko-sw in https://github.com/meshtastic/firmware/pull/11963\n- Sort release notes by the required PR label by @jamesarich in https://github.com/meshtastic/firmware/pull/11998\n- Send TAK tracker speed in cm/s instead of km/h by @jamesarich in https://github.com/meshtastic/firmware/pull/12012\n- Pin the CAD commands and LR20x0Interface's busy check against a\u2026 by @NomDeTom in https://github.com/meshtastic/firmware/pull/12036\n- Treat a fresh phone-provided position as a valid local GPS position by @Noworries23 in https://github.com/meshtastic/firmware/pull/12041\n- Fix(eth): bound the API keep-alive session so it cannot starve the main loop by @cvaldess in https://github.com/meshtastic/firmware/pull/12047\n- Fix(nrf54): keep the watchdog counting while the CPU sleeps by @cvaldess in https://github.com/meshtastic/firmware/pull/12049\n- Fix(nrf54l15dk): link the INA3221 and SHTxx drivers by @cvaldess in https://github.com/meshtastic/firmware/pull/12050\n- Fix(eth): bound EthernetClient::flush() so a dead peer cannot hang the node by @cvaldess in https://github.com/meshtastic/firmware/pull/12055\n- Fix(radio): don't read the empty channel table when clamping at boot by @NomDeTom in https://github.com/meshtastic/firmware/pull/12082\n- Fix(nrf54l15dk): declare the E22-900M30S so TX power accounts for its PA by @cvaldess in https://github.com/meshtastic/firmware/pull/12124\n- Stamp the implicit ack with the transport the own copy was heard on by @jamesarich in https://github.com/meshtastic/firmware/pull/12132\n- SX126x: compile the driver once instead of once per chip type by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12178\n- Reject serial module pins that belong to the LoRa radio by @NomDeTom in https://github.com/meshtastic/firmware/pull/12195\n- Fix(power): honor led_heartbeat_disabled during ESP32 light sleep by @t-miura in https://github.com/meshtastic/firmware/pull/12207\n- Fix(t-echo-lite): swap GPS TX/RX pin definitions by @Joaquincuevas in https://github.com/meshtastic/firmware/pull/12212\n- Get nucleo_wl55jc building again by @jp-bennett in https://github.com/meshtastic/firmware/pull/12215\n- Answer refused requests and rate-limited phone sends with a NAK by @jamesarich in https://github.com/meshtastic/firmware/pull/12225\n- Enable button_gpio on variants without a fixed BUTTON_PIN by @LN4CY in https://github.com/meshtastic/firmware/pull/12230\n- Make MESHTASTIC_EXCLUDE_I2C build (CardKB, motion, MAX17048, SPI screens) by @obabin in https://github.com/meshtastic/firmware/pull/12231\n- Send device telemetry early on power-saving SENSOR nodes by @PizzaCaviar in https://github.com/meshtastic/firmware/pull/12236\n- Fix ThinkNode M6 Low-Battery Recovery by @mverch67 in https://github.com/meshtastic/firmware/pull/12241\n- Fix position seq_number being reset on each GPS update by @dg0tm in https://github.com/meshtastic/firmware/pull/12250\n- Fix(xmodem): abandon an interrupted receive when a new transfer starts by @Kongduino in https://github.com/meshtastic/firmware/pull/12254\n- Fix(cannedmessages): count the characters left against the editor's limit by @Kongduino in https://github.com/meshtastic/firmware/pull/12271\n- MeshBeacon: wait out the remaining interval after a reboot by @jamesarich in https://github.com/meshtastic/firmware/pull/12274\n- Fix(test): tune the modelled LR2021 before the interface suite sets its SF by @jp-bennett in https://github.com/meshtastic/firmware/pull/12284\n- Fix the t-impulse touch button by @jp-bennett in https://github.com/meshtastic/firmware/pull/12286\n- Unify input debug logging under INPUT_DEBUG by @jp-bennett in https://github.com/meshtastic/firmware/pull/12287\n- Fix(eink): show the on-screen keyboard at once and refresh it fast by @Kongduino in https://github.com/meshtastic/firmware/pull/12288\n- NodeDB: encode satellite maps in place when saving by @jp-bennett in https://github.com/meshtastic/firmware/pull/12293\n- NRF52, RP2xx0: readable assert resets (drain USB console, log context) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12294\n- Gate release uploads on manual runs, not the default branch by @jp-bennett in https://github.com/meshtastic/firmware/pull/12296\n- Fix(nrf52): leave Bluefruit alone after Bluefruit.begin() failed by @cvaldess in https://github.com/meshtastic/firmware/pull/12304\n- Fix(portduino): honour Display/Touchscreen spidev bus and device by @NomDeTom in https://github.com/meshtastic/firmware/pull/12308\n- Improve Seeed Solar Node low-battery protection by @thebentern in https://github.com/meshtastic/firmware/pull/12316\n- Fix(telemetry): wake SHTC3 before SHTXX init by @szastan in https://github.com/meshtastic/firmware/pull/12328\n- ThinkNode M9: update the LR1110 transceiver firmware to 4.2 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12331\n- ThinkNode M5 to show battery full at 4.20V by @mverch67 in https://github.com/meshtastic/firmware/pull/12332\n- Radio: round 18-19 dBm down to 17 on SX127x PA_BOOST by @Kongduino in https://github.com/meshtastic/firmware/pull/12336\n- DMShell: make it opt-in by @jp-bennett in https://github.com/meshtastic/firmware/pull/12337\n- Add meshtasticd preset for CardputerZero with Cap LoRa-1262 by @thebentern in https://github.com/meshtastic/firmware/pull/12341\n- Fix INA219 detection and channel-1 power telemetry by @h3lix1 in https://github.com/meshtastic/firmware/pull/12342\n- NodeDB: clamp the LoRa config after the channels are loaded by @Kongduino in https://github.com/meshtastic/firmware/pull/12344\n- MenuHandler: handle the GPS menus when GPS is excluded by @Kongduino in https://github.com/meshtastic/firmware/pull/12345\n- MenuHandler: handle ThemeMenu without TFT coloring by @Kongduino in https://github.com/meshtastic/firmware/pull/12346\n- GPS: match every identity a cached probe model can answer to by @jp-bennett in https://github.com/meshtastic/firmware/pull/12352\n- Close BaseUI menus on BACK as well as CANCEL by @jamesarich in https://github.com/meshtastic/firmware/pull/12358\n- Retry a dependency install that times out by @jp-bennett in https://github.com/meshtastic/firmware/pull/12360\n- Keep the main loop awake while the user button is pressed (fixes missed presses on battery) by @andgju in https://github.com/meshtastic/firmware/pull/12362\n- Fix(esp32): keep the HybridCompile pass out of the variant directory by @jp-bennett in https://github.com/meshtastic/firmware/pull/12366\n- LR11x0: recover an interrupted transceiver firmware update from the bootloader by @h3lix1 in https://github.com/meshtastic/firmware/pull/12367\n- Fix(telemetry): omit RadSens radiation on failed I2C read by @gztproject in https://github.com/meshtastic/firmware/pull/12370\n- Evaluate DST from the local wall clock in getTZOffset() by @dzienisz in https://github.com/meshtastic/firmware/pull/12372\n- Retry an ESP32 build whose ESP-IDF component fetch fails by @jp-bennett in https://github.com/meshtastic/firmware/pull/12375\n- Fix(nrf52): guard the console drain where there is no TinyUSB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12376\n- S&F: preserve XEdDSA signed verdict when replaying to the local phone by @Kongduino in https://github.com/meshtastic/firmware/pull/12400\n- BLE: generate a fresh pairing passkey for every pairing (security hardening) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12409\n- ThinkNode M1: find the AG3352 UART and park it before the probe by @Kongduino in https://github.com/meshtastic/firmware/pull/12418\n- Thinknode M5: fix GPS version detection + device switch off at 3.3V by @mverch67 in https://github.com/meshtastic/firmware/pull/12424\n- Fix(radio): tune the slot resolveFrequencySlot() names by @NomDeTom in https://github.com/meshtastic/firmware/pull/12427\n- Match message wrap width to where lines are drawn by @mntszk in https://github.com/meshtastic/firmware/pull/12428\n- Fix(router): only clamp ROUTER_LATE and CLIENT_BASE on LoRa duplicates by @tylerpieper in https://github.com/meshtastic/firmware/pull/12430\n- Keep altitude presence in position broadcasts by @jamesarich in https://github.com/meshtastic/firmware/pull/12434\n- Fix(radio): stop sliding future tx_after on RX/TX interrupts and allow timer shortening by @tylerpieper in https://github.com/meshtastic/firmware/pull/12436\n- Fix(mesh): evict most-overdue late packets first and defer retries while in txQueue by @tylerpieper in https://github.com/meshtastic/firmware/pull/12437\n- Remove or fix native tests that cannot meaningfully fail by @jp-bennett in https://github.com/meshtastic/firmware/pull/12449\n- Run Docker native tests through run-tests.sh for a graded verdict by @jamesarich in https://github.com/meshtastic/firmware/pull/12450\n- Make vacuous and removed test cases call the real code by @NomDeTom in https://github.com/meshtastic/firmware/pull/12454\n- Fix deprecated volatile operations for C++20 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12465\n- Heltec V4 TFT: cap the MUI node list at 128 by @MicroNateId in https://github.com/meshtastic/firmware/pull/12468\n- Fix(L2): control GNSS rail through PCA9535 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12474\n- Remove the alterReceived module hooks by @jp-bennett in https://github.com/meshtastic/firmware/pull/12478\n- Never derive a reserved node number from the PKI key by @jp-bennett in https://github.com/meshtastic/firmware/pull/12479\n- Fix Wio Tracker L1 QSPI flash pin numbers by @mntszk in https://github.com/meshtastic/firmware/pull/12484\n- Touch: time presses and releases in the interrupt (TOUCH_INT_LEVEL) by @Kongduino in https://github.com/meshtastic/firmware/pull/12486\n- Fix(nodedb): persist changes to the last-heard LoRa slot by @thebentern in https://github.com/meshtastic/firmware/pull/12489\n- Fix(nodedb): record the RF hear for packets the router does not deliver by @jamesarich in https://github.com/meshtastic/firmware/pull/12490\n- LR2021: set the regulator from STBY_RC by @caveman99 in https://github.com/meshtastic/firmware/pull/12493\n- Record the NimBLE connection handle on connect by @kernel-oops in https://github.com/meshtastic/firmware/pull/12496\n- I2C scan: recognise a DS248X by its RST bit, not 0x16 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12497\n- ESP32: clear stale GPIO interrupts at boot by @jp-bennett in https://github.com/meshtastic/firmware/pull/12508\n- Text input: clear the color regions of the frame underneath by @Kongduino in https://github.com/meshtastic/firmware/pull/12509\n- TFT: turn the screen with the device, from the accelerometer by @Kongduino in https://github.com/meshtastic/firmware/pull/12510\n- Fix(router): keep a favorite router's free hop when a far node shares its relay byte by @jp-bennett in https://github.com/meshtastic/firmware/pull/12514\n- TransmitHistory: keep send age across deep sleep without a clock by @oscgonfer in https://github.com/meshtastic/firmware/pull/12517\n- Fix(inkhud): remove deprecated REPEATER role from menu by @jtoledo3970 in https://github.com/meshtastic/firmware/pull/12521\n- Fix the feather_diy and seeed_wio_tracker_L2-tft builds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12523\n- Detect an ADS1X15 after a warm reboot by @oscgonfer in https://github.com/meshtastic/firmware/pull/12548\n\n## \u2699\ufe0f Dependencies\n\n- Update LovyanGFX to v1.2.35 by @app/renovate in https://github.com/meshtastic/firmware/pull/11854\n- Update meshtastic/device-ui digest to 6ad0e2e by @app/renovate in https://github.com/meshtastic/firmware/pull/12058\n- T-Deck: Enable gesture recognition (MUI map) by @mverch67 in https://github.com/meshtastic/firmware/pull/12224\n- MUI: adapt to device-ui storage (FATFS) and SD bus classes for SD card by @mverch67 in https://github.com/meshtastic/firmware/pull/12249\n- Pin RadioLib at the #1895 merge (5878f990) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12277\n- Update nanopb to v0.4.9.3 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12383\n- Update node to v26 by @app/renovate in https://github.com/meshtastic/firmware/pull/12386\n- Update meshtastic/device-ui digest to fb3c069 by @app/renovate in https://github.com/meshtastic/firmware/pull/12445\n- Update Adafruit INA260 to v1.5.4 by @app/renovate in https://github.com/meshtastic/firmware/pull/12453\n- STM32: Update GCC to v14 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12464\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.2.4c89b69...v2.8.3.65961e2",
-        "targets": [
-          {
-            "board": "keimesh",
-            "variantName": "keimesh",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/pr-12663 - KeiMesh/keimesh",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/pr-12663%20-%20KeiMesh/keimesh",
-            "mtJson": "firmware-keimesh-2.8.4.0297928.mt.json",
-            "uf2File": "firmware-keimesh-2.8.4.0297928.uf2",
-            "otaZip": "firmware-keimesh-2.8.4.0297928-ota.zip"
-          }
-        ]
-      },
-      {
-        "id": "alpha-v2.8.3.65961e2/pr-12663 - KeiMesh + Rebroadcast SNR",
-        "title": "2.8.3.65961e2/KeiMesh + Rebroadcast SNR",
-        "version": "2.8.3.65961e2",
-        "channel": "alpha",
-        "profile": "pr-12663 - KeiMesh + Rebroadcast SNR",
-        "shortProfile": "KeiMesh + Rebroadcast SNR",
-        "summary": "",
-        "description": "",
-        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.3.65961e2/pr-12663%20-%20KeiMesh%20%2B%20Rebroadcast%20SNR/README.md",
-        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/pr-12663%20-%20KeiMesh%20%2B%20Rebroadcast%20SNR",
-        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Add new device lilka variant by @258410 in https://github.com/meshtastic/firmware/pull/9131\n- Feat(radar): add radar minimap overlay to the Distance/Bearings frame by @egorsiniaev in https://github.com/meshtastic/firmware/pull/10224\n- Add support for InkHud on LilyGo t-Echo Plus by @flipperdolphin in https://github.com/meshtastic/firmware/pull/10564\n- Fixed pin state setup when SX126X_ANT_SW is defined by @AlexandrZloy in https://github.com/meshtastic/firmware/pull/10947\n- Extra repeats by @NomDeTom in https://github.com/meshtastic/firmware/pull/10962\n- Add MeshPager X2 support by @mverch67 in https://github.com/meshtastic/firmware/pull/11255\n- Feat(screen): stream the display framebuffer to local clients (DisplayFrame mirroring) by @jamesarich in https://github.com/meshtastic/firmware/pull/11681\n- Publish the Windows MSI to the nightly page and winget by @caveman99 in https://github.com/meshtastic/firmware/pull/11722\n- ESP32: don't strand LoRa packets across light sleep, and wake on SX128X_DIO1 by @NomDeTom in https://github.com/meshtastic/firmware/pull/11967\n- Fix Greek OLED_GR font and locale text width in BaseUI by @giannoug in https://github.com/meshtastic/firmware/pull/12000\n- Pin the RadioLib behaviour the firmware meets after a bump to master by @NomDeTom in https://github.com/meshtastic/firmware/pull/12040\n- Feat(station-g3): add software control for LNA via FEM interface by @tylerpieper in https://github.com/meshtastic/firmware/pull/12084\n- Leave TCXO powered during standby by @GUVWAF in https://github.com/meshtastic/firmware/pull/12119\n- Switch to C++20 everywhere by @vidplace7 in https://github.com/meshtastic/firmware/pull/12146\n- NRF52840: compute XEdDSA's R on the CC310; bump Crypto and nRFCrypto by @Kongduino in https://github.com/meshtastic/firmware/pull/12158\n- Meshnology W12: enable the L76K GNSS header by @klassie101 in https://github.com/meshtastic/firmware/pull/12161\n- RP2040/RP2350: stop forcing float scanf into the image by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12177\n- CLIENT_BASE: fill in broadcasts for favorited neighbors instead of canceling by @curlysasha in https://github.com/meshtastic/firmware/pull/12180\n- InkHUD: add System Info and Ext. Notification config pages by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12213\n- [hardware-support]  - Add MakerDiary Connect Kit nRF54L15 variant (LR1121 + WeAct 4.2\" E-Ink) by @sussydevil in https://github.com/meshtastic/firmware/pull/12235\n- AdminModule: trust from == 0 only when the dispatcher reports a local origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12242\n- Fix(telemetry): drop failed BME280 reads instead of reporting them by @NomDeTom in https://github.com/meshtastic/firmware/pull/12244\n- Portduino: read environment telemetry from shell commands (Sensors:) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12276\n- Set ClientNotification.type on every firmware notification by @jp-bennett in https://github.com/meshtastic/firmware/pull/12280\n- Report the BLE address in DeviceMetadata.ble_address by @jp-bennett in https://github.com/meshtastic/firmware/pull/12281\n- Implement LoRaConfig.transparent_mode (dumb LoRa modem) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12283\n- Add T-Deck Pro InkHUD support and improve touch navigation by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12285\n- NodeDB: hold environment satellites protobuf-encoded (~10 KB on nRF52) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12295\n- Meshtasticd: use a transparent-mode node as the radio by @jp-bennett in https://github.com/meshtastic/firmware/pull/12299\n- Portduino Sensors: add air quality types by @jp-bennett in https://github.com/meshtastic/firmware/pull/12305\n- AG3352 GPS update for ThinkNode M1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12306\n- Radio: optional buffered SPI transfers on nRF52 and ESP32 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12310\n- Rak3401-lr2021: document RAK13702 pin mapping by @Kongduino in https://github.com/meshtastic/firmware/pull/12321\n- Add millisecond precision to log timestamps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12323\n- GPS time: sub-second NMEA timing and PPS discipline by @jp-bennett in https://github.com/meshtastic/firmware/pull/12324\n- InkHUD: Step Counter by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12326\n- Report the nRF52 bootloader version in DeviceMetadata by @jamesarich in https://github.com/meshtastic/firmware/pull/12329\n- Radio: keep per-packet CAD logging off the radio path by @jp-bennett in https://github.com/meshtastic/firmware/pull/12333\n- Radio: turn RadioLib SPI paranoid mode off, check SetTx status by @jp-bennett in https://github.com/meshtastic/firmware/pull/12334\n- FEM LNA: add AUTO mode, chosen from the noise floor by @jp-bennett in https://github.com/meshtastic/firmware/pull/12380\n- Generate the sensitive-field registry from field_metadata by @vidplace7 in https://github.com/meshtastic/firmware/pull/12382\n- InkHUD: CardKB support and L1 E-Ink fixes by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12392\n- Add Heltec Mesh Pocket V2 variant (bring-up) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12398\n- CLIENT_BASE: relay a favorite's directly heard packets early by @curlysasha in https://github.com/meshtastic/firmware/pull/12401\n- Tak geochats by @jp-bennett in https://github.com/meshtastic/firmware/pull/12411\n- ESP32: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12412\n- Portduino: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12413\n- Portduino: optional web server port without TLS by @jamesarich in https://github.com/meshtastic/firmware/pull/12414\n- Serial module: run on meshtasticd over a host tty by @jamesarich in https://github.com/meshtastic/firmware/pull/12432\n- Add Meshnology W15 firmware support by @thebentern in https://github.com/meshtastic/firmware/pull/12460\n- Use std::erase / std::erase_if for container erasure by @vidplace7 in https://github.com/meshtastic/firmware/pull/12466\n- Add MAX31865 (RAK12022 PT100) environment sensor by @Kongduino in https://github.com/meshtastic/firmware/pull/12467\n- LR2021: run on DC-DC through RadioLib's public regulator API by @jp-bennett in https://github.com/meshtastic/firmware/pull/12476\n- Portduino: add Lora.IgnoreRelayNodes to drop frames by relay byte by @NomDeTom in https://github.com/meshtastic/firmware/pull/12483\n- Add M5Stack SolarNode variant by @caveman99 in https://github.com/meshtastic/firmware/pull/12487\n- Relay a received packet with the ciphertext it arrived with by @jp-bennett in https://github.com/meshtastic/firmware/pull/12492\n- T-Deck Pro: one build for V1.0 and V1.1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12494\n- ThinkNode M6: AG3352 GNSS firmware support by @mverch67 in https://github.com/meshtastic/firmware/pull/12501\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Stop logging cryptographic material and credentials by @Patrickschell609 in https://github.com/meshtastic/firmware/pull/10065\n- Remove errant variablereassignment in chatter2 keyboard by @vidplace7 in https://github.com/meshtastic/firmware/pull/11324\n- Fix(CannedMessage): keep listening after a relay ACK by @h3lix1 in https://github.com/meshtastic/firmware/pull/11479\n- Fix(traffic-management): NodeInfo direct responses behind a build flag, routers answer one hop out by @NomDeTom in https://github.com/meshtastic/firmware/pull/11769\n- Fix(power): apply adc_multiplier_override to the cached battery voltage by @lexfrei in https://github.com/meshtastic/firmware/pull/11910\n- Fix(tlora-pager): release the GNSS module from reset by @starlessoblivion in https://github.com/meshtastic/firmware/pull/11929\n- NRF52: run the post-link guards on every build and before upload by @NomDeTom in https://github.com/meshtastic/firmware/pull/11955\n- Fix(t-echo): stop the capacitive touch pad waking the node from System OFF by @terojaakko-sw in https://github.com/meshtastic/firmware/pull/11963\n- Sort release notes by the required PR label by @jamesarich in https://github.com/meshtastic/firmware/pull/11998\n- Send TAK tracker speed in cm/s instead of km/h by @jamesarich in https://github.com/meshtastic/firmware/pull/12012\n- Pin the CAD commands and LR20x0Interface's busy check against a\u2026 by @NomDeTom in https://github.com/meshtastic/firmware/pull/12036\n- Treat a fresh phone-provided position as a valid local GPS position by @Noworries23 in https://github.com/meshtastic/firmware/pull/12041\n- Fix(eth): bound the API keep-alive session so it cannot starve the main loop by @cvaldess in https://github.com/meshtastic/firmware/pull/12047\n- Fix(nrf54): keep the watchdog counting while the CPU sleeps by @cvaldess in https://github.com/meshtastic/firmware/pull/12049\n- Fix(nrf54l15dk): link the INA3221 and SHTxx drivers by @cvaldess in https://github.com/meshtastic/firmware/pull/12050\n- Fix(eth): bound EthernetClient::flush() so a dead peer cannot hang the node by @cvaldess in https://github.com/meshtastic/firmware/pull/12055\n- Fix(radio): don't read the empty channel table when clamping at boot by @NomDeTom in https://github.com/meshtastic/firmware/pull/12082\n- Fix(nrf54l15dk): declare the E22-900M30S so TX power accounts for its PA by @cvaldess in https://github.com/meshtastic/firmware/pull/12124\n- Stamp the implicit ack with the transport the own copy was heard on by @jamesarich in https://github.com/meshtastic/firmware/pull/12132\n- SX126x: compile the driver once instead of once per chip type by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12178\n- Reject serial module pins that belong to the LoRa radio by @NomDeTom in https://github.com/meshtastic/firmware/pull/12195\n- Fix(power): honor led_heartbeat_disabled during ESP32 light sleep by @t-miura in https://github.com/meshtastic/firmware/pull/12207\n- Fix(t-echo-lite): swap GPS TX/RX pin definitions by @Joaquincuevas in https://github.com/meshtastic/firmware/pull/12212\n- Get nucleo_wl55jc building again by @jp-bennett in https://github.com/meshtastic/firmware/pull/12215\n- Answer refused requests and rate-limited phone sends with a NAK by @jamesarich in https://github.com/meshtastic/firmware/pull/12225\n- Enable button_gpio on variants without a fixed BUTTON_PIN by @LN4CY in https://github.com/meshtastic/firmware/pull/12230\n- Make MESHTASTIC_EXCLUDE_I2C build (CardKB, motion, MAX17048, SPI screens) by @obabin in https://github.com/meshtastic/firmware/pull/12231\n- Send device telemetry early on power-saving SENSOR nodes by @PizzaCaviar in https://github.com/meshtastic/firmware/pull/12236\n- Fix ThinkNode M6 Low-Battery Recovery by @mverch67 in https://github.com/meshtastic/firmware/pull/12241\n- Fix position seq_number being reset on each GPS update by @dg0tm in https://github.com/meshtastic/firmware/pull/12250\n- Fix(xmodem): abandon an interrupted receive when a new transfer starts by @Kongduino in https://github.com/meshtastic/firmware/pull/12254\n- Fix(cannedmessages): count the characters left against the editor's limit by @Kongduino in https://github.com/meshtastic/firmware/pull/12271\n- MeshBeacon: wait out the remaining interval after a reboot by @jamesarich in https://github.com/meshtastic/firmware/pull/12274\n- Fix(test): tune the modelled LR2021 before the interface suite sets its SF by @jp-bennett in https://github.com/meshtastic/firmware/pull/12284\n- Fix the t-impulse touch button by @jp-bennett in https://github.com/meshtastic/firmware/pull/12286\n- Unify input debug logging under INPUT_DEBUG by @jp-bennett in https://github.com/meshtastic/firmware/pull/12287\n- Fix(eink): show the on-screen keyboard at once and refresh it fast by @Kongduino in https://github.com/meshtastic/firmware/pull/12288\n- NodeDB: encode satellite maps in place when saving by @jp-bennett in https://github.com/meshtastic/firmware/pull/12293\n- NRF52, RP2xx0: readable assert resets (drain USB console, log context) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12294\n- Gate release uploads on manual runs, not the default branch by @jp-bennett in https://github.com/meshtastic/firmware/pull/12296\n- Fix(nrf52): leave Bluefruit alone after Bluefruit.begin() failed by @cvaldess in https://github.com/meshtastic/firmware/pull/12304\n- Fix(portduino): honour Display/Touchscreen spidev bus and device by @NomDeTom in https://github.com/meshtastic/firmware/pull/12308\n- Improve Seeed Solar Node low-battery protection by @thebentern in https://github.com/meshtastic/firmware/pull/12316\n- Fix(telemetry): wake SHTC3 before SHTXX init by @szastan in https://github.com/meshtastic/firmware/pull/12328\n- ThinkNode M9: update the LR1110 transceiver firmware to 4.2 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12331\n- ThinkNode M5 to show battery full at 4.20V by @mverch67 in https://github.com/meshtastic/firmware/pull/12332\n- Radio: round 18-19 dBm down to 17 on SX127x PA_BOOST by @Kongduino in https://github.com/meshtastic/firmware/pull/12336\n- DMShell: make it opt-in by @jp-bennett in https://github.com/meshtastic/firmware/pull/12337\n- Add meshtasticd preset for CardputerZero with Cap LoRa-1262 by @thebentern in https://github.com/meshtastic/firmware/pull/12341\n- Fix INA219 detection and channel-1 power telemetry by @h3lix1 in https://github.com/meshtastic/firmware/pull/12342\n- NodeDB: clamp the LoRa config after the channels are loaded by @Kongduino in https://github.com/meshtastic/firmware/pull/12344\n- MenuHandler: handle the GPS menus when GPS is excluded by @Kongduino in https://github.com/meshtastic/firmware/pull/12345\n- MenuHandler: handle ThemeMenu without TFT coloring by @Kongduino in https://github.com/meshtastic/firmware/pull/12346\n- GPS: match every identity a cached probe model can answer to by @jp-bennett in https://github.com/meshtastic/firmware/pull/12352\n- Close BaseUI menus on BACK as well as CANCEL by @jamesarich in https://github.com/meshtastic/firmware/pull/12358\n- Retry a dependency install that times out by @jp-bennett in https://github.com/meshtastic/firmware/pull/12360\n- Keep the main loop awake while the user button is pressed (fixes missed presses on battery) by @andgju in https://github.com/meshtastic/firmware/pull/12362\n- Fix(esp32): keep the HybridCompile pass out of the variant directory by @jp-bennett in https://github.com/meshtastic/firmware/pull/12366\n- LR11x0: recover an interrupted transceiver firmware update from the bootloader by @h3lix1 in https://github.com/meshtastic/firmware/pull/12367\n- Fix(telemetry): omit RadSens radiation on failed I2C read by @gztproject in https://github.com/meshtastic/firmware/pull/12370\n- Evaluate DST from the local wall clock in getTZOffset() by @dzienisz in https://github.com/meshtastic/firmware/pull/12372\n- Retry an ESP32 build whose ESP-IDF component fetch fails by @jp-bennett in https://github.com/meshtastic/firmware/pull/12375\n- Fix(nrf52): guard the console drain where there is no TinyUSB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12376\n- S&F: preserve XEdDSA signed verdict when replaying to the local phone by @Kongduino in https://github.com/meshtastic/firmware/pull/12400\n- BLE: generate a fresh pairing passkey for every pairing (security hardening) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12409\n- ThinkNode M1: find the AG3352 UART and park it before the probe by @Kongduino in https://github.com/meshtastic/firmware/pull/12418\n- Thinknode M5: fix GPS version detection + device switch off at 3.3V by @mverch67 in https://github.com/meshtastic/firmware/pull/12424\n- Fix(radio): tune the slot resolveFrequencySlot() names by @NomDeTom in https://github.com/meshtastic/firmware/pull/12427\n- Match message wrap width to where lines are drawn by @mntszk in https://github.com/meshtastic/firmware/pull/12428\n- Fix(router): only clamp ROUTER_LATE and CLIENT_BASE on LoRa duplicates by @tylerpieper in https://github.com/meshtastic/firmware/pull/12430\n- Keep altitude presence in position broadcasts by @jamesarich in https://github.com/meshtastic/firmware/pull/12434\n- Fix(radio): stop sliding future tx_after on RX/TX interrupts and allow timer shortening by @tylerpieper in https://github.com/meshtastic/firmware/pull/12436\n- Fix(mesh): evict most-overdue late packets first and defer retries while in txQueue by @tylerpieper in https://github.com/meshtastic/firmware/pull/12437\n- Remove or fix native tests that cannot meaningfully fail by @jp-bennett in https://github.com/meshtastic/firmware/pull/12449\n- Run Docker native tests through run-tests.sh for a graded verdict by @jamesarich in https://github.com/meshtastic/firmware/pull/12450\n- Make vacuous and removed test cases call the real code by @NomDeTom in https://github.com/meshtastic/firmware/pull/12454\n- Fix deprecated volatile operations for C++20 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12465\n- Heltec V4 TFT: cap the MUI node list at 128 by @MicroNateId in https://github.com/meshtastic/firmware/pull/12468\n- Fix(L2): control GNSS rail through PCA9535 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12474\n- Remove the alterReceived module hooks by @jp-bennett in https://github.com/meshtastic/firmware/pull/12478\n- Never derive a reserved node number from the PKI key by @jp-bennett in https://github.com/meshtastic/firmware/pull/12479\n- Fix Wio Tracker L1 QSPI flash pin numbers by @mntszk in https://github.com/meshtastic/firmware/pull/12484\n- Touch: time presses and releases in the interrupt (TOUCH_INT_LEVEL) by @Kongduino in https://github.com/meshtastic/firmware/pull/12486\n- Fix(nodedb): persist changes to the last-heard LoRa slot by @thebentern in https://github.com/meshtastic/firmware/pull/12489\n- Fix(nodedb): record the RF hear for packets the router does not deliver by @jamesarich in https://github.com/meshtastic/firmware/pull/12490\n- LR2021: set the regulator from STBY_RC by @caveman99 in https://github.com/meshtastic/firmware/pull/12493\n- Record the NimBLE connection handle on connect by @kernel-oops in https://github.com/meshtastic/firmware/pull/12496\n- I2C scan: recognise a DS248X by its RST bit, not 0x16 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12497\n- ESP32: clear stale GPIO interrupts at boot by @jp-bennett in https://github.com/meshtastic/firmware/pull/12508\n- Text input: clear the color regions of the frame underneath by @Kongduino in https://github.com/meshtastic/firmware/pull/12509\n- TFT: turn the screen with the device, from the accelerometer by @Kongduino in https://github.com/meshtastic/firmware/pull/12510\n- Fix(router): keep a favorite router's free hop when a far node shares its relay byte by @jp-bennett in https://github.com/meshtastic/firmware/pull/12514\n- TransmitHistory: keep send age across deep sleep without a clock by @oscgonfer in https://github.com/meshtastic/firmware/pull/12517\n- Fix(inkhud): remove deprecated REPEATER role from menu by @jtoledo3970 in https://github.com/meshtastic/firmware/pull/12521\n- Fix the feather_diy and seeed_wio_tracker_L2-tft builds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12523\n- Detect an ADS1X15 after a warm reboot by @oscgonfer in https://github.com/meshtastic/firmware/pull/12548\n\n## \u2699\ufe0f Dependencies\n\n- Update LovyanGFX to v1.2.35 by @app/renovate in https://github.com/meshtastic/firmware/pull/11854\n- Update meshtastic/device-ui digest to 6ad0e2e by @app/renovate in https://github.com/meshtastic/firmware/pull/12058\n- T-Deck: Enable gesture recognition (MUI map) by @mverch67 in https://github.com/meshtastic/firmware/pull/12224\n- MUI: adapt to device-ui storage (FATFS) and SD bus classes for SD card by @mverch67 in https://github.com/meshtastic/firmware/pull/12249\n- Pin RadioLib at the #1895 merge (5878f990) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12277\n- Update nanopb to v0.4.9.3 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12383\n- Update node to v26 by @app/renovate in https://github.com/meshtastic/firmware/pull/12386\n- Update meshtastic/device-ui digest to fb3c069 by @app/renovate in https://github.com/meshtastic/firmware/pull/12445\n- Update Adafruit INA260 to v1.5.4 by @app/renovate in https://github.com/meshtastic/firmware/pull/12453\n- STM32: Update GCC to v14 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12464\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.2.4c89b69...v2.8.3.65961e2",
-        "targets": [
-          {
-            "board": "keimesh",
-            "variantName": "keimesh",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/pr-12663 - KeiMesh + Rebroadcast SNR/keimesh",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/pr-12663%20-%20KeiMesh%20%2B%20Rebroadcast%20SNR/keimesh",
-            "mtJson": "firmware-keimesh-2.8.4.0297928.mt.json",
-            "uf2File": "firmware-keimesh-2.8.4.0297928.uf2",
-            "otaZip": "firmware-keimesh-2.8.4.0297928-ota.zip"
-          }
-        ]
-      },
-      {
-        "id": "alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes",
-        "title": "2.8.3.65961e2/All Nodes",
-        "version": "2.8.3.65961e2",
-        "channel": "alpha",
-        "profile": "rebroadcast-snr - All Nodes",
-        "shortProfile": "All Nodes",
-        "summary": "",
-        "description": "",
-        "readmeUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/README.md",
-        "folderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes",
-        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Add new device lilka variant by @258410 in https://github.com/meshtastic/firmware/pull/9131\n- Feat(radar): add radar minimap overlay to the Distance/Bearings frame by @egorsiniaev in https://github.com/meshtastic/firmware/pull/10224\n- Add support for InkHud on LilyGo t-Echo Plus by @flipperdolphin in https://github.com/meshtastic/firmware/pull/10564\n- Fixed pin state setup when SX126X_ANT_SW is defined by @AlexandrZloy in https://github.com/meshtastic/firmware/pull/10947\n- Extra repeats by @NomDeTom in https://github.com/meshtastic/firmware/pull/10962\n- Add MeshPager X2 support by @mverch67 in https://github.com/meshtastic/firmware/pull/11255\n- Feat(screen): stream the display framebuffer to local clients (DisplayFrame mirroring) by @jamesarich in https://github.com/meshtastic/firmware/pull/11681\n- Publish the Windows MSI to the nightly page and winget by @caveman99 in https://github.com/meshtastic/firmware/pull/11722\n- ESP32: don't strand LoRa packets across light sleep, and wake on SX128X_DIO1 by @NomDeTom in https://github.com/meshtastic/firmware/pull/11967\n- Fix Greek OLED_GR font and locale text width in BaseUI by @giannoug in https://github.com/meshtastic/firmware/pull/12000\n- Pin the RadioLib behaviour the firmware meets after a bump to master by @NomDeTom in https://github.com/meshtastic/firmware/pull/12040\n- Feat(station-g3): add software control for LNA via FEM interface by @tylerpieper in https://github.com/meshtastic/firmware/pull/12084\n- Leave TCXO powered during standby by @GUVWAF in https://github.com/meshtastic/firmware/pull/12119\n- Switch to C++20 everywhere by @vidplace7 in https://github.com/meshtastic/firmware/pull/12146\n- NRF52840: compute XEdDSA's R on the CC310; bump Crypto and nRFCrypto by @Kongduino in https://github.com/meshtastic/firmware/pull/12158\n- Meshnology W12: enable the L76K GNSS header by @klassie101 in https://github.com/meshtastic/firmware/pull/12161\n- RP2040/RP2350: stop forcing float scanf into the image by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12177\n- CLIENT_BASE: fill in broadcasts for favorited neighbors instead of canceling by @curlysasha in https://github.com/meshtastic/firmware/pull/12180\n- InkHUD: add System Info and Ext. Notification config pages by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12213\n- [hardware-support]  - Add MakerDiary Connect Kit nRF54L15 variant (LR1121 + WeAct 4.2\" E-Ink) by @sussydevil in https://github.com/meshtastic/firmware/pull/12235\n- AdminModule: trust from == 0 only when the dispatcher reports a local origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12242\n- Fix(telemetry): drop failed BME280 reads instead of reporting them by @NomDeTom in https://github.com/meshtastic/firmware/pull/12244\n- Portduino: read environment telemetry from shell commands (Sensors:) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12276\n- Set ClientNotification.type on every firmware notification by @jp-bennett in https://github.com/meshtastic/firmware/pull/12280\n- Report the BLE address in DeviceMetadata.ble_address by @jp-bennett in https://github.com/meshtastic/firmware/pull/12281\n- Implement LoRaConfig.transparent_mode (dumb LoRa modem) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12283\n- Add T-Deck Pro InkHUD support and improve touch navigation by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12285\n- NodeDB: hold environment satellites protobuf-encoded (~10 KB on nRF52) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12295\n- Meshtasticd: use a transparent-mode node as the radio by @jp-bennett in https://github.com/meshtastic/firmware/pull/12299\n- Portduino Sensors: add air quality types by @jp-bennett in https://github.com/meshtastic/firmware/pull/12305\n- AG3352 GPS update for ThinkNode M1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12306\n- Radio: optional buffered SPI transfers on nRF52 and ESP32 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12310\n- Rak3401-lr2021: document RAK13702 pin mapping by @Kongduino in https://github.com/meshtastic/firmware/pull/12321\n- Add millisecond precision to log timestamps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12323\n- GPS time: sub-second NMEA timing and PPS discipline by @jp-bennett in https://github.com/meshtastic/firmware/pull/12324\n- InkHUD: Step Counter by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12326\n- Report the nRF52 bootloader version in DeviceMetadata by @jamesarich in https://github.com/meshtastic/firmware/pull/12329\n- Radio: keep per-packet CAD logging off the radio path by @jp-bennett in https://github.com/meshtastic/firmware/pull/12333\n- Radio: turn RadioLib SPI paranoid mode off, check SetTx status by @jp-bennett in https://github.com/meshtastic/firmware/pull/12334\n- FEM LNA: add AUTO mode, chosen from the noise floor by @jp-bennett in https://github.com/meshtastic/firmware/pull/12380\n- Generate the sensitive-field registry from field_metadata by @vidplace7 in https://github.com/meshtastic/firmware/pull/12382\n- InkHUD: CardKB support and L1 E-Ink fixes by @HarukiToreda in https://github.com/meshtastic/firmware/pull/12392\n- Add Heltec Mesh Pocket V2 variant (bring-up) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12398\n- CLIENT_BASE: relay a favorite's directly heard packets early by @curlysasha in https://github.com/meshtastic/firmware/pull/12401\n- Tak geochats by @jp-bennett in https://github.com/meshtastic/firmware/pull/12411\n- ESP32: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12412\n- Portduino: serve the PhoneAPI over a WebSocket at /api/v1/ws by @jamesarich in https://github.com/meshtastic/firmware/pull/12413\n- Portduino: optional web server port without TLS by @jamesarich in https://github.com/meshtastic/firmware/pull/12414\n- Serial module: run on meshtasticd over a host tty by @jamesarich in https://github.com/meshtastic/firmware/pull/12432\n- Add Meshnology W15 firmware support by @thebentern in https://github.com/meshtastic/firmware/pull/12460\n- Use std::erase / std::erase_if for container erasure by @vidplace7 in https://github.com/meshtastic/firmware/pull/12466\n- Add MAX31865 (RAK12022 PT100) environment sensor by @Kongduino in https://github.com/meshtastic/firmware/pull/12467\n- LR2021: run on DC-DC through RadioLib's public regulator API by @jp-bennett in https://github.com/meshtastic/firmware/pull/12476\n- Portduino: add Lora.IgnoreRelayNodes to drop frames by relay byte by @NomDeTom in https://github.com/meshtastic/firmware/pull/12483\n- Add M5Stack SolarNode variant by @caveman99 in https://github.com/meshtastic/firmware/pull/12487\n- Relay a received packet with the ciphertext it arrived with by @jp-bennett in https://github.com/meshtastic/firmware/pull/12492\n- T-Deck Pro: one build for V1.0 and V1.1 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12494\n- ThinkNode M6: AG3352 GNSS firmware support by @mverch67 in https://github.com/meshtastic/firmware/pull/12501\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Stop logging cryptographic material and credentials by @Patrickschell609 in https://github.com/meshtastic/firmware/pull/10065\n- Remove errant variablereassignment in chatter2 keyboard by @vidplace7 in https://github.com/meshtastic/firmware/pull/11324\n- Fix(CannedMessage): keep listening after a relay ACK by @h3lix1 in https://github.com/meshtastic/firmware/pull/11479\n- Fix(traffic-management): NodeInfo direct responses behind a build flag, routers answer one hop out by @NomDeTom in https://github.com/meshtastic/firmware/pull/11769\n- Fix(power): apply adc_multiplier_override to the cached battery voltage by @lexfrei in https://github.com/meshtastic/firmware/pull/11910\n- Fix(tlora-pager): release the GNSS module from reset by @starlessoblivion in https://github.com/meshtastic/firmware/pull/11929\n- NRF52: run the post-link guards on every build and before upload by @NomDeTom in https://github.com/meshtastic/firmware/pull/11955\n- Fix(t-echo): stop the capacitive touch pad waking the node from System OFF by @terojaakko-sw in https://github.com/meshtastic/firmware/pull/11963\n- Sort release notes by the required PR label by @jamesarich in https://github.com/meshtastic/firmware/pull/11998\n- Send TAK tracker speed in cm/s instead of km/h by @jamesarich in https://github.com/meshtastic/firmware/pull/12012\n- Pin the CAD commands and LR20x0Interface's busy check against a\u2026 by @NomDeTom in https://github.com/meshtastic/firmware/pull/12036\n- Treat a fresh phone-provided position as a valid local GPS position by @Noworries23 in https://github.com/meshtastic/firmware/pull/12041\n- Fix(eth): bound the API keep-alive session so it cannot starve the main loop by @cvaldess in https://github.com/meshtastic/firmware/pull/12047\n- Fix(nrf54): keep the watchdog counting while the CPU sleeps by @cvaldess in https://github.com/meshtastic/firmware/pull/12049\n- Fix(nrf54l15dk): link the INA3221 and SHTxx drivers by @cvaldess in https://github.com/meshtastic/firmware/pull/12050\n- Fix(eth): bound EthernetClient::flush() so a dead peer cannot hang the node by @cvaldess in https://github.com/meshtastic/firmware/pull/12055\n- Fix(radio): don't read the empty channel table when clamping at boot by @NomDeTom in https://github.com/meshtastic/firmware/pull/12082\n- Fix(nrf54l15dk): declare the E22-900M30S so TX power accounts for its PA by @cvaldess in https://github.com/meshtastic/firmware/pull/12124\n- Stamp the implicit ack with the transport the own copy was heard on by @jamesarich in https://github.com/meshtastic/firmware/pull/12132\n- SX126x: compile the driver once instead of once per chip type by @michael-membrowse in https://github.com/meshtastic/firmware/pull/12178\n- Reject serial module pins that belong to the LoRa radio by @NomDeTom in https://github.com/meshtastic/firmware/pull/12195\n- Fix(power): honor led_heartbeat_disabled during ESP32 light sleep by @t-miura in https://github.com/meshtastic/firmware/pull/12207\n- Fix(t-echo-lite): swap GPS TX/RX pin definitions by @Joaquincuevas in https://github.com/meshtastic/firmware/pull/12212\n- Get nucleo_wl55jc building again by @jp-bennett in https://github.com/meshtastic/firmware/pull/12215\n- Answer refused requests and rate-limited phone sends with a NAK by @jamesarich in https://github.com/meshtastic/firmware/pull/12225\n- Enable button_gpio on variants without a fixed BUTTON_PIN by @LN4CY in https://github.com/meshtastic/firmware/pull/12230\n- Make MESHTASTIC_EXCLUDE_I2C build (CardKB, motion, MAX17048, SPI screens) by @obabin in https://github.com/meshtastic/firmware/pull/12231\n- Send device telemetry early on power-saving SENSOR nodes by @PizzaCaviar in https://github.com/meshtastic/firmware/pull/12236\n- Fix ThinkNode M6 Low-Battery Recovery by @mverch67 in https://github.com/meshtastic/firmware/pull/12241\n- Fix position seq_number being reset on each GPS update by @dg0tm in https://github.com/meshtastic/firmware/pull/12250\n- Fix(xmodem): abandon an interrupted receive when a new transfer starts by @Kongduino in https://github.com/meshtastic/firmware/pull/12254\n- Fix(cannedmessages): count the characters left against the editor's limit by @Kongduino in https://github.com/meshtastic/firmware/pull/12271\n- MeshBeacon: wait out the remaining interval after a reboot by @jamesarich in https://github.com/meshtastic/firmware/pull/12274\n- Fix(test): tune the modelled LR2021 before the interface suite sets its SF by @jp-bennett in https://github.com/meshtastic/firmware/pull/12284\n- Fix the t-impulse touch button by @jp-bennett in https://github.com/meshtastic/firmware/pull/12286\n- Unify input debug logging under INPUT_DEBUG by @jp-bennett in https://github.com/meshtastic/firmware/pull/12287\n- Fix(eink): show the on-screen keyboard at once and refresh it fast by @Kongduino in https://github.com/meshtastic/firmware/pull/12288\n- NodeDB: encode satellite maps in place when saving by @jp-bennett in https://github.com/meshtastic/firmware/pull/12293\n- NRF52, RP2xx0: readable assert resets (drain USB console, log context) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12294\n- Gate release uploads on manual runs, not the default branch by @jp-bennett in https://github.com/meshtastic/firmware/pull/12296\n- Fix(nrf52): leave Bluefruit alone after Bluefruit.begin() failed by @cvaldess in https://github.com/meshtastic/firmware/pull/12304\n- Fix(portduino): honour Display/Touchscreen spidev bus and device by @NomDeTom in https://github.com/meshtastic/firmware/pull/12308\n- Improve Seeed Solar Node low-battery protection by @thebentern in https://github.com/meshtastic/firmware/pull/12316\n- Fix(telemetry): wake SHTC3 before SHTXX init by @szastan in https://github.com/meshtastic/firmware/pull/12328\n- ThinkNode M9: update the LR1110 transceiver firmware to 4.2 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12331\n- ThinkNode M5 to show battery full at 4.20V by @mverch67 in https://github.com/meshtastic/firmware/pull/12332\n- Radio: round 18-19 dBm down to 17 on SX127x PA_BOOST by @Kongduino in https://github.com/meshtastic/firmware/pull/12336\n- DMShell: make it opt-in by @jp-bennett in https://github.com/meshtastic/firmware/pull/12337\n- Add meshtasticd preset for CardputerZero with Cap LoRa-1262 by @thebentern in https://github.com/meshtastic/firmware/pull/12341\n- Fix INA219 detection and channel-1 power telemetry by @h3lix1 in https://github.com/meshtastic/firmware/pull/12342\n- NodeDB: clamp the LoRa config after the channels are loaded by @Kongduino in https://github.com/meshtastic/firmware/pull/12344\n- MenuHandler: handle the GPS menus when GPS is excluded by @Kongduino in https://github.com/meshtastic/firmware/pull/12345\n- MenuHandler: handle ThemeMenu without TFT coloring by @Kongduino in https://github.com/meshtastic/firmware/pull/12346\n- GPS: match every identity a cached probe model can answer to by @jp-bennett in https://github.com/meshtastic/firmware/pull/12352\n- Close BaseUI menus on BACK as well as CANCEL by @jamesarich in https://github.com/meshtastic/firmware/pull/12358\n- Retry a dependency install that times out by @jp-bennett in https://github.com/meshtastic/firmware/pull/12360\n- Keep the main loop awake while the user button is pressed (fixes missed presses on battery) by @andgju in https://github.com/meshtastic/firmware/pull/12362\n- Fix(esp32): keep the HybridCompile pass out of the variant directory by @jp-bennett in https://github.com/meshtastic/firmware/pull/12366\n- LR11x0: recover an interrupted transceiver firmware update from the bootloader by @h3lix1 in https://github.com/meshtastic/firmware/pull/12367\n- Fix(telemetry): omit RadSens radiation on failed I2C read by @gztproject in https://github.com/meshtastic/firmware/pull/12370\n- Evaluate DST from the local wall clock in getTZOffset() by @dzienisz in https://github.com/meshtastic/firmware/pull/12372\n- Retry an ESP32 build whose ESP-IDF component fetch fails by @jp-bennett in https://github.com/meshtastic/firmware/pull/12375\n- Fix(nrf52): guard the console drain where there is no TinyUSB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12376\n- S&F: preserve XEdDSA signed verdict when replaying to the local phone by @Kongduino in https://github.com/meshtastic/firmware/pull/12400\n- BLE: generate a fresh pairing passkey for every pairing (security hardening) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12409\n- ThinkNode M1: find the AG3352 UART and park it before the probe by @Kongduino in https://github.com/meshtastic/firmware/pull/12418\n- Thinknode M5: fix GPS version detection + device switch off at 3.3V by @mverch67 in https://github.com/meshtastic/firmware/pull/12424\n- Fix(radio): tune the slot resolveFrequencySlot() names by @NomDeTom in https://github.com/meshtastic/firmware/pull/12427\n- Match message wrap width to where lines are drawn by @mntszk in https://github.com/meshtastic/firmware/pull/12428\n- Fix(router): only clamp ROUTER_LATE and CLIENT_BASE on LoRa duplicates by @tylerpieper in https://github.com/meshtastic/firmware/pull/12430\n- Keep altitude presence in position broadcasts by @jamesarich in https://github.com/meshtastic/firmware/pull/12434\n- Fix(radio): stop sliding future tx_after on RX/TX interrupts and allow timer shortening by @tylerpieper in https://github.com/meshtastic/firmware/pull/12436\n- Fix(mesh): evict most-overdue late packets first and defer retries while in txQueue by @tylerpieper in https://github.com/meshtastic/firmware/pull/12437\n- Remove or fix native tests that cannot meaningfully fail by @jp-bennett in https://github.com/meshtastic/firmware/pull/12449\n- Run Docker native tests through run-tests.sh for a graded verdict by @jamesarich in https://github.com/meshtastic/firmware/pull/12450\n- Make vacuous and removed test cases call the real code by @NomDeTom in https://github.com/meshtastic/firmware/pull/12454\n- Fix deprecated volatile operations for C++20 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12465\n- Heltec V4 TFT: cap the MUI node list at 128 by @MicroNateId in https://github.com/meshtastic/firmware/pull/12468\n- Fix(L2): control GNSS rail through PCA9535 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12474\n- Remove the alterReceived module hooks by @jp-bennett in https://github.com/meshtastic/firmware/pull/12478\n- Never derive a reserved node number from the PKI key by @jp-bennett in https://github.com/meshtastic/firmware/pull/12479\n- Fix Wio Tracker L1 QSPI flash pin numbers by @mntszk in https://github.com/meshtastic/firmware/pull/12484\n- Touch: time presses and releases in the interrupt (TOUCH_INT_LEVEL) by @Kongduino in https://github.com/meshtastic/firmware/pull/12486\n- Fix(nodedb): persist changes to the last-heard LoRa slot by @thebentern in https://github.com/meshtastic/firmware/pull/12489\n- Fix(nodedb): record the RF hear for packets the router does not deliver by @jamesarich in https://github.com/meshtastic/firmware/pull/12490\n- LR2021: set the regulator from STBY_RC by @caveman99 in https://github.com/meshtastic/firmware/pull/12493\n- Record the NimBLE connection handle on connect by @kernel-oops in https://github.com/meshtastic/firmware/pull/12496\n- I2C scan: recognise a DS248X by its RST bit, not 0x16 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12497\n- ESP32: clear stale GPIO interrupts at boot by @jp-bennett in https://github.com/meshtastic/firmware/pull/12508\n- Text input: clear the color regions of the frame underneath by @Kongduino in https://github.com/meshtastic/firmware/pull/12509\n- TFT: turn the screen with the device, from the accelerometer by @Kongduino in https://github.com/meshtastic/firmware/pull/12510\n- Fix(router): keep a favorite router's free hop when a far node shares its relay byte by @jp-bennett in https://github.com/meshtastic/firmware/pull/12514\n- TransmitHistory: keep send age across deep sleep without a clock by @oscgonfer in https://github.com/meshtastic/firmware/pull/12517\n- Fix(inkhud): remove deprecated REPEATER role from menu by @jtoledo3970 in https://github.com/meshtastic/firmware/pull/12521\n- Fix the feather_diy and seeed_wio_tracker_L2-tft builds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12523\n- Detect an ADS1X15 after a warm reboot by @oscgonfer in https://github.com/meshtastic/firmware/pull/12548\n\n## \u2699\ufe0f Dependencies\n\n- Update LovyanGFX to v1.2.35 by @app/renovate in https://github.com/meshtastic/firmware/pull/11854\n- Update meshtastic/device-ui digest to 6ad0e2e by @app/renovate in https://github.com/meshtastic/firmware/pull/12058\n- T-Deck: Enable gesture recognition (MUI map) by @mverch67 in https://github.com/meshtastic/firmware/pull/12224\n- MUI: adapt to device-ui storage (FATFS) and SD bus classes for SD card by @mverch67 in https://github.com/meshtastic/firmware/pull/12249\n- Pin RadioLib at the #1895 merge (5878f990) by @jp-bennett in https://github.com/meshtastic/firmware/pull/12277\n- Update nanopb to v0.4.9.3 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12383\n- Update node to v26 by @app/renovate in https://github.com/meshtastic/firmware/pull/12386\n- Update meshtastic/device-ui digest to fb3c069 by @app/renovate in https://github.com/meshtastic/firmware/pull/12445\n- Update Adafruit INA260 to v1.5.4 by @app/renovate in https://github.com/meshtastic/firmware/pull/12453\n- STM32: Update GCC to v14 by @vidplace7 in https://github.com/meshtastic/firmware/pull/12464\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.2.4c89b69...v2.8.3.65961e2",
-        "targets": [
-          {
-            "board": "axiometa-genesis-mini",
-            "variantName": "axiometa-genesis-mini",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/axiometa-genesis-mini",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/axiometa-genesis-mini",
-            "mtJson": "firmware-axiometa-genesis-mini-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-axiometa-genesis-mini-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-axiometa-genesis-mini-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "elecrow-adv1-43-50-70-tft",
-            "variantName": "elecrow-adv1-43-50-70-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/elecrow-adv1-43-50-70-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/elecrow-adv1-43-50-70-tft",
-            "mtJson": "firmware-elecrow-adv1-43-50-70-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-elecrow-adv1-43-50-70-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-elecrow-adv1-43-50-70-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-v3",
-            "variantName": "heltec-v3",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-v3",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-v3",
-            "mtJson": "firmware-heltec-v3-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-v3-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-v3-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-v4",
-            "variantName": "heltec-v4",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-v4",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-v4",
-            "mtJson": "firmware-heltec-v4-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-v4-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-v4-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-v4-r8-tft",
-            "variantName": "heltec-v4-r8-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-v4-r8-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-v4-r8-tft",
-            "mtJson": "firmware-heltec-v4-r8-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-v4-r8-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-v4-r8-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-v4-tft",
-            "variantName": "heltec-v4-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-v4-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-v4-tft",
-            "mtJson": "firmware-heltec-v4-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-v4-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-v4-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-wireless-paper",
-            "variantName": "heltec-wireless-paper",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wireless-paper",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wireless-paper",
-            "mtJson": "firmware-heltec-wireless-paper-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-wireless-paper-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-wireless-paper-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-wireless-paper-inkhud",
-            "variantName": "heltec-wireless-paper-inkhud",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wireless-paper-inkhud",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wireless-paper-inkhud",
-            "mtJson": "firmware-heltec-wireless-paper-inkhud-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-wireless-paper-inkhud-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-wireless-paper-inkhud-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-wireless-tracker",
-            "variantName": "heltec-wireless-tracker",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wireless-tracker",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wireless-tracker",
-            "mtJson": "firmware-heltec-wireless-tracker-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-wireless-tracker-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-wireless-tracker-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-wireless-tracker-v2",
-            "variantName": "heltec-wireless-tracker-v2",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wireless-tracker-v2",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wireless-tracker-v2",
-            "mtJson": "firmware-heltec-wireless-tracker-v2-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-wireless-tracker-v2-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-wireless-tracker-v2-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "heltec-wsl-v3",
-            "variantName": "heltec-wsl-v3",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/heltec-wsl-v3",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/heltec-wsl-v3",
-            "mtJson": "firmware-heltec-wsl-v3-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-heltec-wsl-v3-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-heltec-wsl-v3-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "m5stack-cardputer-adv",
-            "variantName": "m5stack-cardputer-adv",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/m5stack-cardputer-adv",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/m5stack-cardputer-adv",
-            "mtJson": "firmware-m5stack-cardputer-adv-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-m5stack-cardputer-adv-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-m5stack-cardputer-adv-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "m5stack-cores3",
-            "variantName": "m5stack-cores3",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/m5stack-cores3",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/m5stack-cores3",
-            "mtJson": "firmware-m5stack-cores3-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-m5stack-cores3-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-m5stack-cores3-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "m5stack_solar_node",
-            "variantName": "m5stack_solar_node",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/m5stack_solar_node",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/m5stack_solar_node",
-            "mtJson": "firmware-m5stack_solar_node-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-m5stack_solar_node-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-m5stack_solar_node-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "makerfabs_nomad_terminal",
-            "variantName": "makerfabs_nomad_terminal",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/makerfabs_nomad_terminal",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/makerfabs_nomad_terminal",
-            "mtJson": "firmware-makerfabs_nomad_terminal-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-makerfabs_nomad_terminal-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-makerfabs_nomad_terminal-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "makerfabs_nomad_terminal-tft",
-            "variantName": "makerfabs_nomad_terminal-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/makerfabs_nomad_terminal-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/makerfabs_nomad_terminal-tft",
-            "mtJson": "firmware-makerfabs_nomad_terminal-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-makerfabs_nomad_terminal-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-makerfabs_nomad_terminal-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "mini-epaper-s3",
-            "variantName": "mini-epaper-s3",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/mini-epaper-s3",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/mini-epaper-s3",
-            "mtJson": "firmware-mini-epaper-s3-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-mini-epaper-s3-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-mini-epaper-s3-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "muzi-base",
-            "variantName": "muzi-base",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/muzi-base",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/muzi-base",
-            "mtJson": "firmware-muzi-base-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-muzi-base-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-muzi-base-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "nrf52_promicro_diy_tcxo",
-            "variantName": "nrf52_promicro_diy_tcxo",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/nrf52_promicro_diy_tcxo",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/nrf52_promicro_diy_tcxo",
-            "mtJson": "firmware-nrf52_promicro_diy_tcxo-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-nrf52_promicro_diy_tcxo-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-nrf52_promicro_diy_tcxo-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "rak4631",
-            "variantName": "rak4631",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak4631",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak4631",
-            "mtJson": "firmware-rak4631-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-rak4631-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-rak4631-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "rak_wismesh_tap_v2",
-            "variantName": "rak_wismesh_tap_v2",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak_wismesh_tap_v2",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak_wismesh_tap_v2",
-            "mtJson": "firmware-rak_wismesh_tap_v2-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-rak_wismesh_tap_v2-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-rak_wismesh_tap_v2-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "rak_wismesh_tap_v2-tft",
-            "variantName": "rak_wismesh_tap_v2-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak_wismesh_tap_v2-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak_wismesh_tap_v2-tft",
-            "mtJson": "firmware-rak_wismesh_tap_v2-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-rak_wismesh_tap_v2-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-rak_wismesh_tap_v2-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "rak_wismeshtag",
-            "variantName": "rak_wismeshtag",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak_wismeshtag",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak_wismeshtag",
-            "mtJson": "firmware-rak_wismeshtag-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-rak_wismeshtag-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-rak_wismeshtag-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "rak_wismeshtap",
-            "variantName": "rak_wismeshtap",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/rak_wismeshtap",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/rak_wismeshtap",
-            "mtJson": "firmware-rak_wismeshtap-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-rak_wismeshtap-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-rak_wismeshtap-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "seeed-sensecap-indicator",
-            "variantName": "seeed-sensecap-indicator",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed-sensecap-indicator",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed-sensecap-indicator",
-            "mtJson": "firmware-seeed-sensecap-indicator-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-seeed-sensecap-indicator-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-seeed-sensecap-indicator-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "seeed-sensecap-indicator-tft",
-            "variantName": "seeed-sensecap-indicator-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed-sensecap-indicator-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed-sensecap-indicator-tft",
-            "mtJson": "firmware-seeed-sensecap-indicator-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-seeed-sensecap-indicator-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-seeed-sensecap-indicator-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "seeed-xiao-s3",
-            "variantName": "seeed-xiao-s3",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed-xiao-s3",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed-xiao-s3",
-            "mtJson": "firmware-seeed-xiao-s3-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-seeed-xiao-s3-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-seeed-xiao-s3-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "seeed_mesh_tracker_X1",
-            "variantName": "seeed_mesh_tracker_X1",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_mesh_tracker_X1",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_mesh_tracker_X1",
-            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "seeed_meshpager_x2",
-            "variantName": "seeed_meshpager_x2",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_meshpager_x2",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_meshpager_x2",
-            "mtJson": "firmware-seeed_meshpager_x2-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-seeed_meshpager_x2-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-seeed_meshpager_x2-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "seeed_solar_node",
-            "variantName": "seeed_solar_node",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_solar_node",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_solar_node",
-            "mtJson": "firmware-seeed_solar_node-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-seeed_solar_node-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-seeed_solar_node-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "seeed_wio_tracker_L1",
-            "variantName": "seeed_wio_tracker_L1",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L1",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L1",
-            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "seeed_wio_tracker_L1_Pro_1W",
-            "variantName": "seeed_wio_tracker_L1_Pro_1W",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L1_Pro_1W",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L1_Pro_1W",
-            "mtJson": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-seeed_wio_tracker_L1_Pro_1W-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "seeed_wio_tracker_L1_eink",
-            "variantName": "seeed_wio_tracker_L1_eink",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L1_eink",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L1_eink",
-            "mtJson": "firmware-seeed_wio_tracker_L1_eink-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-seeed_wio_tracker_L1_eink-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-seeed_wio_tracker_L1_eink-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "seeed_wio_tracker_L1_eink-inkhud",
-            "variantName": "seeed_wio_tracker_L1_eink-inkhud",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L1_eink-inkhud",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L1_eink-inkhud",
-            "mtJson": "firmware-seeed_wio_tracker_L1_eink-inkhud-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-seeed_wio_tracker_L1_eink-inkhud-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-seeed_wio_tracker_L1_eink-inkhud-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "seeed_wio_tracker_L2-tft",
-            "variantName": "seeed_wio_tracker_L2-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_wio_tracker_L2-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_wio_tracker_L2-tft",
-            "mtJson": "firmware-seeed_wio_tracker_L2-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-seeed_wio_tracker_L2-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-seeed_wio_tracker_L2-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "seeed_xiao_nrf52840_kit",
-            "variantName": "seeed_xiao_nrf52840_kit",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/seeed_xiao_nrf52840_kit",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/seeed_xiao_nrf52840_kit",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "t-beam-1w",
-            "variantName": "t-beam-1w",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-beam-1w",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-beam-1w",
-            "mtJson": "firmware-t-beam-1w-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-t-beam-1w-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-t-beam-1w-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "t-beam-bpf",
-            "variantName": "t-beam-bpf",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-beam-bpf",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-beam-bpf",
-            "mtJson": "firmware-t-beam-bpf-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-t-beam-bpf-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-t-beam-bpf-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "t-connect-pro",
-            "variantName": "t-connect-pro",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-connect-pro",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-connect-pro",
-            "mtJson": "firmware-t-connect-pro-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-t-connect-pro-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-t-connect-pro-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "t-deck",
-            "variantName": "t-deck",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-deck",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-deck",
-            "mtJson": "firmware-t-deck-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-t-deck-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-t-deck-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "t-deck-pro",
-            "variantName": "t-deck-pro",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-deck-pro",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-deck-pro",
-            "mtJson": "firmware-t-deck-pro-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-t-deck-pro-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-t-deck-pro-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "t-deck-pro-inkhud",
-            "variantName": "t-deck-pro-inkhud",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-deck-pro-inkhud",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-deck-pro-inkhud",
-            "mtJson": "firmware-t-deck-pro-inkhud-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-t-deck-pro-inkhud-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-t-deck-pro-inkhud-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "t-deck-tft",
-            "variantName": "t-deck-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-deck-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-deck-tft",
-            "mtJson": "firmware-t-deck-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-t-deck-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-t-deck-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "t-echo",
-            "variantName": "t-echo",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo",
-            "mtJson": "firmware-t-echo-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-t-echo-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-t-echo-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "t-echo-inkhud",
-            "variantName": "t-echo-inkhud",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo-inkhud",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo-inkhud",
-            "mtJson": "firmware-t-echo-inkhud-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-t-echo-inkhud-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-t-echo-inkhud-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "t-echo-lite",
-            "variantName": "t-echo-lite",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo-lite",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo-lite",
-            "mtJson": "firmware-t-echo-lite-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-t-echo-lite-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-t-echo-lite-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "t-echo-plus",
-            "variantName": "t-echo-plus",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo-plus",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo-plus",
-            "mtJson": "firmware-t-echo-plus-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-t-echo-plus-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-t-echo-plus-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "t-echo-plus-inkhud",
-            "variantName": "t-echo-plus-inkhud",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/t-echo-plus-inkhud",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/t-echo-plus-inkhud",
-            "mtJson": "firmware-t-echo-plus-inkhud-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-t-echo-plus-inkhud-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-t-echo-plus-inkhud-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "thinknode_m1",
-            "variantName": "thinknode_m1",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m1",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m1",
-            "mtJson": "firmware-thinknode_m1-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-thinknode_m1-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-thinknode_m1-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "thinknode_m1-inkhud",
-            "variantName": "thinknode_m1-inkhud",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m1-inkhud",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m1-inkhud",
-            "mtJson": "firmware-thinknode_m1-inkhud-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-thinknode_m1-inkhud-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-thinknode_m1-inkhud-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "thinknode_m3",
-            "variantName": "thinknode_m3",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m3",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m3",
-            "mtJson": "firmware-thinknode_m3-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-thinknode_m3-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-thinknode_m3-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "thinknode_m4",
-            "variantName": "thinknode_m4",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m4",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m4",
-            "mtJson": "firmware-thinknode_m4-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-thinknode_m4-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-thinknode_m4-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "thinknode_m6",
-            "variantName": "thinknode_m6",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m6",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m6",
-            "mtJson": "firmware-thinknode_m6-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-thinknode_m6-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-thinknode_m6-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "thinknode_m8",
-            "variantName": "thinknode_m8",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m8",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m8",
-            "mtJson": "firmware-thinknode_m8-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-thinknode_m8-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-thinknode_m8-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "thinknode_m9",
-            "variantName": "thinknode_m9",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m9",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m9",
-            "mtJson": "firmware-thinknode_m9-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-thinknode_m9-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-thinknode_m9-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "thinknode_m9-tft",
-            "variantName": "thinknode_m9-tft",
-            "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/thinknode_m9-tft",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/thinknode_m9-tft",
-            "mtJson": "firmware-thinknode_m9-tft-2.8.3.65961e2.mt.json",
-            "factoryBin": "firmware-thinknode_m9-tft-2.8.3.65961e2.factory.bin",
-            "updateBin": "firmware-thinknode_m9-tft-2.8.3.65961e2.bin"
-          },
-          {
-            "board": "tracker-t1000-e",
-            "variantName": "tracker-t1000-e",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/tracker-t1000-e",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/tracker-t1000-e",
-            "mtJson": "firmware-tracker-t1000-e-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-tracker-t1000-e-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-tracker-t1000-e-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "wio-sdk-wm1110",
-            "variantName": "wio-sdk-wm1110",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/wio-sdk-wm1110",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/wio-sdk-wm1110",
-            "mtJson": "firmware-wio-sdk-wm1110-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-wio-sdk-wm1110-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-wio-sdk-wm1110-2.8.3.65961e2-ota.zip"
-          },
-          {
-            "board": "wio-tracker-wm1110",
-            "variantName": "wio-tracker-wm1110",
-            "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.3.65961e2/rebroadcast-snr - All Nodes/wio-tracker-wm1110",
-            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/rebroadcast-snr%20-%20All%20Nodes/wio-tracker-wm1110",
-            "mtJson": "firmware-wio-tracker-wm1110-2.8.3.65961e2.mt.json",
-            "uf2File": "firmware-wio-tracker-wm1110-2.8.3.65961e2.uf2",
-            "otaZip": "firmware-wio-tracker-wm1110-2.8.3.65961e2-ota.zip"
-          }
-        ]
-      },
-      {
         "id": "alpha-v2.8.3.65961e2/vanilla",
         "title": "2.8.3.65961e2/vanilla",
         "version": "2.8.3.65961e2",
@@ -2309,6 +840,16 @@
             "mtJson": "firmware-WashTastic-2.8.3.65961e2.mt.json",
             "uf2File": "firmware-WashTastic-2.8.3.65961e2.uf2",
             "otaZip": "firmware-WashTastic-2.8.3.65961e2-ota.zip"
+          },
+          {
+            "board": "seeed_xiao_nrf52840_kit_i2c",
+            "variantName": "seeed_xiao_nrf52840_kit_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/alpha-v2.8.3.65961e2/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.3.65961e2/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.3.65961e2.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.3.65961e2.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.3.65961e2-ota.zip"
           }
         ]
       }
@@ -2418,6 +959,16 @@
             "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.7.26.54e0d8d-ota.zip"
           },
           {
+            "board": "seeed_xiao_nrf52840_kit_i2c",
+            "variantName": "seeed_xiao_nrf52840_kit_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/beta-v2.7.26.54e0d8d/mapper patch/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/beta-v2.7.26.54e0d8d/mapper%20patch/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d-ota.zip"
+          },
+          {
             "board": "t-deck-pro",
             "variantName": "t-deck-pro",
             "platform": "esp32s3",
@@ -2481,6 +1032,16 @@
             "mtJson": "firmware-WashTastic-2.7.26.54e0d8d.mt.json",
             "uf2File": "firmware-WashTastic-2.7.26.54e0d8d.uf2",
             "otaZip": "firmware-WashTastic-2.7.26.54e0d8d-ota.zip"
+          },
+          {
+            "board": "seeed_xiao_nrf52840_kit_i2c",
+            "variantName": "seeed_xiao_nrf52840_kit_i2c",
+            "platform": "nrf52840",
+            "basePath": "builds/beta-v2.7.26.54e0d8d/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/beta-v2.7.26.54e0d8d/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d-ota.zip"
           }
         ]
       }

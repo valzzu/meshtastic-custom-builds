@@ -1,7 +1,7 @@
 # Custom Build: mapper patch
 
 > **Target Release:** `beta-v2.7.26.54e0d8d`  
-> **Generated:** `2026-12-21 07:44:09 UTC`  
+> **Generated:** `2026-12-21 22:10:01 UTC`  
 > **Profile Summary:** Forward overheard rebroadcasts of our own packets to the phone (every release board)  
 
 ---
@@ -25,6 +25,7 @@ Forward overheard rebroadcasts of our own packets to the phone (every release bo
 | [`seeed-xiao-s3/`](seeed-xiao-s3/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed-xiao-s3-2.7.26.54e0d8d.bin`, `firmware-seeed-xiao-s3-2.7.26.54e0d8d.factory.bin`, `littlefs-seeed-xiao-s3-2.7.26.54e0d8d.bin`, `mt-esp32s3-ota.bin` |
 | [`seeed_wio_tracker_L1/`](seeed_wio_tracker_L1/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_wio_tracker_L1-2.7.26.54e0d8d-ota.zip`, `firmware-seeed_wio_tracker_L1-2.7.26.54e0d8d.hex`, `firmware-seeed_wio_tracker_L1-2.7.26.54e0d8d.uf2` |
 | [`seeed_xiao_nrf52840_kit/`](seeed_xiao_nrf52840_kit/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit-2.7.26.54e0d8d-ota.zip`, `firmware-seeed_xiao_nrf52840_kit-2.7.26.54e0d8d.hex`, `firmware-seeed_xiao_nrf52840_kit-2.7.26.54e0d8d.uf2` |
+| [`seeed_xiao_nrf52840_kit_i2c/`](seeed_xiao_nrf52840_kit_i2c/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d-ota.zip`, `firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d.hex`, `firmware-seeed_xiao_nrf52840_kit_i2c-2.7.26.54e0d8d.uf2` |
 | [`t-deck-pro/`](t-deck-pro/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-t-deck-pro-2.7.26.54e0d8d.bin`, `firmware-t-deck-pro-2.7.26.54e0d8d.factory.bin`, `littlefs-t-deck-pro-2.7.26.54e0d8d.bin`, `mt-esp32s3-ota.bin` |
 | [`t-deck-tft/`](t-deck-tft/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-t-deck-tft-2.7.26.54e0d8d.bin`, `firmware-t-deck-tft-2.7.26.54e0d8d.factory.bin`, `littlefs-t-deck-tft-2.7.26.54e0d8d.bin`, `mt-esp32s3-ota.bin` |
 | [`tracker-t1000-e/`](tracker-t1000-e/) | `device-install.bat`, `device-install.sh`, `device-update.bat`, `device-update.sh`, `firmware-tracker-t1000-e-2.7.26.54e0d8d-ota.zip`, `firmware-tracker-t1000-e-2.7.26.54e0d8d.hex`, `firmware-tracker-t1000-e-2.7.26.54e0d8d.uf2` |
