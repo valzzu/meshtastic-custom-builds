@@ -19,6 +19,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+# Repo that hosts the committed builds/ tree (CI sets GITHUB_REPOSITORY).
+REPO_SLUG = os.environ.get("GITHUB_REPOSITORY") or "valzzu/meshtastic-custom-builds"
+
 
 _PR_CACHE: Dict[int, Dict[str, Any]] = {}
 _UPSTREAM_NOTES_CACHE: Dict[str, str] = {}
@@ -390,56 +393,64 @@ def generate_index_markdown(builds: List[Dict[str, Any]], active_folders: List[s
             "",
         ])
     else:
-        lines.extend([
-            "| Channel | Tag | Type | Variant | Target PIO Env | Applied PRs | Local Patches | Artifacts |",
-            "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
-        ])
+        channel_titles = {"alpha": "Alpha", "beta": "Beta", "nightly": "Nightly"}
+        channel_order = list(channel_titles)
+        present = {b["channel"] for b in builds}
+        ordered_channels = [c for c in channel_order if c in present] + sorted(present - set(channel_order))
 
-        for b in builds:
-            ch_badge = f"**{b['channel'].upper()}**" if b['channel'] in ('alpha', 'beta', 'nightly') else b['channel']
-            if b['channel'] == 'nightly' and b['upstream_commit']:
-                # Nightlies are development-branch commits, not tagged releases
-                tag_link = f"[`{b['tag']}`](https://github.com/meshtastic/firmware/commit/{b['upstream_commit']})"
-            else:
-                tag_link = f"[`{b['tag']}`](https://github.com/meshtastic/firmware/releases/tag/{b['tag']})"
-            prs_str = b['upstream_prs'] or "_None_"
-            if b['upstream_prs']:
-                prs_list = [
-                    f"[#{pr}](https://github.com/meshtastic/firmware/pull/{pr})"
-                    for pr in b['upstream_prs'].split()
-                ]
-                prs_str = ", ".join(prs_list)
+        for channel in ordered_channels:
+            lines.extend([
+                f"### {channel_titles.get(channel, channel.capitalize())}",
+                "",
+                "| Channel | Tag | Type | Variant | Target PIO Env | Applied PRs | Local Patches | Artifacts |",
+                "| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |",
+            ])
+            for b in (x for x in builds if x["channel"] == channel):
+                ch_badge = f"**{b['channel'].upper()}**" if b['channel'] in ('alpha', 'beta', 'nightly') else b['channel']
+                if b['channel'] == 'nightly' and b['upstream_commit']:
+                    # Nightlies are development-branch commits, not tagged releases
+                    tag_link = f"[`{b['tag']}`](https://github.com/meshtastic/firmware/commit/{b['upstream_commit']})"
+                else:
+                    tag_link = f"[`{b['tag']}`](https://github.com/meshtastic/firmware/releases/tag/{b['tag']})"
+                prs_str = b['upstream_prs'] or "_None_"
+                if b['upstream_prs']:
+                    prs_list = [
+                        f"[#{pr}](https://github.com/meshtastic/firmware/pull/{pr})"
+                        for pr in b['upstream_prs'].split()
+                    ]
+                    prs_str = ", ".join(prs_list)
 
-            patches_str = f"`{b['local_patches']}`" if b['local_patches'] else "_None_"
-            quoted_path = urllib.parse.quote(b['relative_path'])
-            folder_link = f"[`{b['variant_name']}/`]({quoted_path}/)"
+                patches_str = f"`{b['local_patches']}`" if b['local_patches'] else "_None_"
+                quoted_path = urllib.parse.quote(b['relative_path'])
+                folder_link = f"[`{b['variant_name']}/`]({quoted_path}/)"
 
-            # Link build type to its PR README if it's a custom PR profile
-            if b['build_type'] != 'vanilla':
-                type_quoted = urllib.parse.quote(f"{b['release_folder']}/{b['build_type']}")
-                type_cell = f"[`{b['build_type']}`]({type_quoted}/README.md)"
-            else:
-                type_cell = f"`{b['build_type']}`"
+                # Link build type to its PR README if it's a custom PR profile
+                if b['build_type'] != 'vanilla':
+                    type_quoted = urllib.parse.quote(f"{b['release_folder']}/{b['build_type']}")
+                    type_cell = f"[`{b['build_type']}`]({type_quoted}/README.md)"
+                else:
+                    type_cell = f"`{b['build_type']}`"
 
-            # If specific binary files exist, link them
-            if b['binaries']:
-                bin_links = "<br>".join([
-                    f"[`{fn}`]({quoted_path}/{urllib.parse.quote(fn)})"
-                    for fn in b['binaries']
-                ])
-                artifacts_cell = f"{folder_link}<br>{bin_links}"
-            else:
-                artifacts_cell = folder_link
+                # If specific binary files exist, link them
+                if b['binaries']:
+                    bin_links = "<br>".join([
+                        f"[`{fn}`]({quoted_path}/{urllib.parse.quote(fn)})"
+                        for fn in b['binaries']
+                    ])
+                    artifacts_cell = f"{folder_link}<br>{bin_links}"
+                else:
+                    artifacts_cell = folder_link
 
-            lines.append(
-                f"| {ch_badge} | {tag_link} | {type_cell} | **{b['variant_name']}** | `{b['pio_env']}` | {prs_str} | {patches_str} | {artifacts_cell} |"
-            )
+                lines.append(
+                    f"| {ch_badge} | {tag_link} | {type_cell} | **{b['variant_name']}** | `{b['pio_env']}` | {prs_str} | {patches_str} | {artifacts_cell} |"
+                )
+            lines.append("")
 
         lines.extend([
             "",
             "---",
             "",
-            "### Detailed Build Manifest Information",
+            "## Detailed Build Manifest Information",
             "",
             "Each variant directory includes a `build-manifest.json` file documenting the exact upstream git commit SHA, build timestamp, and applied modifications for provenance and reproducibility.",
             "",
@@ -491,6 +502,7 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
     devices_by_key: Dict[str, Dict[str, Any]] = {}
     releases_alpha: List[Dict[str, Any]] = []
     releases_stable: List[Dict[str, Any]] = []
+    releases_nightly: List[Dict[str, Any]] = []
 
     fallback_hw_models = {
         "chatter2": 901,
@@ -533,8 +545,8 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
             quoted_release = urllib.parse.quote(release_folder)
             quoted_profile = urllib.parse.quote(profile_name)
 
-            readme_url = f"https://github.com/tylerpieper/meshtastic-custom-builds/blob/main/builds/{quoted_release}/{quoted_profile}/README.md"
-            folder_url = f"https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/{quoted_release}/{quoted_profile}"
+            readme_url = f"https://github.com/{REPO_SLUG}/blob/main/builds/{quoted_release}/{quoted_profile}/README.md"
+            folder_url = f"https://github.com/{REPO_SLUG}/tree/main/builds/{quoted_release}/{quoted_profile}"
 
             targets: List[Dict[str, Any]] = []
 
@@ -565,7 +577,7 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
                 platform_arch = arch.replace("-", "")
 
                 quoted_variant = urllib.parse.quote(variant_name)
-                board_folder_url = f"https://github.com/tylerpieper/meshtastic-custom-builds/tree/main/builds/{quoted_release}/{quoted_profile}/{quoted_variant}"
+                board_folder_url = f"https://github.com/{REPO_SLUG}/tree/main/builds/{quoted_release}/{quoted_profile}/{quoted_variant}"
 
                 uf2_files = (
                     sorted(variant_dir.glob(f"firmware-{pio_target}-*.uf2"))
@@ -674,8 +686,9 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
                 }
                 if channel in ("beta", "stable"):
                     releases_stable.append(rel_entry)
+                elif channel == "nightly":
+                    releases_nightly.append(rel_entry)
                 else:
-                    # alpha and nightly (nightly titles say "nightly"; the flasher only knows alpha/stable)
                     releases_alpha.append(rel_entry)
 
     # Sort devices by supportLevel then displayName
@@ -686,12 +699,13 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
 
     manifest_data = {
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "repo": "tylerpieper/meshtastic-custom-builds",
+        "repo": REPO_SLUG,
         "branch": "main",
         "devices": sorted_devices,
         "releases": {
             "alpha": releases_alpha,
             "stable": releases_stable,
+            "nightly": releases_nightly,
         },
     }
 
@@ -699,7 +713,7 @@ def generate_web_flasher_manifest(builds_dir: Path, config_path: Path) -> Path:
     with open(manifest_path, "w", encoding="utf-8") as f:
         json.dump(manifest_data, f, indent=2)
 
-    print(f"Successfully generated {manifest_path} with {len(sorted_devices)} devices, {len(releases_alpha)} alpha release(s), {len(releases_stable)} beta release(s)")
+    print(f"Successfully generated {manifest_path} with {len(sorted_devices)} devices, {len(releases_alpha)} alpha release(s), {len(releases_stable)} beta release(s), {len(releases_nightly)} nightly release(s)")
     return manifest_path
 
 
