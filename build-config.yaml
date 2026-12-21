@@ -74,6 +74,8 @@ variants:
     - { name: "seeed_mesh_tracker_X1", pio_env: "seeed_mesh_tracker_X1", build_vanilla: false, min_version: "2.8.3" }
     - { name: "seeed_wio_tracker_L1", pio_env: "seeed_wio_tracker_L1", build_vanilla: false, min_version: "2.7.26" }
     - { name: "seeed_xiao_nrf52840_kit", pio_env: "seeed_xiao_nrf52840_kit", build_vanilla: false, min_version: "2.7.26" }
+    # Xiao nRF52840 with GPS moved to NFC pins, I2C on D6/D7 (SDA/SCL). Vanilla build + mapper profiles (via all_upstream).
+    - { name: "seeed_xiao_nrf52840_kit_i2c", pio_env: "seeed_xiao_nrf52840_kit_i2c", build_vanilla: true, min_version: "2.7.26", display_name: "Seeed Xiao nRF52840 Kit (I2C D6/D7)" }
     - { name: "tracker-t1000-e", pio_env: "tracker-t1000-e", build_vanilla: false, min_version: "2.7.26" }
     - { name: "wio-tracker-wm1110", pio_env: "wio-tracker-wm1110", build_vanilla: false, min_version: "2.7.26" }
 # ============================================================================
