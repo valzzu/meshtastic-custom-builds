@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:22:35Z",
+  "generatedAt": "2026-12-22T06:42:30Z",
   "repo": "valzzu/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
@@ -828,222 +828,222 @@
     ],
     "nightly": [
       {
-        "id": "nightly-v2.8.4.0144c00/mapper patch",
-        "title": "2.8.4.0144c00 nightly/mapper firmware",
-        "version": "2.8.4.0144c00",
+        "id": "nightly-v2.8.4.653ed65/mapper patch",
+        "title": "2.8.4.653ed65 nightly/mapper firmware",
+        "version": "2.8.4.653ed65",
         "channel": "nightly",
         "profile": "mapper patch",
         "shortProfile": "mapper firmware",
         "summary": "Forward overheard rebroadcasts of our own packets to the phone (every release board)",
         "description": "Local `rebroadcast-snr-notification.patch` applied to every official Meshtastic release target:\nWhen a neighbour rebroadcasts a packet this node originated, a copy is forwarded to the\nconnected client so the app can read the signal quality of the indirect path\n(`rx_snr`, `rx_rssi`, `relay_node`, `hop_start - hop_limit`). LoRa transports only.\n`packet.from == myNodeId` is the app-side discriminator; no protobuf changes.\n",
-        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/README.md",
-        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch",
+        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/README.md",
+        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch",
         "upstreamNotes": "",
         "targets": [
           {
             "board": "WashTastic",
             "variantName": "WashTastic",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/WashTastic",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/WashTastic",
-            "mtJson": "firmware-WashTastic-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-WashTastic-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-WashTastic-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/WashTastic",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/WashTastic",
+            "mtJson": "firmware-WashTastic-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-WashTastic-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-WashTastic-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "heltec-v3",
             "variantName": "heltec-v3",
             "platform": "esp32s3",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/heltec-v3",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/heltec-v3",
-            "mtJson": "firmware-heltec-v3-2.8.4.0144c00.mt.json",
-            "factoryBin": "firmware-heltec-v3-2.8.4.0144c00.factory.bin",
-            "updateBin": "firmware-heltec-v3-2.8.4.0144c00.bin"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/heltec-v3",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/heltec-v3",
+            "mtJson": "firmware-heltec-v3-2.8.4.653ed65.mt.json",
+            "factoryBin": "firmware-heltec-v3-2.8.4.653ed65.factory.bin",
+            "updateBin": "firmware-heltec-v3-2.8.4.653ed65.bin"
           },
           {
             "board": "heltec-v4",
             "variantName": "heltec-v4",
             "platform": "esp32s3",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/heltec-v4",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/heltec-v4",
-            "mtJson": "firmware-heltec-v4-2.8.4.0144c00.mt.json",
-            "factoryBin": "firmware-heltec-v4-2.8.4.0144c00.factory.bin",
-            "updateBin": "firmware-heltec-v4-2.8.4.0144c00.bin"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/heltec-v4",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/heltec-v4",
+            "mtJson": "firmware-heltec-v4-2.8.4.653ed65.mt.json",
+            "factoryBin": "firmware-heltec-v4-2.8.4.653ed65.factory.bin",
+            "updateBin": "firmware-heltec-v4-2.8.4.653ed65.bin"
           },
           {
             "board": "nrf52_promicro_diy_tcxo",
             "variantName": "nrf52_promicro_diy_tcxo",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/nrf52_promicro_diy_tcxo",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/nrf52_promicro_diy_tcxo",
-            "mtJson": "firmware-nrf52_promicro_diy_tcxo-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-nrf52_promicro_diy_tcxo-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-nrf52_promicro_diy_tcxo-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/nrf52_promicro_diy_tcxo",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/nrf52_promicro_diy_tcxo",
+            "mtJson": "firmware-nrf52_promicro_diy_tcxo-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-nrf52_promicro_diy_tcxo-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-nrf52_promicro_diy_tcxo-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "rak4631",
             "variantName": "rak4631",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/rak4631",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/rak4631",
-            "mtJson": "firmware-rak4631-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-rak4631-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-rak4631-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/rak4631",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/rak4631",
+            "mtJson": "firmware-rak4631-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-rak4631-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-rak4631-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "rak_wismeshtag",
             "variantName": "rak_wismeshtag",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/rak_wismeshtag",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/rak_wismeshtag",
-            "mtJson": "firmware-rak_wismeshtag-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-rak_wismeshtag-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-rak_wismeshtag-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/rak_wismeshtag",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/rak_wismeshtag",
+            "mtJson": "firmware-rak_wismeshtag-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-rak_wismeshtag-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-rak_wismeshtag-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "seeed-xiao-s3",
             "variantName": "seeed-xiao-s3",
             "platform": "esp32s3",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/seeed-xiao-s3",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/seeed-xiao-s3",
-            "mtJson": "firmware-seeed-xiao-s3-2.8.4.0144c00.mt.json",
-            "factoryBin": "firmware-seeed-xiao-s3-2.8.4.0144c00.factory.bin",
-            "updateBin": "firmware-seeed-xiao-s3-2.8.4.0144c00.bin"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/seeed-xiao-s3",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/seeed-xiao-s3",
+            "mtJson": "firmware-seeed-xiao-s3-2.8.4.653ed65.mt.json",
+            "factoryBin": "firmware-seeed-xiao-s3-2.8.4.653ed65.factory.bin",
+            "updateBin": "firmware-seeed-xiao-s3-2.8.4.653ed65.bin"
           },
           {
             "board": "seeed_mesh_tracker_X1",
             "variantName": "seeed_mesh_tracker_X1",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/seeed_mesh_tracker_X1",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/seeed_mesh_tracker_X1",
-            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/seeed_mesh_tracker_X1",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/seeed_mesh_tracker_X1",
+            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "seeed_meshpager_x2",
             "variantName": "seeed_meshpager_x2",
             "platform": "esp32s3",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/seeed_meshpager_x2",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/seeed_meshpager_x2",
-            "mtJson": "firmware-seeed_meshpager_x2-2.8.4.0144c00.mt.json",
-            "factoryBin": "firmware-seeed_meshpager_x2-2.8.4.0144c00.factory.bin",
-            "updateBin": "firmware-seeed_meshpager_x2-2.8.4.0144c00.bin"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/seeed_meshpager_x2",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/seeed_meshpager_x2",
+            "mtJson": "firmware-seeed_meshpager_x2-2.8.4.653ed65.mt.json",
+            "factoryBin": "firmware-seeed_meshpager_x2-2.8.4.653ed65.factory.bin",
+            "updateBin": "firmware-seeed_meshpager_x2-2.8.4.653ed65.bin"
           },
           {
             "board": "seeed_wio_tracker_L1",
             "variantName": "seeed_wio_tracker_L1",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/seeed_wio_tracker_L1",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/seeed_wio_tracker_L1",
-            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/seeed_wio_tracker_L1",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/seeed_wio_tracker_L1",
+            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "seeed_xiao_nrf52840_kit",
             "variantName": "seeed_xiao_nrf52840_kit",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/seeed_xiao_nrf52840_kit",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/seeed_xiao_nrf52840_kit",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/seeed_xiao_nrf52840_kit",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/seeed_xiao_nrf52840_kit",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "seeed_xiao_nrf52840_kit_i2c",
             "variantName": "seeed_xiao_nrf52840_kit_i2c",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/seeed_xiao_nrf52840_kit_i2c",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/seeed_xiao_nrf52840_kit_i2c",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "t-deck-pro",
             "variantName": "t-deck-pro",
             "platform": "esp32s3",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/t-deck-pro",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/t-deck-pro",
-            "mtJson": "firmware-t-deck-pro-2.8.4.0144c00.mt.json",
-            "factoryBin": "firmware-t-deck-pro-2.8.4.0144c00.factory.bin",
-            "updateBin": "firmware-t-deck-pro-2.8.4.0144c00.bin"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/t-deck-pro",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/t-deck-pro",
+            "mtJson": "firmware-t-deck-pro-2.8.4.653ed65.mt.json",
+            "factoryBin": "firmware-t-deck-pro-2.8.4.653ed65.factory.bin",
+            "updateBin": "firmware-t-deck-pro-2.8.4.653ed65.bin"
           },
           {
             "board": "t-deck-tft",
             "variantName": "t-deck-tft",
             "platform": "esp32s3",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/t-deck-tft",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/t-deck-tft",
-            "mtJson": "firmware-t-deck-tft-2.8.4.0144c00.mt.json",
-            "factoryBin": "firmware-t-deck-tft-2.8.4.0144c00.factory.bin",
-            "updateBin": "firmware-t-deck-tft-2.8.4.0144c00.bin"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/t-deck-tft",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/t-deck-tft",
+            "mtJson": "firmware-t-deck-tft-2.8.4.653ed65.mt.json",
+            "factoryBin": "firmware-t-deck-tft-2.8.4.653ed65.factory.bin",
+            "updateBin": "firmware-t-deck-tft-2.8.4.653ed65.bin"
           },
           {
             "board": "thinknode_m9-tft",
             "variantName": "thinknode_m9-tft",
             "platform": "esp32s3",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/thinknode_m9-tft",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/thinknode_m9-tft",
-            "mtJson": "firmware-thinknode_m9-tft-2.8.4.0144c00.mt.json",
-            "factoryBin": "firmware-thinknode_m9-tft-2.8.4.0144c00.factory.bin",
-            "updateBin": "firmware-thinknode_m9-tft-2.8.4.0144c00.bin"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/thinknode_m9-tft",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/thinknode_m9-tft",
+            "mtJson": "firmware-thinknode_m9-tft-2.8.4.653ed65.mt.json",
+            "factoryBin": "firmware-thinknode_m9-tft-2.8.4.653ed65.factory.bin",
+            "updateBin": "firmware-thinknode_m9-tft-2.8.4.653ed65.bin"
           },
           {
             "board": "tracker-t1000-e",
             "variantName": "tracker-t1000-e",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/tracker-t1000-e",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/tracker-t1000-e",
-            "mtJson": "firmware-tracker-t1000-e-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-tracker-t1000-e-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-tracker-t1000-e-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/tracker-t1000-e",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/tracker-t1000-e",
+            "mtJson": "firmware-tracker-t1000-e-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-tracker-t1000-e-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-tracker-t1000-e-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "wio-tracker-wm1110",
             "variantName": "wio-tracker-wm1110",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/mapper patch/wio-tracker-wm1110",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/mapper%20patch/wio-tracker-wm1110",
-            "mtJson": "firmware-wio-tracker-wm1110-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-wio-tracker-wm1110-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-wio-tracker-wm1110-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/mapper patch/wio-tracker-wm1110",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/mapper%20patch/wio-tracker-wm1110",
+            "mtJson": "firmware-wio-tracker-wm1110-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-wio-tracker-wm1110-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-wio-tracker-wm1110-2.8.4.653ed65-ota.zip"
           }
         ]
       },
       {
-        "id": "nightly-v2.8.4.0144c00/vanilla",
-        "title": "2.8.4.0144c00 nightly/vanilla",
-        "version": "2.8.4.0144c00",
+        "id": "nightly-v2.8.4.653ed65/vanilla",
+        "title": "2.8.4.653ed65 nightly/vanilla",
+        "version": "2.8.4.653ed65",
         "channel": "nightly",
         "profile": "vanilla",
         "shortProfile": "vanilla",
         "summary": "Official Meshtastic firmware vanilla build for this hardware target.",
         "description": "Stock Meshtastic firmware without custom patches.",
-        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/nightly-v2.8.4.0144c00/vanilla/README.md",
-        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/vanilla",
+        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/nightly-v2.8.4.653ed65/vanilla/README.md",
+        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/vanilla",
         "upstreamNotes": "",
         "targets": [
           {
             "board": "WashTastic",
             "variantName": "WashTastic",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/vanilla/WashTastic",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/vanilla/WashTastic",
-            "mtJson": "firmware-WashTastic-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-WashTastic-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-WashTastic-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/vanilla/WashTastic",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/vanilla/WashTastic",
+            "mtJson": "firmware-WashTastic-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-WashTastic-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-WashTastic-2.8.4.653ed65-ota.zip"
           },
           {
             "board": "seeed_xiao_nrf52840_kit_i2c",
             "variantName": "seeed_xiao_nrf52840_kit_i2c",
             "platform": "nrf52840",
-            "basePath": "builds/nightly-v2.8.4.0144c00/vanilla/seeed_xiao_nrf52840_kit_i2c",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.0144c00/vanilla/seeed_xiao_nrf52840_kit_i2c",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.0144c00-ota.zip"
+            "basePath": "builds/nightly-v2.8.4.653ed65/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/nightly-v2.8.4.653ed65/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.653ed65.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.653ed65.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.653ed65-ota.zip"
           }
         ]
       }
