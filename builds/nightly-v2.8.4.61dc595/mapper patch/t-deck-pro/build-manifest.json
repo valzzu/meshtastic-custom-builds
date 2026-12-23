@@ -1,0 +1,27 @@
+{
+  "tag": "v2.8.4.61dc595",
+  "channel": "nightly",
+  "build_type": "mapper patch",
+  "variant_name": "t-deck-pro",
+  "pio_env": "t-deck-pro",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification.patch",
+  "build_flags": "",
+  "firmware_ref": "61dc595c7607aeca27cf70e34d759ee3801088d9",
+  "upstream_commit": "61dc595c7607aeca27cf70e34d759ee3801088d9",
+  "build_timestamp": "2026-12-23T01:08:19Z",
+  "output_subpath": "builds/nightly-v2.8.4.61dc595/mapper patch/t-deck-pro",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-t-deck-pro-2.8.4.61dc595.bin",
+    "firmware-t-deck-pro-2.8.4.61dc595.factory.bin",
+    "firmware-t-deck-pro-2.8.4.61dc595.mt.json",
+    "littlefs-t-deck-pro-2.8.4.61dc595.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}
