@@ -156,6 +156,26 @@ jobs:
             git apply --ignore-whitespace --whitespace=fix "../overlay/patches/${patch}"
           done
 
+      - name: Apply profile userPrefs
+        if: matrix.user_prefs != ''
+        working-directory: firmware
+        env:
+          USER_PREFS_JSON: ${{ matrix.user_prefs }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          # Parse the upstream file the way bin/platformio-custom.py does (strip // comments), keep its
+          # active keys (e.g. USERPREFS_TZ_STRING, which the flasher patches), then overlay the profile's.
+          with open("userPrefs.jsonc", encoding="utf-8") as f:
+              prefs = json.loads(re.sub("//.*", "", f.read(), flags=re.MULTILINE))
+          overrides = json.loads(os.environ["USER_PREFS_JSON"])
+          prefs.update(overrides)
+          with open("userPrefs.jsonc", "w", encoding="utf-8") as f:
+              json.dump(prefs, f, indent=2)
+          for key in sorted(overrides):
+              print(f"userPrefs: {key} = {overrides[key]}")
+          PY
+
       - name: Ensure PlatformIO is available
         run: |
           if command -v pio >/dev/null 2>&1; then
@@ -202,6 +222,8 @@ jobs:
           done
 
       - name: Collect artifacts and generate build manifest
+        env:
+          USER_PREFS_JSON: ${{ matrix.user_prefs }}
         run: |
           mkdir -p artifact_output
 
@@ -403,6 +425,7 @@ jobs:
               'upstream_prs': '${{ matrix.upstream_prs }}',
               'local_patches': '${{ matrix.local_patches }}',
               'build_flags': '${{ matrix.build_flags }}',
+              'user_prefs': json.loads(os.environ.get('USER_PREFS_JSON') or '{}'),
               'firmware_ref': '${{ matrix.firmware_ref }}',
               'upstream_commit': '$UPSTREAM_SHA',
               'build_timestamp': '$BUILD_TIME',

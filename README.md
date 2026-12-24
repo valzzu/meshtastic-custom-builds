@@ -179,6 +179,32 @@ For modifications not yet in a PR (or private custom tweaks):
    ```
 4. The runner will apply the patch using `git apply --3way`.
 
+### Baking In Default Settings (`user_prefs`)
+To ship stock firmware with preset settings (LoRa region and modem, channels, owner name, and so on), give a profile a `user_prefs` map. The keys are Meshtastic's `USERPREFS_*` keys, listed in upstream `userPrefs.jsonc`. Before the build, the pipeline merges the map into `firmware/userPrefs.jsonc`, keeping upstream's active keys. Upstream `bin/platformio-custom.py` then turns each key into a define: it quotes string values and fills in any unset fields of a `USERPREFS_CHANNEL_<n>_*` channel. Write every value as a string, as that file does:
+
+```yaml
+custom_profiles:
+  - profile_name: "EdgeFastLow"
+    enabled: true
+    min_version: "2.8.0"          # custom-modem USERPREFS only exist from 2.8.0
+    upstream_prs: []
+    local_patches: []
+    user_prefs:
+      USERPREFS_CONFIG_LORA_REGION: "meshtastic_Config_LoRaConfig_RegionCode_EU_868"
+      USERPREFS_LORACONFIG_USE_PRESET: "false"
+      USERPREFS_LORACONFIG_BANDWIDTH: "62"   # 62.5 kHz
+      USERPREFS_LORACONFIG_SPREAD_FACTOR: "8"
+      USERPREFS_LORACONFIG_CODING_RATE: "8"
+      USERPREFS_LORACONFIG_CHANNEL_NUM: "1"
+      USERPREFS_CHANNEL_0_NAME: "EdgeFastLow"
+    target_variants:
+      - "all_upstream"
+```
+
+Most values are factory defaults: they apply on a fresh install or after a factory reset. Since 2.8, the region and the custom-modem keys (`USE_PRESET`, `BANDWIDTH`, `SPREAD_FACTOR`, `CODING_RATE`, `OVERRIDE_FREQUENCY`) are applied again on every boot, so they are locked. Anyone can read baked-in PSKs out of the published binaries. The applied map is recorded as `user_prefs` in each `build-manifest.json`.
+
+For a raw define that is not a `USERPREFS_*` key, use `build_flags` instead (passed to PlatformIO as `PLATFORMIO_BUILD_FLAGS`).
+
 ---
 
 ## Pipeline & Automation

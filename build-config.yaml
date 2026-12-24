@@ -181,3 +181,42 @@ custom_profiles:
       - "all_upstream"
     exclude_variants:
       - "keimesh"
+
+  # Finnish EdgeFastLow mesh: EU_868, custom modem BW 62.5 kHz / SF8 / CR 4/8, frequency slot 1
+  # (869.43125 MHz), primary channel named "EdgeFastLow" on the default key.
+  # `user_prefs` is merged into firmware/userPrefs.jsonc (string values, as in that file); upstream's
+  # bin/platformio-custom.py fills the unset USERPREFS_CHANNEL_0_* fields (PSK {0x01} = default key).
+  # The custom-modem USERPREFS (USE_PRESET/BANDWIDTH/SPREAD_FACTOR/CODING_RATE) only exist from 2.8.0,
+  # so 2.7.x is skipped. Since 2.8, NodeDB re-applies the region and modem USERPREFS on every boot,
+  # so those are locked; the slot and channel are factory defaults only.
+  # Bandwidth code 62 is decoded as 62.5 kHz by bwCodeToKHz(). Channel names max out at 11 chars.
+  - profile_name: "EdgeFastLow"
+    short_name: "EdgeFastLow"
+    enabled: true
+    min_version: "2.8.0"
+    summary: "Stock firmware preset to the Finnish EdgeFastLow LoRa settings (EU_868, BW 62.5 / SF8 / CR 4/8, slot 1)"
+    description: |
+      Unmodified upstream firmware with the LoRa config baked in via `userPrefs.jsonc`:
+      * **Region:** `EU_868`
+      * **Modem:** custom (`use_preset = false`), bandwidth **62.5 kHz**, spreading factor **8**, coding rate **4/8**
+      * **Frequency slot:** **1** (869.43125 MHz)
+      * **Primary channel:** named **EdgeFastLow**, default key (`AQ==`)
+
+      Region and modem settings are re-applied on every boot, so they cannot be changed from the app;
+      flash a different build to leave EdgeFastLow. The slot and channel are only factory defaults.
+      The settings take effect on a fresh install (full erase) or after a factory reset; a device
+      that keeps its saved config keeps its old slot and channels.
+    upstream_prs: []
+    local_patches: []
+    user_prefs:
+      USERPREFS_CONFIG_LORA_REGION: "meshtastic_Config_LoRaConfig_RegionCode_EU_868"
+      USERPREFS_LORACONFIG_USE_PRESET: "false"
+      USERPREFS_LORACONFIG_BANDWIDTH: "62"
+      USERPREFS_LORACONFIG_SPREAD_FACTOR: "8"
+      USERPREFS_LORACONFIG_CODING_RATE: "8"
+      USERPREFS_LORACONFIG_CHANNEL_NUM: "1"
+      USERPREFS_CHANNEL_0_NAME: "EdgeFastLow"
+    target_variants:
+      - "all_upstream"
+    exclude_variants:
+      - "keimesh"

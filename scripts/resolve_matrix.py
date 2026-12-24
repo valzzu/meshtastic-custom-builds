@@ -412,6 +412,7 @@ def resolve_plan(
                     "optional_modules": cv_mods,
                     "skip_littlefs": bool(cv.get("skip_littlefs", False)),
                     "build_flags": "",
+                    "user_prefs": "",
                     "firmware_ref": nightly_refs.get(tag, ""),
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
@@ -442,6 +443,7 @@ def resolve_plan(
                     "optional_modules": "",
                     "skip_littlefs": False,
                     "build_flags": "",
+                    "user_prefs": "",
                     "firmware_ref": nightly_refs.get(tag, ""),
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
@@ -480,6 +482,20 @@ def resolve_plan(
             )
             patches = " ".join(str(p).strip() for p in profile.get("local_patches", []) if str(p).strip())
             build_flags = str(profile.get("build_flags", "") or "").strip()
+            # `user_prefs` is merged into the firmware's userPrefs.jsonc before the build, so upstream's
+            # platformio-custom.py turns it into USERPREFS_* defines (quoting strings, defaulting the
+            # unset fields of any USERPREFS_CHANNEL_<n>_* channel). Values are passed as strings.
+            raw_prefs = profile.get("user_prefs") or {}
+            if not isinstance(raw_prefs, dict):
+                raise SystemExit(f"Profile '{profile['profile_name']}': user_prefs must be a mapping")
+            user_prefs = (
+                json.dumps(
+                    {str(k): (str(v).lower() if isinstance(v, bool) else str(v)) for k, v in raw_prefs.items()},
+                    separators=(",", ":"),
+                )
+                if raw_prefs
+                else ""
+            )
             target_spec = profile.get("target_variants", ["all"])
             if not target_spec:
                 target_spec = ["all"]
@@ -547,6 +563,7 @@ def resolve_plan(
                     "optional_modules": combined_mods,
                     "skip_littlefs": skip_littlefs,
                     "build_flags": build_flags,
+                    "user_prefs": user_prefs,
                     "firmware_ref": firmware_ref,
                     "output_subpath": subpath,
                     "artifact_name": artifact_name,
