@@ -1,0 +1,36 @@
+{
+  "tag": "v2.8.4.aa816b5",
+  "channel": "nightly",
+  "build_type": "EdgeFastLow",
+  "variant_name": "heltec-v3",
+  "pio_env": "heltec-v3",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "user_prefs": {
+    "USERPREFS_CONFIG_LORA_REGION": "meshtastic_Config_LoRaConfig_RegionCode_EU_868",
+    "USERPREFS_LORACONFIG_USE_PRESET": "false",
+    "USERPREFS_LORACONFIG_BANDWIDTH": "62",
+    "USERPREFS_LORACONFIG_SPREAD_FACTOR": "8",
+    "USERPREFS_LORACONFIG_CODING_RATE": "8",
+    "USERPREFS_LORACONFIG_CHANNEL_NUM": "1",
+    "USERPREFS_CHANNEL_0_NAME": "EdgeFastLow"
+  },
+  "firmware_ref": "aa816b53d081ee5438222c4536b3df2bae57e598",
+  "upstream_commit": "aa816b53d081ee5438222c4536b3df2bae57e598",
+  "build_timestamp": "2026-12-24T14:37:15Z",
+  "output_subpath": "builds/nightly-v2.8.4.aa816b5/EdgeFastLow/heltec-v3",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-heltec-v3-2.8.4.aa816b5.bin",
+    "firmware-heltec-v3-2.8.4.aa816b5.factory.bin",
+    "firmware-heltec-v3-2.8.4.aa816b5.mt.json",
+    "littlefs-heltec-v3-2.8.4.aa816b5.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}
