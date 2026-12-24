@@ -1,0 +1,27 @@
+{
+  "tag": "v2.8.4.aa816b5",
+  "channel": "nightly",
+  "build_type": "mapper patch",
+  "variant_name": "t-deck-tft",
+  "pio_env": "t-deck-tft",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification.patch",
+  "build_flags": "",
+  "firmware_ref": "aa816b53d081ee5438222c4536b3df2bae57e598",
+  "upstream_commit": "aa816b53d081ee5438222c4536b3df2bae57e598",
+  "build_timestamp": "2026-12-24T02:04:47Z",
+  "output_subpath": "builds/nightly-v2.8.4.aa816b5/mapper patch/t-deck-tft",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-t-deck-tft-2.8.4.aa816b5.bin",
+    "firmware-t-deck-tft-2.8.4.aa816b5.factory.bin",
+    "firmware-t-deck-tft-2.8.4.aa816b5.mt.json",
+    "littlefs-t-deck-tft-2.8.4.aa816b5.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}

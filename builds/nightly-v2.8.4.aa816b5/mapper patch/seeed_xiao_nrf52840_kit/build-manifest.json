@@ -1,0 +1,26 @@
+{
+  "tag": "v2.8.4.aa816b5",
+  "channel": "nightly",
+  "build_type": "mapper patch",
+  "variant_name": "seeed_xiao_nrf52840_kit",
+  "pio_env": "seeed_xiao_nrf52840_kit",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification.patch",
+  "build_flags": "",
+  "firmware_ref": "aa816b53d081ee5438222c4536b3df2bae57e598",
+  "upstream_commit": "aa816b53d081ee5438222c4536b3df2bae57e598",
+  "build_timestamp": "2026-12-24T01:12:18Z",
+  "output_subpath": "builds/nightly-v2.8.4.aa816b5/mapper patch/seeed_xiao_nrf52840_kit",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-seeed_xiao_nrf52840_kit-2.8.4.aa816b5-ota.zip",
+    "firmware-seeed_xiao_nrf52840_kit-2.8.4.aa816b5.hex",
+    "firmware-seeed_xiao_nrf52840_kit-2.8.4.aa816b5.mt.json",
+    "firmware-seeed_xiao_nrf52840_kit-2.8.4.aa816b5.uf2"
+  ]
+}
