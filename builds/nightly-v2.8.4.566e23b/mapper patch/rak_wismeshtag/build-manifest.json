@@ -1,0 +1,27 @@
+{
+  "tag": "v2.8.4.566e23b",
+  "channel": "nightly",
+  "build_type": "mapper patch",
+  "variant_name": "rak_wismeshtag",
+  "pio_env": "rak_wismeshtag",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification.patch",
+  "build_flags": "",
+  "user_prefs": {},
+  "firmware_ref": "566e23b5c997db745a2534d867a797f799ce9bc0",
+  "upstream_commit": "566e23b5c997db745a2534d867a797f799ce9bc0",
+  "build_timestamp": "2026-12-25T02:19:08Z",
+  "output_subpath": "builds/nightly-v2.8.4.566e23b/mapper patch/rak_wismeshtag",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-rak_wismeshtag-2.8.4.566e23b-ota.zip",
+    "firmware-rak_wismeshtag-2.8.4.566e23b.hex",
+    "firmware-rak_wismeshtag-2.8.4.566e23b.mt.json",
+    "firmware-rak_wismeshtag-2.8.4.566e23b.uf2"
+  ]
+}

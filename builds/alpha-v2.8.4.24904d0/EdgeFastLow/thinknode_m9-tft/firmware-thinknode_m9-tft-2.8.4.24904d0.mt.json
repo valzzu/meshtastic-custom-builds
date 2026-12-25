@@ -1,0 +1,105 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798149600,
+  "platformioTarget": "thinknode_m9-tft",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-thinknode_m9-tft-2.8.4.24904d0.elf",
+      "md5": "02380b116e25e36931092a8bdb34ff8d",
+      "bytes": 64454212
+    },
+    {
+      "name": "firmware-thinknode_m9-tft-2.8.4.24904d0.bin",
+      "md5": "4053ba35b77689ef3f50be149f442ab8",
+      "bytes": 4267136,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-thinknode_m9-tft-2.8.4.24904d0.factory.bin",
+      "md5": "4a9b19371efdd9d994b98b878fcd1eb9",
+      "bytes": 4332672
+    },
+    {
+      "name": "littlefs-thinknode_m9-tft-2.8.4.24904d0.bin",
+      "md5": "8f729779bda34c7fe8e5ea15e09a6bf9",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": true,
+  "has_inkhud": false,
+  "ram_bytes": 138728,
+  "flash_bytes": 4291963,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 131,
+  "hwModelSlug": "THINKNODE_M9",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "ThinkNode M9",
+  "supportLevel": 1,
+  "images": [
+    "thinknode_m9.svg"
+  ],
+  "tags": [
+    "Elecrow"
+  ],
+  "requiresDfu": false,
+  "partitionScheme": "16MB"
+}

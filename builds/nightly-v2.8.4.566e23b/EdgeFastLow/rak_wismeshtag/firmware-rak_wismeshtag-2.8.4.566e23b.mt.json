@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.566e23b",
+  "build_epoch": 1798149600,
+  "platformioTarget": "rak_wismeshtag",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-rak_wismeshtag-2.8.4.566e23b.elf",
+      "md5": "74a0b5c3d710ad2f80bb195dcb535afe",
+      "bytes": 981376
+    },
+    {
+      "name": "firmware-rak_wismeshtag-2.8.4.566e23b.hex",
+      "md5": "0d18ff54ccdd38c2e8103e22c471e01e",
+      "bytes": 1634339
+    },
+    {
+      "name": "firmware-rak_wismeshtag-2.8.4.566e23b.uf2",
+      "md5": "0f9acd50f3a8258e424dd5347870e0d9",
+      "bytes": 1162240
+    },
+    {
+      "name": "firmware-rak_wismeshtag-2.8.4.566e23b-ota.zip",
+      "md5": "ec867fdee322ab2caf2a7c78ea70f6b7",
+      "bytes": 581997
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 85076,
+  "flash_bytes": 581020,
+  "hwModel": 105,
+  "hwModelSlug": "WISMESH_TAG",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Tag",
+  "supportLevel": 1,
+  "images": [
+    "rak_wismesh_tag.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

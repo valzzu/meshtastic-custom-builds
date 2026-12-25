@@ -1,0 +1,27 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "KeiMesh",
+  "variant_name": "keimesh",
+  "pio_env": "keimesh",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "user_prefs": {},
+  "firmware_ref": "refs/pull/12663/head",
+  "upstream_commit": "76805dcad655e12d1edd21f32460569c7a9cbb20",
+  "build_timestamp": "2026-12-25T03:16:21Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/KeiMesh/keimesh",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-keimesh-2.8.4.76805dc-ota.zip",
+    "firmware-keimesh-2.8.4.76805dc.hex",
+    "firmware-keimesh-2.8.4.76805dc.mt.json",
+    "firmware-keimesh-2.8.4.76805dc.uf2"
+  ]
+}

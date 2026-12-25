@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.24904d0",
+  "build_epoch": 1798156800,
+  "platformioTarget": "seeed_mesh_tracker_X1",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0.elf",
+      "md5": "36cfa4432e9521a73715ae1399b7fbda",
+      "bytes": 866352
+    },
+    {
+      "name": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0.hex",
+      "md5": "e4e7e64947d912a1d16aa11fe0fd8ca4",
+      "bytes": 1474326
+    },
+    {
+      "name": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0.uf2",
+      "md5": "3cc874dbe307f532fb8cae4085bc0f5d",
+      "bytes": 1048576
+    },
+    {
+      "name": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0-ota.zip",
+      "md5": "f8ab9f13ed3997ab07e649fc4b9fa846",
+      "bytes": 525155
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 86416,
+  "flash_bytes": 524136,
+  "hwModel": 128,
+  "hwModelSlug": "MESH_TRACKER_X1",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Seeed SenseCAP Mesh-Tracker-X1",
+  "supportLevel": 1,
+  "images": [
+    "seeed_mesh_tracker_x1.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}

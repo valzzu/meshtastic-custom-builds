@@ -1,0 +1,35 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "EdgeFastLow",
+  "variant_name": "seeed_xiao_nrf52840_kit",
+  "pio_env": "seeed_xiao_nrf52840_kit",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "user_prefs": {
+    "USERPREFS_CONFIG_LORA_REGION": "meshtastic_Config_LoRaConfig_RegionCode_EU_868",
+    "USERPREFS_LORACONFIG_USE_PRESET": "false",
+    "USERPREFS_LORACONFIG_BANDWIDTH": "62",
+    "USERPREFS_LORACONFIG_SPREAD_FACTOR": "8",
+    "USERPREFS_LORACONFIG_CODING_RATE": "8",
+    "USERPREFS_LORACONFIG_CHANNEL_NUM": "1",
+    "USERPREFS_CHANNEL_0_NAME": "EdgeFastLow"
+  },
+  "firmware_ref": "",
+  "upstream_commit": "24904d026546b3cab49344010a1948474e725d2f",
+  "build_timestamp": "2026-12-25T02:27:12Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_xiao_nrf52840_kit",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0-ota.zip",
+    "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0.hex",
+    "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0.mt.json",
+    "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0.uf2"
+  ]
+}

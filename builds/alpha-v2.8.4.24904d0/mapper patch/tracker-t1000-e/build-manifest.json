@@ -1,0 +1,27 @@
+{
+  "tag": "v2.8.4.24904d0",
+  "channel": "alpha",
+  "build_type": "mapper patch",
+  "variant_name": "tracker-t1000-e",
+  "pio_env": "tracker-t1000-e",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification.patch",
+  "build_flags": "",
+  "user_prefs": {},
+  "firmware_ref": "",
+  "upstream_commit": "24904d026546b3cab49344010a1948474e725d2f",
+  "build_timestamp": "2026-12-25T02:04:36Z",
+  "output_subpath": "builds/alpha-v2.8.4.24904d0/mapper patch/tracker-t1000-e",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-tracker-t1000-e-2.8.4.24904d0-ota.zip",
+    "firmware-tracker-t1000-e-2.8.4.24904d0.hex",
+    "firmware-tracker-t1000-e-2.8.4.24904d0.mt.json",
+    "firmware-tracker-t1000-e-2.8.4.24904d0.uf2"
+  ]
+}
