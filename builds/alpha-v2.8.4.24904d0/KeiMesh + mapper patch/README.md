@@ -1,7 +1,7 @@
 # PR Build: KeiMesh + mapper patch
 
 > **Target Release:** `alpha-v2.8.4.24904d0`  
-> **Generated:** `2026-12-25 04:56:13 UTC`  
+> **Generated:** `2026-12-26 02:42:01 UTC`  
 > **Profile Summary:** KeiMesh (PR #12663) + forward overheard rebroadcasts of our own packets to the phone  
 
 ---

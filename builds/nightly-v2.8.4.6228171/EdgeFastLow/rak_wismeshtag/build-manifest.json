@@ -1,0 +1,35 @@
+{
+  "tag": "v2.8.4.6228171",
+  "channel": "nightly",
+  "build_type": "EdgeFastLow",
+  "variant_name": "rak_wismeshtag",
+  "pio_env": "rak_wismeshtag",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "user_prefs": {
+    "USERPREFS_CONFIG_LORA_REGION": "meshtastic_Config_LoRaConfig_RegionCode_EU_868",
+    "USERPREFS_LORACONFIG_USE_PRESET": "false",
+    "USERPREFS_LORACONFIG_BANDWIDTH": "62",
+    "USERPREFS_LORACONFIG_SPREAD_FACTOR": "8",
+    "USERPREFS_LORACONFIG_CODING_RATE": "8",
+    "USERPREFS_LORACONFIG_CHANNEL_NUM": "1",
+    "USERPREFS_CHANNEL_0_NAME": "EdgeFastLow"
+  },
+  "firmware_ref": "62281710767617b1a7c7f3072f7f3c26680e1882",
+  "upstream_commit": "62281710767617b1a7c7f3072f7f3c26680e1882",
+  "build_timestamp": "2026-12-26T01:59:23Z",
+  "output_subpath": "builds/nightly-v2.8.4.6228171/EdgeFastLow/rak_wismeshtag",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-rak_wismeshtag-2.8.4.6228171-ota.zip",
+    "firmware-rak_wismeshtag-2.8.4.6228171.hex",
+    "firmware-rak_wismeshtag-2.8.4.6228171.mt.json",
+    "firmware-rak_wismeshtag-2.8.4.6228171.uf2"
+  ]
+}
