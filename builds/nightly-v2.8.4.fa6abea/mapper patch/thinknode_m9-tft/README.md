@@ -1,7 +1,7 @@
 # Custom Build: mapper patch
 
 > **Target Release:** `nightly-v2.8.4.fa6abea`  
-> **Generated:** `2026-12-27 06:18:43 UTC`  
+> **Generated:** `2026-12-27 14:52:37 UTC`  
 > **Profile Summary:** Forward overheard rebroadcasts of our own packets to the phone (every release board)  
 
 ---

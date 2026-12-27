@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:18:43Z",
+  "generatedAt": "2026-12-27T14:52:38Z",
   "repo": "valzzu/meshtastic-custom-builds",
   "branch": "main",
   "devices": [
@@ -364,209 +364,209 @@
   "releases": {
     "alpha": [
       {
-        "id": "alpha-v2.8.4.24904d0/EdgeFastLow",
-        "title": "2.8.4.24904d0/EdgeFastLow",
-        "version": "2.8.4.24904d0",
+        "id": "alpha-v2.8.4.518d1da/EdgeFastLow",
+        "title": "2.8.4.518d1da/EdgeFastLow",
+        "version": "2.8.4.518d1da",
         "channel": "alpha",
         "profile": "EdgeFastLow",
         "shortProfile": "EdgeFastLow",
         "summary": "Stock firmware preset to the Finnish EdgeFastLow LoRa settings (EU_868, BW 62.5 / SF8 / CR 4/8, slot 1)",
         "description": "Unmodified upstream firmware with the LoRa config baked in via `userPrefs.jsonc`:\n* **Region:** `EU_868`\n* **Modem:** custom (`use_preset = false`), bandwidth **62.5 kHz**, spreading factor **8**, coding rate **4/8**\n* **Frequency slot:** **1** (869.43125 MHz)\n* **Primary channel:** named **EdgeFastLow**, default key (`AQ==`)\n\nRegion and modem settings are re-applied on every boot, so they cannot be changed from the app;\nflash a different build to leave EdgeFastLow. The slot and channel are only factory defaults.\nThe settings take effect on a fresh install (full erase) or after a factory reset; a device\nthat keeps its saved config keeps its old slot and channels.\n",
-        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/README.md",
-        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow",
-        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Shared e-ink layer: working GDEQ031T10 driver, and a faster BaseUI adapter by @jp-bennett in https://github.com/meshtastic/firmware/pull/12499\n- Mesh Pocket V2: build it in releases by @jp-bennett in https://github.com/meshtastic/firmware/pull/12571\n- Make USB autoconf work on Windows. by @caveman99 in https://github.com/meshtastic/firmware/pull/12751\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- T-Deck Pro keyboard: interrupt-driven reads, no lock-ups, no merged taps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12498\n- NRF52: give SPI1 a real \"no MISO\" pin, so the e-paper DC line stays a GPIO by @Kongduino in https://github.com/meshtastic/firmware/pull/12549\n- Fix a log mutex self-deadlock on lines with invalid UTF-8 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12555\n- MUI: fix checkIsConnected() condition by @mverch67 in https://github.com/meshtastic/firmware/pull/12559\n- Fix(mesh): clamp long names at UTF-8 boundaries by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12588\n- Fix(mesh): answer a PKI DM from an unknown key by @mario7421 in https://github.com/meshtastic/firmware/pull/12612\n- Telemetry: send a client-only reading while the to-phone queue has room by @oscgonfer in https://github.com/meshtastic/firmware/pull/12616\n- Fix(router): clear next_hop when relaying an opaque packet by @thebentern in https://github.com/meshtastic/firmware/pull/12631\n- Fix(router): clear the traffic-management hint when a next hop decays by @thebentern in https://github.com/meshtastic/firmware/pull/12636\n- Fix(mesh): answer a PKI DM from a stale key with NO_CHANNEL by @jp-bennett in https://github.com/meshtastic/firmware/pull/12637\n- Fix(nodeinfo): announce a new node number at once after the upgrade by @jp-bennett in https://github.com/meshtastic/firmware/pull/12642\n- NRF52: give Mesh Pocket V2 SPI1 a real \"no MISO\" pin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12648\n- Fix(position): stop logging the sharing-off skip every 5 seconds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12660\n- T-Beam 1W: put the L76K in standby when the GPS is off by @wangzang in https://github.com/meshtastic/firmware/pull/12661\n- Keep userPrefs telemetry opt-ins through the opt-in migration by @oscgonfer in https://github.com/meshtastic/firmware/pull/12662\n- SenseCAP Indicator: read BaseUI touch through Wire, lock the panel's sleep/wake by @jp-bennett in https://github.com/meshtastic/firmware/pull/12664\n- Fix(telemetry): don't store a device metrics request as the sender's metrics by @jamesarich in https://github.com/meshtastic/firmware/pull/12670\n- Flag shared factory keypairs of Seeed XIAO nRF52840 kits as low entropy by @formiification in https://github.com/meshtastic/firmware/pull/12692\n- Fix(telemetry): ignore empty power, air quality, and health requests by @dzienisz in https://github.com/meshtastic/firmware/pull/12695\n- NRF52: repair a corrupt LittleFS directory and keep settings by @jp-bennett in https://github.com/meshtastic/firmware/pull/12712\n- Fix(variants): use enum constants for heltec and link32 adc channel definitions by @NomDeTom in https://github.com/meshtastic/firmware/pull/12713\n- T-Deck Pro: keep BOOT pulled up in deep sleep so the device stays off by @Xaositek in https://github.com/meshtastic/firmware/pull/12720\n- KeyVerification: give clients the final code on both sides by @jp-bennett in https://github.com/meshtastic/firmware/pull/12725\n- DMShell: refuse an OPEN that reuses a session id by @jp-bennett in https://github.com/meshtastic/firmware/pull/12726\n- PhoneAPI: gate the MQTT proxy and NodeInfo ping on lockdown auth by @jp-bennett in https://github.com/meshtastic/firmware/pull/12727\n- MQTT: accept a decoded PKI-topic packet only when it is addressed to us by @jp-bennett in https://github.com/meshtastic/firmware/pull/12728\n- AdminModule: the legacy admin channel name only authorizes channel traffic by @jp-bennett in https://github.com/meshtastic/firmware/pull/12729\n- NextHopRouter: only let an overheard reply cancel what its sender could by @jp-bennett in https://github.com/meshtastic/firmware/pull/12730\n- Harden file handling: XModem, delete_file, Ethernet OTA, meshtasticd REST by @jp-bennett in https://github.com/meshtastic/firmware/pull/12731\n- StoreForward: replay broadcasts only from the channel the request proved by @jp-bennett in https://github.com/meshtastic/firmware/pull/12732\n- UDP multicast: decode received datagrams on the main loop by @jp-bennett in https://github.com/meshtastic/firmware/pull/12733\n- Router: relay a packet whose signature fails against our key as opaque by @jp-bennett in https://github.com/meshtastic/firmware/pull/12734\n- Web API: allow only the node's own pages and one configured origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12736\n- MQTT: drop a PUBLISH whose topic length runs past the packet by @jp-bennett in https://github.com/meshtastic/firmware/pull/12737\n- S&F: keep pki_encrypted when replaying history to the local phone by @jp-bennett in https://github.com/meshtastic/firmware/pull/12739\n- NRF52: keep LE Secure Connections for a fixed Bluetooth PIN by @jp-bennett in https://github.com/meshtastic/firmware/pull/12742\n- Router: limit the 'serial'/'gpio' PKC exemption to the modules that need it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12743\n- TAK tracker: don't answer position requests by @jp-bennett in https://github.com/meshtastic/firmware/pull/12744\n- AdminModule: bind an unpinned admin response to its request's channel by @jp-bennett in https://github.com/meshtastic/firmware/pull/12746\n- Admin: pass a remote admin response to the client only if we asked for it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12748\n- Fix(telemetry): reset DS248X search state per channel by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12752\n- StoreForward: clear every channel proof on a channel change by @jp-bennett in https://github.com/meshtastic/firmware/pull/12754\n- GetFiles: return the unused manifest reservation by @jp-bennett in https://github.com/meshtastic/firmware/pull/12760\n- CLIENT_BASE: exclude favorited infrastructure and MQTT nodes from fill-in and early relay by @tylerpieper in https://github.com/meshtastic/firmware/pull/12761\n- AdminModule: age the session passkey on the 64-bit uptime clock by @jp-bennett in https://github.com/meshtastic/firmware/pull/12762\n- KeyVerification: mark only the key the security number was computed over by @jp-bennett in https://github.com/meshtastic/firmware/pull/12763\n- MQTT: publish admin messages only as they went over the air by @jp-bennett in https://github.com/meshtastic/firmware/pull/12764\n- Telemetry: DS248X and HM330X stay at 100kHz on a shared I2C bus by @oscgonfer in https://github.com/meshtastic/firmware/pull/12768\n- Channels: restore a licensed node's primary without a key by @jamesarich in https://github.com/meshtastic/firmware/pull/12773\n- TAK Tracker: send a PLI only at full precision by @jp-bennett in https://github.com/meshtastic/firmware/pull/12777\n- Shorten and drop chatty log lines in ACK, admin, web and BLE paths by @jp-bennett in https://github.com/meshtastic/firmware/pull/12778\n- LR20xx: clear the RX FIFO when standby cuts off a frame by @NomDeTom in https://github.com/meshtastic/firmware/pull/12784\n- Test_device_telemetry_request: start each test from an empty node DB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12788\n- Radio: drop received frames whose LoRa header omits the CRC by @jp-bennett in https://github.com/meshtastic/firmware/pull/12790\n- MeshModule: clear currentRequest when a module returns STOP by @jp-bennett in https://github.com/meshtastic/firmware/pull/12791\n- LR2021: drop frames whose RX FIFO is short of the reported length by @jp-bennett in https://github.com/meshtastic/firmware/pull/12797\n\n## \u2699\ufe0f Dependencies\n\n- Update platformio/nordicnrf52 to v11.1.0 by @app/renovate in https://github.com/meshtastic/firmware/pull/12562\n- Update device-ui to 71ec6f5: keep the screen on after a wake from blank by @jp-bennett in https://github.com/meshtastic/firmware/pull/12634\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.3.65961e2...v2.8.4.24904d0",
+        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/README.md",
+        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
         "targets": [
           {
             "board": "WashTastic",
             "variantName": "WashTastic",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/WashTastic",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/WashTastic",
-            "mtJson": "firmware-WashTastic-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-WashTastic-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-WashTastic-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/WashTastic",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/WashTastic",
+            "mtJson": "firmware-WashTastic-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-WashTastic-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-WashTastic-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "heltec-v3",
             "variantName": "heltec-v3",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/heltec-v3",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/heltec-v3",
-            "mtJson": "firmware-heltec-v3-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-heltec-v3-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-heltec-v3-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/heltec-v3",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/heltec-v3",
+            "mtJson": "firmware-heltec-v3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v3-2.8.4.518d1da.bin"
           },
           {
             "board": "heltec-v4",
             "variantName": "heltec-v4",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/heltec-v4",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/heltec-v4",
-            "mtJson": "firmware-heltec-v4-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-heltec-v4-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-heltec-v4-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/heltec-v4",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/heltec-v4",
+            "mtJson": "firmware-heltec-v4-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-2.8.4.518d1da.bin"
           },
           {
             "board": "nrf52_promicro_diy_tcxo",
             "variantName": "nrf52_promicro_diy_tcxo",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/nrf52_promicro_diy_tcxo",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/nrf52_promicro_diy_tcxo",
-            "mtJson": "firmware-nrf52_promicro_diy_tcxo-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-nrf52_promicro_diy_tcxo-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-nrf52_promicro_diy_tcxo-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/nrf52_promicro_diy_tcxo",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/nrf52_promicro_diy_tcxo",
+            "mtJson": "firmware-nrf52_promicro_diy_tcxo-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-nrf52_promicro_diy_tcxo-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-nrf52_promicro_diy_tcxo-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "rak4631",
             "variantName": "rak4631",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/rak4631",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/rak4631",
-            "mtJson": "firmware-rak4631-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-rak4631-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-rak4631-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/rak4631",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/rak4631",
+            "mtJson": "firmware-rak4631-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-rak4631-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-rak4631-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "rak_wismeshtag",
             "variantName": "rak_wismeshtag",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/rak_wismeshtag",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/rak_wismeshtag",
-            "mtJson": "firmware-rak_wismeshtag-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-rak_wismeshtag-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-rak_wismeshtag-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/rak_wismeshtag",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/rak_wismeshtag",
+            "mtJson": "firmware-rak_wismeshtag-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-rak_wismeshtag-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-rak_wismeshtag-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed-xiao-s3",
             "variantName": "seeed-xiao-s3",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed-xiao-s3",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed-xiao-s3",
-            "mtJson": "firmware-seeed-xiao-s3-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-seeed-xiao-s3-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-seeed-xiao-s3-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed-xiao-s3",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed-xiao-s3",
+            "mtJson": "firmware-seeed-xiao-s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-seeed-xiao-s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-seeed-xiao-s3-2.8.4.518d1da.bin"
           },
           {
             "board": "seeed_mesh_tracker_X1",
             "variantName": "seeed_mesh_tracker_X1",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_mesh_tracker_X1",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_mesh_tracker_X1",
-            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_mesh_tracker_X1",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_mesh_tracker_X1",
+            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed_meshpager_x2",
             "variantName": "seeed_meshpager_x2",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_meshpager_x2",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_meshpager_x2",
-            "mtJson": "firmware-seeed_meshpager_x2-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-seeed_meshpager_x2-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-seeed_meshpager_x2-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_meshpager_x2",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_meshpager_x2",
+            "mtJson": "firmware-seeed_meshpager_x2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-seeed_meshpager_x2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-seeed_meshpager_x2-2.8.4.518d1da.bin"
           },
           {
             "board": "seeed_wio_tracker_L1",
             "variantName": "seeed_wio_tracker_L1",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_wio_tracker_L1",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_wio_tracker_L1",
-            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_wio_tracker_L1",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_wio_tracker_L1",
+            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed_xiao_nrf52840_kit",
             "variantName": "seeed_xiao_nrf52840_kit",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_xiao_nrf52840_kit",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_xiao_nrf52840_kit",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_xiao_nrf52840_kit",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_xiao_nrf52840_kit",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed_xiao_nrf52840_kit_i2c",
             "variantName": "seeed_xiao_nrf52840_kit_i2c",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_xiao_nrf52840_kit_i2c",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/seeed_xiao_nrf52840_kit_i2c",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "t-deck-pro",
             "variantName": "t-deck-pro",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/t-deck-pro",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/t-deck-pro",
-            "mtJson": "firmware-t-deck-pro-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-t-deck-pro-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-t-deck-pro-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/t-deck-pro",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/t-deck-pro",
+            "mtJson": "firmware-t-deck-pro-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-deck-pro-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-deck-pro-2.8.4.518d1da.bin"
           },
           {
             "board": "t-deck-tft",
             "variantName": "t-deck-tft",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/t-deck-tft",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/t-deck-tft",
-            "mtJson": "firmware-t-deck-tft-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-t-deck-tft-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-t-deck-tft-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/t-deck-tft",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/t-deck-tft",
+            "mtJson": "firmware-t-deck-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-deck-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-deck-tft-2.8.4.518d1da.bin"
           },
           {
             "board": "thinknode_m9-tft",
             "variantName": "thinknode_m9-tft",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/thinknode_m9-tft",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/thinknode_m9-tft",
-            "mtJson": "firmware-thinknode_m9-tft-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-thinknode_m9-tft-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-thinknode_m9-tft-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/thinknode_m9-tft",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/thinknode_m9-tft",
+            "mtJson": "firmware-thinknode_m9-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-thinknode_m9-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-thinknode_m9-tft-2.8.4.518d1da.bin"
           },
           {
             "board": "tracker-t1000-e",
             "variantName": "tracker-t1000-e",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/tracker-t1000-e",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/tracker-t1000-e",
-            "mtJson": "firmware-tracker-t1000-e-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-tracker-t1000-e-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-tracker-t1000-e-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/tracker-t1000-e",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/tracker-t1000-e",
+            "mtJson": "firmware-tracker-t1000-e-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-tracker-t1000-e-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-tracker-t1000-e-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "wio-tracker-wm1110",
             "variantName": "wio-tracker-wm1110",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/EdgeFastLow/wio-tracker-wm1110",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/EdgeFastLow/wio-tracker-wm1110",
-            "mtJson": "firmware-wio-tracker-wm1110-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-wio-tracker-wm1110-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-wio-tracker-wm1110-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/EdgeFastLow/wio-tracker-wm1110",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/EdgeFastLow/wio-tracker-wm1110",
+            "mtJson": "firmware-wio-tracker-wm1110-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-wio-tracker-wm1110-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-wio-tracker-wm1110-2.8.4.518d1da-ota.zip"
           }
         ]
       },
       {
-        "id": "alpha-v2.8.4.24904d0/KeiMesh",
-        "title": "2.8.4.24904d0/KeiMesh",
-        "version": "2.8.4.24904d0",
+        "id": "alpha-v2.8.4.518d1da/KeiMesh",
+        "title": "2.8.4.518d1da/KeiMesh",
+        "version": "2.8.4.518d1da",
         "channel": "alpha",
         "profile": "KeiMesh",
         "shortProfile": "KeiMesh",
         "summary": "KeiMesh I2C keypad + KeiMesh nRF52840 board variant",
         "description": "Upstream PR #12663: Add KeiMesh I2C keypad and KeiMesh variant.\n* **KeiMesh I2C keypad:** 4x3 phone-style keypad (CH32V003 @ I2C `0x5E`) with on-device multi-tap, mapped to InputBroker events.\n* **KeiMesh board:** Pro Micro nRF52840 + Elecrow LR1262, SH1106 OLED, WS-003CB scroll wheel, buzzer, no GPS (`PRIVATE_HW`).\n",
-        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.24904d0/KeiMesh/README.md",
-        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/KeiMesh",
-        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Shared e-ink layer: working GDEQ031T10 driver, and a faster BaseUI adapter by @jp-bennett in https://github.com/meshtastic/firmware/pull/12499\n- Mesh Pocket V2: build it in releases by @jp-bennett in https://github.com/meshtastic/firmware/pull/12571\n- Make USB autoconf work on Windows. by @caveman99 in https://github.com/meshtastic/firmware/pull/12751\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- T-Deck Pro keyboard: interrupt-driven reads, no lock-ups, no merged taps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12498\n- NRF52: give SPI1 a real \"no MISO\" pin, so the e-paper DC line stays a GPIO by @Kongduino in https://github.com/meshtastic/firmware/pull/12549\n- Fix a log mutex self-deadlock on lines with invalid UTF-8 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12555\n- MUI: fix checkIsConnected() condition by @mverch67 in https://github.com/meshtastic/firmware/pull/12559\n- Fix(mesh): clamp long names at UTF-8 boundaries by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12588\n- Fix(mesh): answer a PKI DM from an unknown key by @mario7421 in https://github.com/meshtastic/firmware/pull/12612\n- Telemetry: send a client-only reading while the to-phone queue has room by @oscgonfer in https://github.com/meshtastic/firmware/pull/12616\n- Fix(router): clear next_hop when relaying an opaque packet by @thebentern in https://github.com/meshtastic/firmware/pull/12631\n- Fix(router): clear the traffic-management hint when a next hop decays by @thebentern in https://github.com/meshtastic/firmware/pull/12636\n- Fix(mesh): answer a PKI DM from a stale key with NO_CHANNEL by @jp-bennett in https://github.com/meshtastic/firmware/pull/12637\n- Fix(nodeinfo): announce a new node number at once after the upgrade by @jp-bennett in https://github.com/meshtastic/firmware/pull/12642\n- NRF52: give Mesh Pocket V2 SPI1 a real \"no MISO\" pin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12648\n- Fix(position): stop logging the sharing-off skip every 5 seconds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12660\n- T-Beam 1W: put the L76K in standby when the GPS is off by @wangzang in https://github.com/meshtastic/firmware/pull/12661\n- Keep userPrefs telemetry opt-ins through the opt-in migration by @oscgonfer in https://github.com/meshtastic/firmware/pull/12662\n- SenseCAP Indicator: read BaseUI touch through Wire, lock the panel's sleep/wake by @jp-bennett in https://github.com/meshtastic/firmware/pull/12664\n- Fix(telemetry): don't store a device metrics request as the sender's metrics by @jamesarich in https://github.com/meshtastic/firmware/pull/12670\n- Flag shared factory keypairs of Seeed XIAO nRF52840 kits as low entropy by @formiification in https://github.com/meshtastic/firmware/pull/12692\n- Fix(telemetry): ignore empty power, air quality, and health requests by @dzienisz in https://github.com/meshtastic/firmware/pull/12695\n- NRF52: repair a corrupt LittleFS directory and keep settings by @jp-bennett in https://github.com/meshtastic/firmware/pull/12712\n- Fix(variants): use enum constants for heltec and link32 adc channel definitions by @NomDeTom in https://github.com/meshtastic/firmware/pull/12713\n- T-Deck Pro: keep BOOT pulled up in deep sleep so the device stays off by @Xaositek in https://github.com/meshtastic/firmware/pull/12720\n- KeyVerification: give clients the final code on both sides by @jp-bennett in https://github.com/meshtastic/firmware/pull/12725\n- DMShell: refuse an OPEN that reuses a session id by @jp-bennett in https://github.com/meshtastic/firmware/pull/12726\n- PhoneAPI: gate the MQTT proxy and NodeInfo ping on lockdown auth by @jp-bennett in https://github.com/meshtastic/firmware/pull/12727\n- MQTT: accept a decoded PKI-topic packet only when it is addressed to us by @jp-bennett in https://github.com/meshtastic/firmware/pull/12728\n- AdminModule: the legacy admin channel name only authorizes channel traffic by @jp-bennett in https://github.com/meshtastic/firmware/pull/12729\n- NextHopRouter: only let an overheard reply cancel what its sender could by @jp-bennett in https://github.com/meshtastic/firmware/pull/12730\n- Harden file handling: XModem, delete_file, Ethernet OTA, meshtasticd REST by @jp-bennett in https://github.com/meshtastic/firmware/pull/12731\n- StoreForward: replay broadcasts only from the channel the request proved by @jp-bennett in https://github.com/meshtastic/firmware/pull/12732\n- UDP multicast: decode received datagrams on the main loop by @jp-bennett in https://github.com/meshtastic/firmware/pull/12733\n- Router: relay a packet whose signature fails against our key as opaque by @jp-bennett in https://github.com/meshtastic/firmware/pull/12734\n- Web API: allow only the node's own pages and one configured origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12736\n- MQTT: drop a PUBLISH whose topic length runs past the packet by @jp-bennett in https://github.com/meshtastic/firmware/pull/12737\n- S&F: keep pki_encrypted when replaying history to the local phone by @jp-bennett in https://github.com/meshtastic/firmware/pull/12739\n- NRF52: keep LE Secure Connections for a fixed Bluetooth PIN by @jp-bennett in https://github.com/meshtastic/firmware/pull/12742\n- Router: limit the 'serial'/'gpio' PKC exemption to the modules that need it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12743\n- TAK tracker: don't answer position requests by @jp-bennett in https://github.com/meshtastic/firmware/pull/12744\n- AdminModule: bind an unpinned admin response to its request's channel by @jp-bennett in https://github.com/meshtastic/firmware/pull/12746\n- Admin: pass a remote admin response to the client only if we asked for it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12748\n- Fix(telemetry): reset DS248X search state per channel by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12752\n- StoreForward: clear every channel proof on a channel change by @jp-bennett in https://github.com/meshtastic/firmware/pull/12754\n- GetFiles: return the unused manifest reservation by @jp-bennett in https://github.com/meshtastic/firmware/pull/12760\n- CLIENT_BASE: exclude favorited infrastructure and MQTT nodes from fill-in and early relay by @tylerpieper in https://github.com/meshtastic/firmware/pull/12761\n- AdminModule: age the session passkey on the 64-bit uptime clock by @jp-bennett in https://github.com/meshtastic/firmware/pull/12762\n- KeyVerification: mark only the key the security number was computed over by @jp-bennett in https://github.com/meshtastic/firmware/pull/12763\n- MQTT: publish admin messages only as they went over the air by @jp-bennett in https://github.com/meshtastic/firmware/pull/12764\n- Telemetry: DS248X and HM330X stay at 100kHz on a shared I2C bus by @oscgonfer in https://github.com/meshtastic/firmware/pull/12768\n- Channels: restore a licensed node's primary without a key by @jamesarich in https://github.com/meshtastic/firmware/pull/12773\n- TAK Tracker: send a PLI only at full precision by @jp-bennett in https://github.com/meshtastic/firmware/pull/12777\n- Shorten and drop chatty log lines in ACK, admin, web and BLE paths by @jp-bennett in https://github.com/meshtastic/firmware/pull/12778\n- LR20xx: clear the RX FIFO when standby cuts off a frame by @NomDeTom in https://github.com/meshtastic/firmware/pull/12784\n- Test_device_telemetry_request: start each test from an empty node DB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12788\n- Radio: drop received frames whose LoRa header omits the CRC by @jp-bennett in https://github.com/meshtastic/firmware/pull/12790\n- MeshModule: clear currentRequest when a module returns STOP by @jp-bennett in https://github.com/meshtastic/firmware/pull/12791\n- LR2021: drop frames whose RX FIFO is short of the reported length by @jp-bennett in https://github.com/meshtastic/firmware/pull/12797\n\n## \u2699\ufe0f Dependencies\n\n- Update platformio/nordicnrf52 to v11.1.0 by @app/renovate in https://github.com/meshtastic/firmware/pull/12562\n- Update device-ui to 71ec6f5: keep the screen on after a wake from blank by @jp-bennett in https://github.com/meshtastic/firmware/pull/12634\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.3.65961e2...v2.8.4.24904d0",
+        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/KeiMesh/README.md",
+        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/KeiMesh",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
         "targets": [
           {
             "board": "keimesh",
             "variantName": "keimesh",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/KeiMesh/keimesh",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/KeiMesh/keimesh",
+            "basePath": "builds/alpha-v2.8.4.518d1da/KeiMesh/keimesh",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/KeiMesh/keimesh",
             "mtJson": "firmware-keimesh-2.8.4.76805dc.mt.json",
             "uf2File": "firmware-keimesh-2.8.4.76805dc.uf2",
             "otaZip": "firmware-keimesh-2.8.4.76805dc-ota.zip"
@@ -574,24 +574,24 @@
         ]
       },
       {
-        "id": "alpha-v2.8.4.24904d0/KeiMesh + mapper patch",
-        "title": "2.8.4.24904d0/KeiMesh-mapper",
-        "version": "2.8.4.24904d0",
+        "id": "alpha-v2.8.4.518d1da/KeiMesh + mapper patch",
+        "title": "2.8.4.518d1da/KeiMesh-mapper",
+        "version": "2.8.4.518d1da",
         "channel": "alpha",
         "profile": "KeiMesh + mapper patch",
         "shortProfile": "KeiMesh-mapper",
         "summary": "KeiMesh (PR #12663) + forward overheard rebroadcasts of our own packets to the phone",
         "description": "Upstream PR #12663 (KeiMesh I2C keypad + KeiMesh variant) plus the optional\n`rebroadcast-snr-notification.patch`:\nWhen a neighbour rebroadcasts a packet this node originated, a copy is forwarded to the\nconnected client so the app can read the signal quality of the indirect path\n(`rx_snr`, `rx_rssi`, `relay_node`, `hop_start - hop_limit`). LoRa transports only.\n`packet.from == myNodeId` is the app-side discriminator; no protobuf changes.\n",
-        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.24904d0/KeiMesh%20%2B%20mapper%20patch/README.md",
-        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/KeiMesh%20%2B%20mapper%20patch",
-        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Shared e-ink layer: working GDEQ031T10 driver, and a faster BaseUI adapter by @jp-bennett in https://github.com/meshtastic/firmware/pull/12499\n- Mesh Pocket V2: build it in releases by @jp-bennett in https://github.com/meshtastic/firmware/pull/12571\n- Make USB autoconf work on Windows. by @caveman99 in https://github.com/meshtastic/firmware/pull/12751\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- T-Deck Pro keyboard: interrupt-driven reads, no lock-ups, no merged taps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12498\n- NRF52: give SPI1 a real \"no MISO\" pin, so the e-paper DC line stays a GPIO by @Kongduino in https://github.com/meshtastic/firmware/pull/12549\n- Fix a log mutex self-deadlock on lines with invalid UTF-8 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12555\n- MUI: fix checkIsConnected() condition by @mverch67 in https://github.com/meshtastic/firmware/pull/12559\n- Fix(mesh): clamp long names at UTF-8 boundaries by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12588\n- Fix(mesh): answer a PKI DM from an unknown key by @mario7421 in https://github.com/meshtastic/firmware/pull/12612\n- Telemetry: send a client-only reading while the to-phone queue has room by @oscgonfer in https://github.com/meshtastic/firmware/pull/12616\n- Fix(router): clear next_hop when relaying an opaque packet by @thebentern in https://github.com/meshtastic/firmware/pull/12631\n- Fix(router): clear the traffic-management hint when a next hop decays by @thebentern in https://github.com/meshtastic/firmware/pull/12636\n- Fix(mesh): answer a PKI DM from a stale key with NO_CHANNEL by @jp-bennett in https://github.com/meshtastic/firmware/pull/12637\n- Fix(nodeinfo): announce a new node number at once after the upgrade by @jp-bennett in https://github.com/meshtastic/firmware/pull/12642\n- NRF52: give Mesh Pocket V2 SPI1 a real \"no MISO\" pin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12648\n- Fix(position): stop logging the sharing-off skip every 5 seconds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12660\n- T-Beam 1W: put the L76K in standby when the GPS is off by @wangzang in https://github.com/meshtastic/firmware/pull/12661\n- Keep userPrefs telemetry opt-ins through the opt-in migration by @oscgonfer in https://github.com/meshtastic/firmware/pull/12662\n- SenseCAP Indicator: read BaseUI touch through Wire, lock the panel's sleep/wake by @jp-bennett in https://github.com/meshtastic/firmware/pull/12664\n- Fix(telemetry): don't store a device metrics request as the sender's metrics by @jamesarich in https://github.com/meshtastic/firmware/pull/12670\n- Flag shared factory keypairs of Seeed XIAO nRF52840 kits as low entropy by @formiification in https://github.com/meshtastic/firmware/pull/12692\n- Fix(telemetry): ignore empty power, air quality, and health requests by @dzienisz in https://github.com/meshtastic/firmware/pull/12695\n- NRF52: repair a corrupt LittleFS directory and keep settings by @jp-bennett in https://github.com/meshtastic/firmware/pull/12712\n- Fix(variants): use enum constants for heltec and link32 adc channel definitions by @NomDeTom in https://github.com/meshtastic/firmware/pull/12713\n- T-Deck Pro: keep BOOT pulled up in deep sleep so the device stays off by @Xaositek in https://github.com/meshtastic/firmware/pull/12720\n- KeyVerification: give clients the final code on both sides by @jp-bennett in https://github.com/meshtastic/firmware/pull/12725\n- DMShell: refuse an OPEN that reuses a session id by @jp-bennett in https://github.com/meshtastic/firmware/pull/12726\n- PhoneAPI: gate the MQTT proxy and NodeInfo ping on lockdown auth by @jp-bennett in https://github.com/meshtastic/firmware/pull/12727\n- MQTT: accept a decoded PKI-topic packet only when it is addressed to us by @jp-bennett in https://github.com/meshtastic/firmware/pull/12728\n- AdminModule: the legacy admin channel name only authorizes channel traffic by @jp-bennett in https://github.com/meshtastic/firmware/pull/12729\n- NextHopRouter: only let an overheard reply cancel what its sender could by @jp-bennett in https://github.com/meshtastic/firmware/pull/12730\n- Harden file handling: XModem, delete_file, Ethernet OTA, meshtasticd REST by @jp-bennett in https://github.com/meshtastic/firmware/pull/12731\n- StoreForward: replay broadcasts only from the channel the request proved by @jp-bennett in https://github.com/meshtastic/firmware/pull/12732\n- UDP multicast: decode received datagrams on the main loop by @jp-bennett in https://github.com/meshtastic/firmware/pull/12733\n- Router: relay a packet whose signature fails against our key as opaque by @jp-bennett in https://github.com/meshtastic/firmware/pull/12734\n- Web API: allow only the node's own pages and one configured origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12736\n- MQTT: drop a PUBLISH whose topic length runs past the packet by @jp-bennett in https://github.com/meshtastic/firmware/pull/12737\n- S&F: keep pki_encrypted when replaying history to the local phone by @jp-bennett in https://github.com/meshtastic/firmware/pull/12739\n- NRF52: keep LE Secure Connections for a fixed Bluetooth PIN by @jp-bennett in https://github.com/meshtastic/firmware/pull/12742\n- Router: limit the 'serial'/'gpio' PKC exemption to the modules that need it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12743\n- TAK tracker: don't answer position requests by @jp-bennett in https://github.com/meshtastic/firmware/pull/12744\n- AdminModule: bind an unpinned admin response to its request's channel by @jp-bennett in https://github.com/meshtastic/firmware/pull/12746\n- Admin: pass a remote admin response to the client only if we asked for it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12748\n- Fix(telemetry): reset DS248X search state per channel by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12752\n- StoreForward: clear every channel proof on a channel change by @jp-bennett in https://github.com/meshtastic/firmware/pull/12754\n- GetFiles: return the unused manifest reservation by @jp-bennett in https://github.com/meshtastic/firmware/pull/12760\n- CLIENT_BASE: exclude favorited infrastructure and MQTT nodes from fill-in and early relay by @tylerpieper in https://github.com/meshtastic/firmware/pull/12761\n- AdminModule: age the session passkey on the 64-bit uptime clock by @jp-bennett in https://github.com/meshtastic/firmware/pull/12762\n- KeyVerification: mark only the key the security number was computed over by @jp-bennett in https://github.com/meshtastic/firmware/pull/12763\n- MQTT: publish admin messages only as they went over the air by @jp-bennett in https://github.com/meshtastic/firmware/pull/12764\n- Telemetry: DS248X and HM330X stay at 100kHz on a shared I2C bus by @oscgonfer in https://github.com/meshtastic/firmware/pull/12768\n- Channels: restore a licensed node's primary without a key by @jamesarich in https://github.com/meshtastic/firmware/pull/12773\n- TAK Tracker: send a PLI only at full precision by @jp-bennett in https://github.com/meshtastic/firmware/pull/12777\n- Shorten and drop chatty log lines in ACK, admin, web and BLE paths by @jp-bennett in https://github.com/meshtastic/firmware/pull/12778\n- LR20xx: clear the RX FIFO when standby cuts off a frame by @NomDeTom in https://github.com/meshtastic/firmware/pull/12784\n- Test_device_telemetry_request: start each test from an empty node DB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12788\n- Radio: drop received frames whose LoRa header omits the CRC by @jp-bennett in https://github.com/meshtastic/firmware/pull/12790\n- MeshModule: clear currentRequest when a module returns STOP by @jp-bennett in https://github.com/meshtastic/firmware/pull/12791\n- LR2021: drop frames whose RX FIFO is short of the reported length by @jp-bennett in https://github.com/meshtastic/firmware/pull/12797\n\n## \u2699\ufe0f Dependencies\n\n- Update platformio/nordicnrf52 to v11.1.0 by @app/renovate in https://github.com/meshtastic/firmware/pull/12562\n- Update device-ui to 71ec6f5: keep the screen on after a wake from blank by @jp-bennett in https://github.com/meshtastic/firmware/pull/12634\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.3.65961e2...v2.8.4.24904d0",
+        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/KeiMesh%20%2B%20mapper%20patch/README.md",
+        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/KeiMesh%20%2B%20mapper%20patch",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
         "targets": [
           {
             "board": "keimesh",
             "variantName": "keimesh",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/KeiMesh + mapper patch/keimesh",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/KeiMesh%20%2B%20mapper%20patch/keimesh",
+            "basePath": "builds/alpha-v2.8.4.518d1da/KeiMesh + mapper patch/keimesh",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/KeiMesh%20%2B%20mapper%20patch/keimesh",
             "mtJson": "firmware-keimesh-2.8.4.76805dc.mt.json",
             "uf2File": "firmware-keimesh-2.8.4.76805dc.uf2",
             "otaZip": "firmware-keimesh-2.8.4.76805dc-ota.zip"
@@ -599,222 +599,222 @@
         ]
       },
       {
-        "id": "alpha-v2.8.4.24904d0/mapper patch",
-        "title": "2.8.4.24904d0/mapper firmware",
-        "version": "2.8.4.24904d0",
+        "id": "alpha-v2.8.4.518d1da/mapper patch",
+        "title": "2.8.4.518d1da/mapper firmware",
+        "version": "2.8.4.518d1da",
         "channel": "alpha",
         "profile": "mapper patch",
         "shortProfile": "mapper firmware",
         "summary": "Forward overheard rebroadcasts of our own packets to the phone (every release board)",
         "description": "Local `rebroadcast-snr-notification.patch` applied to every official Meshtastic release target:\nWhen a neighbour rebroadcasts a packet this node originated, a copy is forwarded to the\nconnected client so the app can read the signal quality of the indirect path\n(`rx_snr`, `rx_rssi`, `relay_node`, `hop_start - hop_limit`). LoRa transports only.\n`packet.from == myNodeId` is the app-side discriminator; no protobuf changes.\n",
-        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/README.md",
-        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch",
-        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Shared e-ink layer: working GDEQ031T10 driver, and a faster BaseUI adapter by @jp-bennett in https://github.com/meshtastic/firmware/pull/12499\n- Mesh Pocket V2: build it in releases by @jp-bennett in https://github.com/meshtastic/firmware/pull/12571\n- Make USB autoconf work on Windows. by @caveman99 in https://github.com/meshtastic/firmware/pull/12751\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- T-Deck Pro keyboard: interrupt-driven reads, no lock-ups, no merged taps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12498\n- NRF52: give SPI1 a real \"no MISO\" pin, so the e-paper DC line stays a GPIO by @Kongduino in https://github.com/meshtastic/firmware/pull/12549\n- Fix a log mutex self-deadlock on lines with invalid UTF-8 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12555\n- MUI: fix checkIsConnected() condition by @mverch67 in https://github.com/meshtastic/firmware/pull/12559\n- Fix(mesh): clamp long names at UTF-8 boundaries by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12588\n- Fix(mesh): answer a PKI DM from an unknown key by @mario7421 in https://github.com/meshtastic/firmware/pull/12612\n- Telemetry: send a client-only reading while the to-phone queue has room by @oscgonfer in https://github.com/meshtastic/firmware/pull/12616\n- Fix(router): clear next_hop when relaying an opaque packet by @thebentern in https://github.com/meshtastic/firmware/pull/12631\n- Fix(router): clear the traffic-management hint when a next hop decays by @thebentern in https://github.com/meshtastic/firmware/pull/12636\n- Fix(mesh): answer a PKI DM from a stale key with NO_CHANNEL by @jp-bennett in https://github.com/meshtastic/firmware/pull/12637\n- Fix(nodeinfo): announce a new node number at once after the upgrade by @jp-bennett in https://github.com/meshtastic/firmware/pull/12642\n- NRF52: give Mesh Pocket V2 SPI1 a real \"no MISO\" pin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12648\n- Fix(position): stop logging the sharing-off skip every 5 seconds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12660\n- T-Beam 1W: put the L76K in standby when the GPS is off by @wangzang in https://github.com/meshtastic/firmware/pull/12661\n- Keep userPrefs telemetry opt-ins through the opt-in migration by @oscgonfer in https://github.com/meshtastic/firmware/pull/12662\n- SenseCAP Indicator: read BaseUI touch through Wire, lock the panel's sleep/wake by @jp-bennett in https://github.com/meshtastic/firmware/pull/12664\n- Fix(telemetry): don't store a device metrics request as the sender's metrics by @jamesarich in https://github.com/meshtastic/firmware/pull/12670\n- Flag shared factory keypairs of Seeed XIAO nRF52840 kits as low entropy by @formiification in https://github.com/meshtastic/firmware/pull/12692\n- Fix(telemetry): ignore empty power, air quality, and health requests by @dzienisz in https://github.com/meshtastic/firmware/pull/12695\n- NRF52: repair a corrupt LittleFS directory and keep settings by @jp-bennett in https://github.com/meshtastic/firmware/pull/12712\n- Fix(variants): use enum constants for heltec and link32 adc channel definitions by @NomDeTom in https://github.com/meshtastic/firmware/pull/12713\n- T-Deck Pro: keep BOOT pulled up in deep sleep so the device stays off by @Xaositek in https://github.com/meshtastic/firmware/pull/12720\n- KeyVerification: give clients the final code on both sides by @jp-bennett in https://github.com/meshtastic/firmware/pull/12725\n- DMShell: refuse an OPEN that reuses a session id by @jp-bennett in https://github.com/meshtastic/firmware/pull/12726\n- PhoneAPI: gate the MQTT proxy and NodeInfo ping on lockdown auth by @jp-bennett in https://github.com/meshtastic/firmware/pull/12727\n- MQTT: accept a decoded PKI-topic packet only when it is addressed to us by @jp-bennett in https://github.com/meshtastic/firmware/pull/12728\n- AdminModule: the legacy admin channel name only authorizes channel traffic by @jp-bennett in https://github.com/meshtastic/firmware/pull/12729\n- NextHopRouter: only let an overheard reply cancel what its sender could by @jp-bennett in https://github.com/meshtastic/firmware/pull/12730\n- Harden file handling: XModem, delete_file, Ethernet OTA, meshtasticd REST by @jp-bennett in https://github.com/meshtastic/firmware/pull/12731\n- StoreForward: replay broadcasts only from the channel the request proved by @jp-bennett in https://github.com/meshtastic/firmware/pull/12732\n- UDP multicast: decode received datagrams on the main loop by @jp-bennett in https://github.com/meshtastic/firmware/pull/12733\n- Router: relay a packet whose signature fails against our key as opaque by @jp-bennett in https://github.com/meshtastic/firmware/pull/12734\n- Web API: allow only the node's own pages and one configured origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12736\n- MQTT: drop a PUBLISH whose topic length runs past the packet by @jp-bennett in https://github.com/meshtastic/firmware/pull/12737\n- S&F: keep pki_encrypted when replaying history to the local phone by @jp-bennett in https://github.com/meshtastic/firmware/pull/12739\n- NRF52: keep LE Secure Connections for a fixed Bluetooth PIN by @jp-bennett in https://github.com/meshtastic/firmware/pull/12742\n- Router: limit the 'serial'/'gpio' PKC exemption to the modules that need it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12743\n- TAK tracker: don't answer position requests by @jp-bennett in https://github.com/meshtastic/firmware/pull/12744\n- AdminModule: bind an unpinned admin response to its request's channel by @jp-bennett in https://github.com/meshtastic/firmware/pull/12746\n- Admin: pass a remote admin response to the client only if we asked for it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12748\n- Fix(telemetry): reset DS248X search state per channel by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12752\n- StoreForward: clear every channel proof on a channel change by @jp-bennett in https://github.com/meshtastic/firmware/pull/12754\n- GetFiles: return the unused manifest reservation by @jp-bennett in https://github.com/meshtastic/firmware/pull/12760\n- CLIENT_BASE: exclude favorited infrastructure and MQTT nodes from fill-in and early relay by @tylerpieper in https://github.com/meshtastic/firmware/pull/12761\n- AdminModule: age the session passkey on the 64-bit uptime clock by @jp-bennett in https://github.com/meshtastic/firmware/pull/12762\n- KeyVerification: mark only the key the security number was computed over by @jp-bennett in https://github.com/meshtastic/firmware/pull/12763\n- MQTT: publish admin messages only as they went over the air by @jp-bennett in https://github.com/meshtastic/firmware/pull/12764\n- Telemetry: DS248X and HM330X stay at 100kHz on a shared I2C bus by @oscgonfer in https://github.com/meshtastic/firmware/pull/12768\n- Channels: restore a licensed node's primary without a key by @jamesarich in https://github.com/meshtastic/firmware/pull/12773\n- TAK Tracker: send a PLI only at full precision by @jp-bennett in https://github.com/meshtastic/firmware/pull/12777\n- Shorten and drop chatty log lines in ACK, admin, web and BLE paths by @jp-bennett in https://github.com/meshtastic/firmware/pull/12778\n- LR20xx: clear the RX FIFO when standby cuts off a frame by @NomDeTom in https://github.com/meshtastic/firmware/pull/12784\n- Test_device_telemetry_request: start each test from an empty node DB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12788\n- Radio: drop received frames whose LoRa header omits the CRC by @jp-bennett in https://github.com/meshtastic/firmware/pull/12790\n- MeshModule: clear currentRequest when a module returns STOP by @jp-bennett in https://github.com/meshtastic/firmware/pull/12791\n- LR2021: drop frames whose RX FIFO is short of the reported length by @jp-bennett in https://github.com/meshtastic/firmware/pull/12797\n\n## \u2699\ufe0f Dependencies\n\n- Update platformio/nordicnrf52 to v11.1.0 by @app/renovate in https://github.com/meshtastic/firmware/pull/12562\n- Update device-ui to 71ec6f5: keep the screen on after a wake from blank by @jp-bennett in https://github.com/meshtastic/firmware/pull/12634\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.3.65961e2...v2.8.4.24904d0",
+        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/README.md",
+        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
         "targets": [
           {
             "board": "WashTastic",
             "variantName": "WashTastic",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/WashTastic",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/WashTastic",
-            "mtJson": "firmware-WashTastic-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-WashTastic-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-WashTastic-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/WashTastic",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/WashTastic",
+            "mtJson": "firmware-WashTastic-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-WashTastic-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-WashTastic-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "heltec-v3",
             "variantName": "heltec-v3",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/heltec-v3",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/heltec-v3",
-            "mtJson": "firmware-heltec-v3-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-heltec-v3-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-heltec-v3-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/heltec-v3",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/heltec-v3",
+            "mtJson": "firmware-heltec-v3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v3-2.8.4.518d1da.bin"
           },
           {
             "board": "heltec-v4",
             "variantName": "heltec-v4",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/heltec-v4",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/heltec-v4",
-            "mtJson": "firmware-heltec-v4-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-heltec-v4-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-heltec-v4-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/heltec-v4",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/heltec-v4",
+            "mtJson": "firmware-heltec-v4-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-heltec-v4-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-heltec-v4-2.8.4.518d1da.bin"
           },
           {
             "board": "nrf52_promicro_diy_tcxo",
             "variantName": "nrf52_promicro_diy_tcxo",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/nrf52_promicro_diy_tcxo",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/nrf52_promicro_diy_tcxo",
-            "mtJson": "firmware-nrf52_promicro_diy_tcxo-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-nrf52_promicro_diy_tcxo-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-nrf52_promicro_diy_tcxo-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/nrf52_promicro_diy_tcxo",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/nrf52_promicro_diy_tcxo",
+            "mtJson": "firmware-nrf52_promicro_diy_tcxo-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-nrf52_promicro_diy_tcxo-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-nrf52_promicro_diy_tcxo-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "rak4631",
             "variantName": "rak4631",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/rak4631",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/rak4631",
-            "mtJson": "firmware-rak4631-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-rak4631-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-rak4631-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/rak4631",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/rak4631",
+            "mtJson": "firmware-rak4631-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-rak4631-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-rak4631-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "rak_wismeshtag",
             "variantName": "rak_wismeshtag",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/rak_wismeshtag",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/rak_wismeshtag",
-            "mtJson": "firmware-rak_wismeshtag-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-rak_wismeshtag-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-rak_wismeshtag-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/rak_wismeshtag",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/rak_wismeshtag",
+            "mtJson": "firmware-rak_wismeshtag-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-rak_wismeshtag-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-rak_wismeshtag-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed-xiao-s3",
             "variantName": "seeed-xiao-s3",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/seeed-xiao-s3",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/seeed-xiao-s3",
-            "mtJson": "firmware-seeed-xiao-s3-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-seeed-xiao-s3-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-seeed-xiao-s3-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/seeed-xiao-s3",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/seeed-xiao-s3",
+            "mtJson": "firmware-seeed-xiao-s3-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-seeed-xiao-s3-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-seeed-xiao-s3-2.8.4.518d1da.bin"
           },
           {
             "board": "seeed_mesh_tracker_X1",
             "variantName": "seeed_mesh_tracker_X1",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/seeed_mesh_tracker_X1",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/seeed_mesh_tracker_X1",
-            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/seeed_mesh_tracker_X1",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/seeed_mesh_tracker_X1",
+            "mtJson": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_mesh_tracker_X1-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed_meshpager_x2",
             "variantName": "seeed_meshpager_x2",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/seeed_meshpager_x2",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/seeed_meshpager_x2",
-            "mtJson": "firmware-seeed_meshpager_x2-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-seeed_meshpager_x2-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-seeed_meshpager_x2-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/seeed_meshpager_x2",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/seeed_meshpager_x2",
+            "mtJson": "firmware-seeed_meshpager_x2-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-seeed_meshpager_x2-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-seeed_meshpager_x2-2.8.4.518d1da.bin"
           },
           {
             "board": "seeed_wio_tracker_L1",
             "variantName": "seeed_wio_tracker_L1",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/seeed_wio_tracker_L1",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/seeed_wio_tracker_L1",
-            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/seeed_wio_tracker_L1",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/seeed_wio_tracker_L1",
+            "mtJson": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_wio_tracker_L1-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed_xiao_nrf52840_kit",
             "variantName": "seeed_xiao_nrf52840_kit",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/seeed_xiao_nrf52840_kit",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/seeed_xiao_nrf52840_kit",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/seeed_xiao_nrf52840_kit",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/seeed_xiao_nrf52840_kit",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed_xiao_nrf52840_kit_i2c",
             "variantName": "seeed_xiao_nrf52840_kit_i2c",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/seeed_xiao_nrf52840_kit_i2c",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/seeed_xiao_nrf52840_kit_i2c",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "t-deck-pro",
             "variantName": "t-deck-pro",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/t-deck-pro",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/t-deck-pro",
-            "mtJson": "firmware-t-deck-pro-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-t-deck-pro-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-t-deck-pro-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/t-deck-pro",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/t-deck-pro",
+            "mtJson": "firmware-t-deck-pro-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-deck-pro-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-deck-pro-2.8.4.518d1da.bin"
           },
           {
             "board": "t-deck-tft",
             "variantName": "t-deck-tft",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/t-deck-tft",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/t-deck-tft",
-            "mtJson": "firmware-t-deck-tft-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-t-deck-tft-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-t-deck-tft-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/t-deck-tft",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/t-deck-tft",
+            "mtJson": "firmware-t-deck-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-t-deck-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-t-deck-tft-2.8.4.518d1da.bin"
           },
           {
             "board": "thinknode_m9-tft",
             "variantName": "thinknode_m9-tft",
             "platform": "esp32s3",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/thinknode_m9-tft",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/thinknode_m9-tft",
-            "mtJson": "firmware-thinknode_m9-tft-2.8.4.24904d0.mt.json",
-            "factoryBin": "firmware-thinknode_m9-tft-2.8.4.24904d0.factory.bin",
-            "updateBin": "firmware-thinknode_m9-tft-2.8.4.24904d0.bin"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/thinknode_m9-tft",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/thinknode_m9-tft",
+            "mtJson": "firmware-thinknode_m9-tft-2.8.4.518d1da.mt.json",
+            "factoryBin": "firmware-thinknode_m9-tft-2.8.4.518d1da.factory.bin",
+            "updateBin": "firmware-thinknode_m9-tft-2.8.4.518d1da.bin"
           },
           {
             "board": "tracker-t1000-e",
             "variantName": "tracker-t1000-e",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/tracker-t1000-e",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/tracker-t1000-e",
-            "mtJson": "firmware-tracker-t1000-e-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-tracker-t1000-e-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-tracker-t1000-e-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/tracker-t1000-e",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/tracker-t1000-e",
+            "mtJson": "firmware-tracker-t1000-e-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-tracker-t1000-e-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-tracker-t1000-e-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "wio-tracker-wm1110",
             "variantName": "wio-tracker-wm1110",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/mapper patch/wio-tracker-wm1110",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/mapper%20patch/wio-tracker-wm1110",
-            "mtJson": "firmware-wio-tracker-wm1110-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-wio-tracker-wm1110-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-wio-tracker-wm1110-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/mapper patch/wio-tracker-wm1110",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/mapper%20patch/wio-tracker-wm1110",
+            "mtJson": "firmware-wio-tracker-wm1110-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-wio-tracker-wm1110-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-wio-tracker-wm1110-2.8.4.518d1da-ota.zip"
           }
         ]
       },
       {
-        "id": "alpha-v2.8.4.24904d0/vanilla",
-        "title": "2.8.4.24904d0/vanilla",
-        "version": "2.8.4.24904d0",
+        "id": "alpha-v2.8.4.518d1da/vanilla",
+        "title": "2.8.4.518d1da/vanilla",
+        "version": "2.8.4.518d1da",
         "channel": "alpha",
         "profile": "vanilla",
         "shortProfile": "vanilla",
         "summary": "Official Meshtastic firmware vanilla build for this hardware target.",
         "description": "Stock Meshtastic firmware without custom patches.",
-        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.24904d0/vanilla/README.md",
-        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/vanilla",
-        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Shared e-ink layer: working GDEQ031T10 driver, and a faster BaseUI adapter by @jp-bennett in https://github.com/meshtastic/firmware/pull/12499\n- Mesh Pocket V2: build it in releases by @jp-bennett in https://github.com/meshtastic/firmware/pull/12571\n- Make USB autoconf work on Windows. by @caveman99 in https://github.com/meshtastic/firmware/pull/12751\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- T-Deck Pro keyboard: interrupt-driven reads, no lock-ups, no merged taps by @jp-bennett in https://github.com/meshtastic/firmware/pull/12498\n- NRF52: give SPI1 a real \"no MISO\" pin, so the e-paper DC line stays a GPIO by @Kongduino in https://github.com/meshtastic/firmware/pull/12549\n- Fix a log mutex self-deadlock on lines with invalid UTF-8 by @jp-bennett in https://github.com/meshtastic/firmware/pull/12555\n- MUI: fix checkIsConnected() condition by @mverch67 in https://github.com/meshtastic/firmware/pull/12559\n- Fix(mesh): clamp long names at UTF-8 boundaries by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12588\n- Fix(mesh): answer a PKI DM from an unknown key by @mario7421 in https://github.com/meshtastic/firmware/pull/12612\n- Telemetry: send a client-only reading while the to-phone queue has room by @oscgonfer in https://github.com/meshtastic/firmware/pull/12616\n- Fix(router): clear next_hop when relaying an opaque packet by @thebentern in https://github.com/meshtastic/firmware/pull/12631\n- Fix(router): clear the traffic-management hint when a next hop decays by @thebentern in https://github.com/meshtastic/firmware/pull/12636\n- Fix(mesh): answer a PKI DM from a stale key with NO_CHANNEL by @jp-bennett in https://github.com/meshtastic/firmware/pull/12637\n- Fix(nodeinfo): announce a new node number at once after the upgrade by @jp-bennett in https://github.com/meshtastic/firmware/pull/12642\n- NRF52: give Mesh Pocket V2 SPI1 a real \"no MISO\" pin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12648\n- Fix(position): stop logging the sharing-off skip every 5 seconds by @jp-bennett in https://github.com/meshtastic/firmware/pull/12660\n- T-Beam 1W: put the L76K in standby when the GPS is off by @wangzang in https://github.com/meshtastic/firmware/pull/12661\n- Keep userPrefs telemetry opt-ins through the opt-in migration by @oscgonfer in https://github.com/meshtastic/firmware/pull/12662\n- SenseCAP Indicator: read BaseUI touch through Wire, lock the panel's sleep/wake by @jp-bennett in https://github.com/meshtastic/firmware/pull/12664\n- Fix(telemetry): don't store a device metrics request as the sender's metrics by @jamesarich in https://github.com/meshtastic/firmware/pull/12670\n- Flag shared factory keypairs of Seeed XIAO nRF52840 kits as low entropy by @formiification in https://github.com/meshtastic/firmware/pull/12692\n- Fix(telemetry): ignore empty power, air quality, and health requests by @dzienisz in https://github.com/meshtastic/firmware/pull/12695\n- NRF52: repair a corrupt LittleFS directory and keep settings by @jp-bennett in https://github.com/meshtastic/firmware/pull/12712\n- Fix(variants): use enum constants for heltec and link32 adc channel definitions by @NomDeTom in https://github.com/meshtastic/firmware/pull/12713\n- T-Deck Pro: keep BOOT pulled up in deep sleep so the device stays off by @Xaositek in https://github.com/meshtastic/firmware/pull/12720\n- KeyVerification: give clients the final code on both sides by @jp-bennett in https://github.com/meshtastic/firmware/pull/12725\n- DMShell: refuse an OPEN that reuses a session id by @jp-bennett in https://github.com/meshtastic/firmware/pull/12726\n- PhoneAPI: gate the MQTT proxy and NodeInfo ping on lockdown auth by @jp-bennett in https://github.com/meshtastic/firmware/pull/12727\n- MQTT: accept a decoded PKI-topic packet only when it is addressed to us by @jp-bennett in https://github.com/meshtastic/firmware/pull/12728\n- AdminModule: the legacy admin channel name only authorizes channel traffic by @jp-bennett in https://github.com/meshtastic/firmware/pull/12729\n- NextHopRouter: only let an overheard reply cancel what its sender could by @jp-bennett in https://github.com/meshtastic/firmware/pull/12730\n- Harden file handling: XModem, delete_file, Ethernet OTA, meshtasticd REST by @jp-bennett in https://github.com/meshtastic/firmware/pull/12731\n- StoreForward: replay broadcasts only from the channel the request proved by @jp-bennett in https://github.com/meshtastic/firmware/pull/12732\n- UDP multicast: decode received datagrams on the main loop by @jp-bennett in https://github.com/meshtastic/firmware/pull/12733\n- Router: relay a packet whose signature fails against our key as opaque by @jp-bennett in https://github.com/meshtastic/firmware/pull/12734\n- Web API: allow only the node's own pages and one configured origin by @jp-bennett in https://github.com/meshtastic/firmware/pull/12736\n- MQTT: drop a PUBLISH whose topic length runs past the packet by @jp-bennett in https://github.com/meshtastic/firmware/pull/12737\n- S&F: keep pki_encrypted when replaying history to the local phone by @jp-bennett in https://github.com/meshtastic/firmware/pull/12739\n- NRF52: keep LE Secure Connections for a fixed Bluetooth PIN by @jp-bennett in https://github.com/meshtastic/firmware/pull/12742\n- Router: limit the 'serial'/'gpio' PKC exemption to the modules that need it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12743\n- TAK tracker: don't answer position requests by @jp-bennett in https://github.com/meshtastic/firmware/pull/12744\n- AdminModule: bind an unpinned admin response to its request's channel by @jp-bennett in https://github.com/meshtastic/firmware/pull/12746\n- Admin: pass a remote admin response to the client only if we asked for it by @jp-bennett in https://github.com/meshtastic/firmware/pull/12748\n- Fix(telemetry): reset DS248X search state per channel by @sanketpatel32 in https://github.com/meshtastic/firmware/pull/12752\n- StoreForward: clear every channel proof on a channel change by @jp-bennett in https://github.com/meshtastic/firmware/pull/12754\n- GetFiles: return the unused manifest reservation by @jp-bennett in https://github.com/meshtastic/firmware/pull/12760\n- CLIENT_BASE: exclude favorited infrastructure and MQTT nodes from fill-in and early relay by @tylerpieper in https://github.com/meshtastic/firmware/pull/12761\n- AdminModule: age the session passkey on the 64-bit uptime clock by @jp-bennett in https://github.com/meshtastic/firmware/pull/12762\n- KeyVerification: mark only the key the security number was computed over by @jp-bennett in https://github.com/meshtastic/firmware/pull/12763\n- MQTT: publish admin messages only as they went over the air by @jp-bennett in https://github.com/meshtastic/firmware/pull/12764\n- Telemetry: DS248X and HM330X stay at 100kHz on a shared I2C bus by @oscgonfer in https://github.com/meshtastic/firmware/pull/12768\n- Channels: restore a licensed node's primary without a key by @jamesarich in https://github.com/meshtastic/firmware/pull/12773\n- TAK Tracker: send a PLI only at full precision by @jp-bennett in https://github.com/meshtastic/firmware/pull/12777\n- Shorten and drop chatty log lines in ACK, admin, web and BLE paths by @jp-bennett in https://github.com/meshtastic/firmware/pull/12778\n- LR20xx: clear the RX FIFO when standby cuts off a frame by @NomDeTom in https://github.com/meshtastic/firmware/pull/12784\n- Test_device_telemetry_request: start each test from an empty node DB by @jp-bennett in https://github.com/meshtastic/firmware/pull/12788\n- Radio: drop received frames whose LoRa header omits the CRC by @jp-bennett in https://github.com/meshtastic/firmware/pull/12790\n- MeshModule: clear currentRequest when a module returns STOP by @jp-bennett in https://github.com/meshtastic/firmware/pull/12791\n- LR2021: drop frames whose RX FIFO is short of the reported length by @jp-bennett in https://github.com/meshtastic/firmware/pull/12797\n\n## \u2699\ufe0f Dependencies\n\n- Update platformio/nordicnrf52 to v11.1.0 by @app/renovate in https://github.com/meshtastic/firmware/pull/12562\n- Update device-ui to 71ec6f5: keep the screen on after a wake from blank by @jp-bennett in https://github.com/meshtastic/firmware/pull/12634\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.3.65961e2...v2.8.4.24904d0",
+        "readmeUrl": "https://github.com/valzzu/meshtastic-custom-builds/blob/main/builds/alpha-v2.8.4.518d1da/vanilla/README.md",
+        "folderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/vanilla",
+        "upstreamNotes": "## \ud83d\ude80 Enhancements\n\n- Build the T-Echo-Card for releases by @rcarteraz in https://github.com/meshtastic/firmware/pull/12824\n- LimitPower: keep a very low tx_power from wrapping to full drive by @Kongduino in https://github.com/meshtastic/firmware/pull/12833\n\n## \ud83d\udc1b Bug fixes and maintenance\n\n- Meshnology W15: drive the LR2021 TCXO at 2.2 V by @Kongduino in https://github.com/meshtastic/firmware/pull/12826\n- Wio Tracker L1 Pro 1W: cap SX1262 drive at 12 dBm and correct PA gain by @Kongduino in https://github.com/meshtastic/firmware/pull/12827\n- Compile the SDL panel only when SDL2 is linked by @BKPepe in https://github.com/meshtastic/firmware/pull/12834\n\n**Full Changelog**: https://github.com/meshtastic/firmware/compare/v2.8.4.24904d0...v2.8.4.518d1da",
         "targets": [
           {
             "board": "WashTastic",
             "variantName": "WashTastic",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/vanilla/WashTastic",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/vanilla/WashTastic",
-            "mtJson": "firmware-WashTastic-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-WashTastic-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-WashTastic-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/vanilla/WashTastic",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/vanilla/WashTastic",
+            "mtJson": "firmware-WashTastic-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-WashTastic-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-WashTastic-2.8.4.518d1da-ota.zip"
           },
           {
             "board": "seeed_xiao_nrf52840_kit_i2c",
             "variantName": "seeed_xiao_nrf52840_kit_i2c",
             "platform": "nrf52840",
-            "basePath": "builds/alpha-v2.8.4.24904d0/vanilla/seeed_xiao_nrf52840_kit_i2c",
-            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.24904d0/vanilla/seeed_xiao_nrf52840_kit_i2c",
-            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0.mt.json",
-            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0.uf2",
-            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.24904d0-ota.zip"
+            "basePath": "builds/alpha-v2.8.4.518d1da/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "boardFolderUrl": "https://github.com/valzzu/meshtastic-custom-builds/tree/main/builds/alpha-v2.8.4.518d1da/vanilla/seeed_xiao_nrf52840_kit_i2c",
+            "mtJson": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da.mt.json",
+            "uf2File": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da.uf2",
+            "otaZip": "firmware-seeed_xiao_nrf52840_kit_i2c-2.8.4.518d1da-ota.zip"
           }
         ]
       }
