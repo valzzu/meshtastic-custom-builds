@@ -1,0 +1,27 @@
+{
+  "tag": "v2.8.4.30ff12e",
+  "channel": "nightly",
+  "build_type": "vanilla",
+  "variant_name": "WashTastic",
+  "pio_env": "WashTastic",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "user_prefs": {},
+  "firmware_ref": "30ff12ee1d3afa5ec512dddea8a52da0946c3820",
+  "upstream_commit": "30ff12ee1d3afa5ec512dddea8a52da0946c3820",
+  "build_timestamp": "2026-12-28T01:13:39Z",
+  "output_subpath": "builds/nightly-v2.8.4.30ff12e/vanilla/WashTastic",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-WashTastic-2.8.4.30ff12e-ota.zip",
+    "firmware-WashTastic-2.8.4.30ff12e.hex",
+    "firmware-WashTastic-2.8.4.30ff12e.mt.json",
+    "firmware-WashTastic-2.8.4.30ff12e.uf2"
+  ]
+}

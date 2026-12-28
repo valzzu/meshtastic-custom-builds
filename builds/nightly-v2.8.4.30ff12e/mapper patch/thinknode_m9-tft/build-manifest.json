@@ -1,0 +1,28 @@
+{
+  "tag": "v2.8.4.30ff12e",
+  "channel": "nightly",
+  "build_type": "mapper patch",
+  "variant_name": "thinknode_m9-tft",
+  "pio_env": "thinknode_m9-tft",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification.patch",
+  "build_flags": "",
+  "user_prefs": {},
+  "firmware_ref": "30ff12ee1d3afa5ec512dddea8a52da0946c3820",
+  "upstream_commit": "30ff12ee1d3afa5ec512dddea8a52da0946c3820",
+  "build_timestamp": "2026-12-28T01:02:49Z",
+  "output_subpath": "builds/nightly-v2.8.4.30ff12e/mapper patch/thinknode_m9-tft",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-thinknode_m9-tft-2.8.4.30ff12e.bin",
+    "firmware-thinknode_m9-tft-2.8.4.30ff12e.factory.bin",
+    "firmware-thinknode_m9-tft-2.8.4.30ff12e.mt.json",
+    "littlefs-thinknode_m9-tft-2.8.4.30ff12e.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}

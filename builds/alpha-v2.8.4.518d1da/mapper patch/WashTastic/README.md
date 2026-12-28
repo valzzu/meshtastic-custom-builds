@@ -1,7 +1,7 @@
 # Custom Build: mapper patch
 
 > **Target Release:** `alpha-v2.8.4.518d1da`  
-> **Generated:** `2026-12-27 14:52:37 UTC`  
+> **Generated:** `2026-12-28 02:33:10 UTC`  
 > **Profile Summary:** Forward overheard rebroadcasts of our own packets to the phone (every release board)  
 
 ---

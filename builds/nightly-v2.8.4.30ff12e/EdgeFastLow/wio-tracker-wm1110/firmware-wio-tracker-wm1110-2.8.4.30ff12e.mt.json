@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.30ff12e",
+  "build_epoch": 1798416000,
+  "platformioTarget": "wio-tracker-wm1110",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-wio-tracker-wm1110-2.8.4.30ff12e.elf",
+      "md5": "7160d0a1884ad3fc346170013c5814f9",
+      "bytes": 1236388
+    },
+    {
+      "name": "firmware-wio-tracker-wm1110-2.8.4.30ff12e.hex",
+      "md5": "fedd14c47b51af84a2c2ebac7fb35ea5",
+      "bytes": 2077398
+    },
+    {
+      "name": "firmware-wio-tracker-wm1110-2.8.4.30ff12e.uf2",
+      "md5": "7eedd8890922fc53b4b5401a2396e8d2",
+      "bytes": 1477120
+    },
+    {
+      "name": "firmware-wio-tracker-wm1110-2.8.4.30ff12e-ota.zip",
+      "md5": "97fb0a9d796e156a8918214698e02e1e",
+      "bytes": 739540
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 95820,
+  "flash_bytes": 738540,
+  "hwModel": 21,
+  "hwModelSlug": "WIO_WM1110",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Seeed Wio WM1110 Tracker",
+  "supportLevel": 3,
+  "images": [
+    "wio-tracker-wm1110.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}
