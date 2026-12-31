@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798754400,
+  "platformioTarget": "nrf52_promicro_diy_tcxo",
+  "mcu": "nrf52840",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-nrf52_promicro_diy_tcxo-2.8.4.f14ced3.elf",
+      "md5": "8e38191713f56db4b825927834357a99",
+      "bytes": 1277488
+    },
+    {
+      "name": "firmware-nrf52_promicro_diy_tcxo-2.8.4.f14ced3.hex",
+      "md5": "8a403e429f14d4f230539ffa515c3123",
+      "bytes": 2218948
+    },
+    {
+      "name": "firmware-nrf52_promicro_diy_tcxo-2.8.4.f14ced3.uf2",
+      "md5": "1533c545f1f405ec8fd2608c66adaf68",
+      "bytes": 1577984
+    },
+    {
+      "name": "firmware-nrf52_promicro_diy_tcxo-2.8.4.f14ced3-ota.zip",
+      "md5": "04fd7304f7823c7925056950fe2819e7",
+      "bytes": 789895
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97216,
+  "flash_bytes": 788864,
+  "hwModel": 63,
+  "hwModelSlug": "NRF52_PROMICRO_DIY",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "NRF52 Pro-micro DIY",
+  "supportLevel": 3,
+  "images": [
+    "promicro.svg"
+  ],
+  "tags": [
+    "DIY"
+  ],
+  "requiresDfu": true
+}
