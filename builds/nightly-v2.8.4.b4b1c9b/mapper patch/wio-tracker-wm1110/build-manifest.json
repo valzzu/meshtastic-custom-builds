@@ -1,0 +1,27 @@
+{
+  "tag": "v2.8.4.b4b1c9b",
+  "channel": "nightly",
+  "build_type": "mapper patch",
+  "variant_name": "wio-tracker-wm1110",
+  "pio_env": "wio-tracker-wm1110",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "rebroadcast-snr-notification.patch",
+  "build_flags": "",
+  "user_prefs": {},
+  "firmware_ref": "b4b1c9b81ec910b263e1d5b95d1bc0b029f8f5da",
+  "upstream_commit": "b4b1c9b81ec910b263e1d5b95d1bc0b029f8f5da",
+  "build_timestamp": "2026-12-31T05:10:11Z",
+  "output_subpath": "builds/nightly-v2.8.4.b4b1c9b/mapper patch/wio-tracker-wm1110",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-wio-tracker-wm1110-2.8.4.b4b1c9b-ota.zip",
+    "firmware-wio-tracker-wm1110-2.8.4.b4b1c9b.hex",
+    "firmware-wio-tracker-wm1110-2.8.4.b4b1c9b.mt.json",
+    "firmware-wio-tracker-wm1110-2.8.4.b4b1c9b.uf2"
+  ]
+}
