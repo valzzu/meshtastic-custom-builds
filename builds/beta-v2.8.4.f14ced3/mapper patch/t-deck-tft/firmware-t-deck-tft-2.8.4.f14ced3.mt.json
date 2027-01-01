@@ -1,0 +1,105 @@
+{
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798761600,
+  "platformioTarget": "t-deck-tft",
+  "mcu": "esp32s3",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-t-deck-tft-2.8.4.f14ced3.elf",
+      "md5": "aadd94c2ee9a4858dc7fcb0783e4791b",
+      "bytes": 66197160
+    },
+    {
+      "name": "firmware-t-deck-tft-2.8.4.f14ced3.bin",
+      "md5": "208d15e6a1db3b8943124bd121fd773d",
+      "bytes": 4060160,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-t-deck-tft-2.8.4.f14ced3.factory.bin",
+      "md5": "c5a86c3de035ae2acb0bdad892a8050b",
+      "bytes": 4125696
+    },
+    {
+      "name": "littlefs-t-deck-tft-2.8.4.f14ced3.bin",
+      "md5": "e9f30aa224ea9973edd8e88602915da5",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": true,
+  "has_inkhud": false,
+  "ram_bytes": 139320,
+  "flash_bytes": 4084975,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 50,
+  "hwModelSlug": "T_DECK",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Deck",
+  "supportLevel": 1,
+  "images": [
+    "t-deck.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB"
+}
