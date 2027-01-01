@@ -1,0 +1,36 @@
+{
+  "tag": "v2.8.4.be967fb",
+  "channel": "nightly",
+  "build_type": "EdgeFastLow",
+  "variant_name": "t-deck-pro",
+  "pio_env": "t-deck-pro",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "user_prefs": {
+    "USERPREFS_CONFIG_LORA_REGION": "meshtastic_Config_LoRaConfig_RegionCode_EU_868",
+    "USERPREFS_LORACONFIG_USE_PRESET": "false",
+    "USERPREFS_LORACONFIG_BANDWIDTH": "62",
+    "USERPREFS_LORACONFIG_SPREAD_FACTOR": "8",
+    "USERPREFS_LORACONFIG_CODING_RATE": "8",
+    "USERPREFS_LORACONFIG_CHANNEL_NUM": "1",
+    "USERPREFS_CHANNEL_0_NAME": "EdgeFastLow"
+  },
+  "firmware_ref": "be967fb9ecf1bcc3fef90dd8013c4bdac1b5a664",
+  "upstream_commit": "be967fb9ecf1bcc3fef90dd8013c4bdac1b5a664",
+  "build_timestamp": "2027-01-01T06:05:07Z",
+  "output_subpath": "builds/nightly-v2.8.4.be967fb/EdgeFastLow/t-deck-pro",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-t-deck-pro-2.8.4.be967fb.bin",
+    "firmware-t-deck-pro-2.8.4.be967fb.factory.bin",
+    "firmware-t-deck-pro-2.8.4.be967fb.mt.json",
+    "littlefs-t-deck-pro-2.8.4.be967fb.bin",
+    "mt-esp32s3-ota.bin"
+  ]
+}
