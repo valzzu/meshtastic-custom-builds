@@ -1,7 +1,7 @@
 # Custom Build: EdgeFastLow
 
 > **Target Release:** `beta-v2.8.4.f14ced3`  
-> **Generated:** `2027-01-01 23:32:20 UTC`  
+> **Generated:** `2027-01-02 06:40:19 UTC`  
 > **Profile Summary:** Stock firmware preset to the Finnish EdgeFastLow LoRa settings (EU_868, BW 62.5 / SF8 / CR 4/8, slot 1)  
 
 ---

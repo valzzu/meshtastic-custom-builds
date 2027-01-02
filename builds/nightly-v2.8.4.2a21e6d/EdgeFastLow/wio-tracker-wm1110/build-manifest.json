@@ -1,0 +1,35 @@
+{
+  "tag": "v2.8.4.2a21e6d",
+  "channel": "nightly",
+  "build_type": "EdgeFastLow",
+  "variant_name": "wio-tracker-wm1110",
+  "pio_env": "wio-tracker-wm1110",
+  "is_custom_variant": false,
+  "variant_dir": "",
+  "upstream_prs": "",
+  "local_patches": "",
+  "build_flags": "",
+  "user_prefs": {
+    "USERPREFS_CONFIG_LORA_REGION": "meshtastic_Config_LoRaConfig_RegionCode_EU_868",
+    "USERPREFS_LORACONFIG_USE_PRESET": "false",
+    "USERPREFS_LORACONFIG_BANDWIDTH": "62",
+    "USERPREFS_LORACONFIG_SPREAD_FACTOR": "8",
+    "USERPREFS_LORACONFIG_CODING_RATE": "8",
+    "USERPREFS_LORACONFIG_CHANNEL_NUM": "1",
+    "USERPREFS_CHANNEL_0_NAME": "EdgeFastLow"
+  },
+  "firmware_ref": "2a21e6da4496a3407a5cb613770ede96f647ed21",
+  "upstream_commit": "2a21e6da4496a3407a5cb613770ede96f647ed21",
+  "build_timestamp": "2027-01-02T06:27:07Z",
+  "output_subpath": "builds/nightly-v2.8.4.2a21e6d/EdgeFastLow/wio-tracker-wm1110",
+  "artifacts": [
+    "device-install.bat",
+    "device-install.sh",
+    "device-update.bat",
+    "device-update.sh",
+    "firmware-wio-tracker-wm1110-2.8.4.2a21e6d-ota.zip",
+    "firmware-wio-tracker-wm1110-2.8.4.2a21e6d.hex",
+    "firmware-wio-tracker-wm1110-2.8.4.2a21e6d.mt.json",
+    "firmware-wio-tracker-wm1110-2.8.4.2a21e6d.uf2"
+  ]
+}
